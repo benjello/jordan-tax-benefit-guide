@@ -34,15 +34,17 @@ The special tax of art. 6 b is distinct from the general rate: it applies to the
 
 ## The major reforms {#sec-gst-reforms}
 
-The tax rests on one rupture, Law No. 6 of 1994, published in Official Gazette No. 3970 (p. 1037) on 31 May 1994 and in force on publication (art. 1). It replaces the consumption tax of Law No. 34 of 1988 (art. 76) by a tax on the supply and import of goods and services, with a special tax, a zero rate and exemptions defined by schedule (art. 6 and 7). Law No. 36 of 2000 then sets the general rate at 13 % from 1 January 2001 (art. 6 a; Official Gazette No. 4457, 1 October 2000). The table summarises the text classified as a rupture.
+The tax rests on one break, Law No. 6 of 1994, published in Official Gazette No. 3970 (p. 1037) on 31 May 1994 and in force on publication (art. 1). It replaces the consumption tax of Law No. 34 of 1988 (art. 76) by a tax on the supply and import of goods and services, with a special tax, a zero rate and exemptions defined by schedule (art. 6 and 7). Law No. 36 of 2000 then sets the general rate at 13 % from 1 January 2001 (art. 6 a; Official Gazette No. 4457, 1 October 2000). The table summarises the text classified as a break.
 
 {{< include _gen/gst-reforms-reformes.md >}}
 
-Between 2002 and 2012 the law is amended by a series of texts. Temporary laws No. 25 of 2002 and No. 23 of 2003 are made permanent by Laws No. 32 of 2008 and No. 25 of 2009, and Laws No. 5 and No. 32 of 2004 also amend art. 6. Temporary Law No. 29 of 2009, in force on 1 January 2010, amends the definition of residence and leaves the rates unchanged. Law No. 26 of 2012 is the last amendment listed in the consolidated text. The general rate in force in the consolidated law is 16 %. Regulation No. 120 of 2015 later sets the 7 % rate for services consumed in development zones.
+Between 2002 and 2012 the law is amended by a series of texts. Temporary Law No. 25 of 2002 extends the tax to essential consumer goods at a lower rate of 2 %. Temporary Law No. 23 of 2003 (Official Gazette No. 4592, 16 April 2003) raises the general rate from 13 % to 16 % and the lower rate from 2 % to 4 %; the IMF dates the increase to April 2003 (IMF Independent Evaluation Office, *Evaluation of the IMF's Support to Jordan, 1989–2004*, 2005, annex 9, box A9.1). The two temporary laws are made permanent by Laws No. 32 of 2008 and No. 25 of 2009, and Laws No. 5 and No. 32 of 2004 also amend art. 6. Temporary Law No. 29 of 2009, in force on 1 January 2010, amends the definition of residence and leaves the rates unchanged. Law No. 26 of 2012 is the last amendment listed in the consolidated text. The general rate in force in the consolidated law is 16 %. Regulation No. 120 of 2015 later sets the 7 % rate for services consumed in development zones.
 
 {{< include _gen/gst-reforms-registre.md >}}
 
-<!-- TODO (documentaliste) texte et date du passage de 13 % à 16 % : non identifiés (lois 23/2003 et 25/2009 absentes du corpus) -->
+<!-- TODO (documentaliste) passage de 13 % à 16 % : loi temporaire 23/2003 et date d'avril 2003 d'après le FMI (IEO 2005) et la liste des modifications de la consolidation ; texte de la loi à lire (absent du corpus) -->
+
+<!-- TODO (documentaliste) le FMI (IEO 2005) date le passage à 13 % de juin 1999, la loi 36/2000 le fixe au 1er janvier 2001 : lire la loi 24/1999 -->
 
 <!-- TODO (documentaliste) contexte et objet de chaque réforme : aucune source d'époque dans la note -->
 

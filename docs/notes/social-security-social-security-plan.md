@@ -1,7 +1,7 @@
 # Fiche du plan — chapitre « Social security contributions and pensions » (volume social-security)
 
 Plan structuré : `social-security-social-security-plan.yml`. Cible : `site/en/social-security/_social_security.qmd`.
-Matériau unique : `securite-sociale-note-documentaire.md` et `dispositifs/securite-sociale.yml`. Aucun fait ajouté.
+Matériau unique : `social-security-research-note.md` et `dispositifs/social-security.yml`. Aucun fait ajouté.
 
 ## Frontière
 Cœur : cotisations par branche et plafond, pensions. Secondaires : réductions pour jeunes

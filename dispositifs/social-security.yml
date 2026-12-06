@@ -1,9 +1,9 @@
 # Dispositif « sécurité sociale (SSC) » de la Jordanie — étapes datées et textes.
 # Validé par socle.dispositif ; chapitre site/en/social-security/_social_security.qmd (anglais).
-# Source unique : docs/notes/securite-sociale-note-documentaire.md (corpus ../sources-mena).
+# Source unique : docs/notes/social-security-research-note.md (corpus ../sources-mena).
 # statut : verifie (texte lu) | annonce (connu par un autre texte).
 
-id: securite-sociale
+id: social-security
 titre: Social security contributions and pensions
 etapes:
   - periode: 1978-2000

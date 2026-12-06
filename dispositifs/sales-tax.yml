@@ -1,0 +1,102 @@
+# Dispositif « taxe générale sur les ventes (GST) » de la Jordanie — étapes datées et textes.
+# Validé par socle.dispositif ; chapitre site/en/sales-tax/_sales_tax.qmd (anglais).
+# Source unique : docs/notes/sales-tax-research-note.md (corpus ../sources-mena).
+# Numéros et dates du JO des lois modificatives : tels que les liste la consolidation arabe de 2022
+# (annonce), vérifiés dans le texte publié pour 36/2000 et 29/2009 seulement.
+
+id: sales-tax
+titre: General sales tax
+etapes:
+  - id: loi-1994
+    periode: 1994-2000
+    date_effet: "1994-05-31"
+    nature: >
+      General Sales Tax Law No. 6 of 1994 replaces Consumption Tax Law No. 34 of 1988 (art. 76). It
+      taxes the supply and import of goods and services at a general rate (art. 6 a), goods of
+      Schedule 1 at specific or ad valorem rates of a special tax (art. 6 b), zero-rates the goods of
+      Schedule 2 and exports (art. 7 a) and exempts the goods of Schedule 3 (art. 7 b).
+    portee: rupture
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: General Sales Tax Law No. 6 of 1994
+        article: art. 1 (entry into force on publication), art. 6, 7, 76
+        jo: Official Gazette No. 3970, p. 1037, 31 May 1994
+      - titre: Laws No. 15 of 1995, No. 24 of 1999 and No. 18 of 2000 (amending)
+        jo: Official Gazette No. 4072, 4364 and 4423
+
+  - id: loi-2000
+    periode: 2001-2002
+    date_effet: "2001-01-01"
+    nature: >
+      Law No. 36 of 2000 sets the general rate at 13 per cent (art. 6 a), from 1 January 2001.
+    portee: etape
+    statut: verifie
+    textes:
+      - titre: Law No. 36 of 2000 amending the General Sales Tax Law
+        article: art. 6 a
+        jo: Official Gazette No. 4457, p. 3942 and 3945, 1 October 2000
+
+  - periode: 2002-2003
+    nature: >
+      Temporary Law No. 25 of 2002, made permanent by Law No. 32 of 2008, reduces exemptions and
+      extends the tax to essential consumer goods at a lower rate of 2 per cent.
+    portee: ajustement
+    statut: annonce
+    contexte: >
+      IMF Independent Evaluation Office (2005), annex 9, box A9.1 ("2002. Amendments to GST law to
+      reduce exemptions and to extend the tax to essential consumer goods at a lower rate of 2
+      percent"); the law number comes from the consolidated text's list of amendments.
+    textes:
+      - titre: Temporary Law No. 25 of 2002
+        jo: Official Gazette No. 4547
+      - titre: Law No. 32 of 2008 (makes Temporary Law No. 25 of 2002 permanent)
+        jo: Official Gazette No. 4910
+
+  # Taux de 16 % : la chronologie du FMI (IEO 2005, annexe 9, encadré A9.1, vérifiée le 2026-12-07,
+  # corpus/jordanie/fmi-ieo-2005-jordanie-annexe-9-en.pdf p. 2) le date d'avril 2003 ; la seule loi
+  # modificative de cette date dans la consolidation est la loi temporaire 23/2003 (JO 4592,
+  # 16/4/2003), qui modifie l'art. 6 (note 6 de la consolidation arabe). Texte de la loi non lu.
+  # Écart à trancher : le FMI date le passage à 13 % de juin 1999 (loi 24/1999 ?), le texte de la
+  # loi 36/2000 le fixe au 1er janvier 2001.
+  - id: loi-temporaire-2003
+    periode: 2003-2012
+    date_effet: "2003-04-16"
+    nature: >
+      Temporary Law No. 23 of 2003 raises the general rate from 13 to 16 per cent and the lower
+      rate from 2 to 4 per cent. Law No. 25 of 2009 makes it permanent. Laws No. 5 and No. 32 of
+      2004 also amend art. 6. Temporary Law No. 29 of 2009 (in force 1 January 2010) amends the
+      definition of residence and leaves the rates unchanged. Law No. 26 of 2012 is the last
+      amendment listed in the consolidated text, whose general rate is 16 per cent.
+    portee: etape
+    statut: annonce
+    avant: General rate 13 %, lower rate 2 %
+    apres: General rate 16 %, lower rate 4 %
+    contexte: >
+      IMF Independent Evaluation Office (2005), annex 9, box A9.1 ("April 2003. GST basic rate
+      increased to 16 percent, and lower rate increased to 4 percent"); the law is the only
+      amendment of that date listed in the consolidated text, which gives 16 per cent (art. 6 a).
+    textes:
+      - titre: Temporary Law No. 23 of 2003 amending the General Sales Tax Law
+        article: art. 6
+        jo: Official Gazette No. 4592, 16 April 2003
+      - titre: Law No. 25 of 2009 (replaces Temporary Law No. 23 of 2003)
+        jo: Official Gazette No. 4990, 15 October 2009
+      - titre: Laws No. 5 of 2004 and No. 32 of 2004
+        jo: Official Gazette No. 4651 and 4672
+      - titre: Temporary Law No. 29 of 2009
+        article: art. 2
+        jo: Official Gazette No. 5005, 30 December 2009
+      - titre: Law No. 26 of 2012
+        jo: Official Gazette No. 5167, 18 July 2012
+
+  - periode: 2015 onwards
+    nature: >
+      Regulation No. 120 of 2015, made under Law No. 30 of 2014, taxes services consumed in
+      development zones at 7 per cent (art. 4).
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: Regulation No. 120 of 2015 on the general sales tax in development and free zones
+        article: art. 4
+        jo: Official Gazette, p. 9429

@@ -1,8 +1,8 @@
 # Dispositif « transferts monétaires du Fonds national d'aide » (Jordanie).
 # Chapitre site/en/cash-transfers/_cash_transfers.qmd (anglais).
-# Source unique : docs/notes/transferts-note-documentaire.md.
+# Source unique : docs/notes/cash-transfers-research-note.md.
 
-id: aide-nationale
+id: national-aid-fund
 titre: Cash transfers of the National Aid Fund
 etapes:
   - id: loi-1986

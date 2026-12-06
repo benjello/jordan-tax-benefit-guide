@@ -1,4 +1,4 @@
-# Repères socio-fiscaux — Jordanie (édition anglaise)
+# Jordan tax-benefit guide — repères socio-fiscaux de la Jordanie (édition anglaise)
 
 Site Quarto multi-volumes, en anglais, sur la fiscalité et la protection sociale jordaniennes :
 histoire des dispositifs, textes qui les régissent (rattachés au Journal officiel, *al-Jarida

@@ -1,8 +1,8 @@
 # Fiche du plan — chapitre « Cash transfers » (volume cash-transfers)
 
 Plan structuré : `cash-transfers-cash-transfers-plan.yml`. Cible : `site/en/cash-transfers/_cash_transfers.qmd`.
-Matériau : `transferts-note-documentaire.md` (sections 1 et 1 bis), `cadre-note-documentaire.md`
-(déflateur) et `dispositifs/aide-nationale.yml`. Aucun fait ajouté.
+Matériau : `cash-transfers-research-note.md` (sections 1 et 1 bis), `framework-research-note.md`
+(déflateur) et `dispositifs/national-aid-fund.yml`. Aucun fait ajouté.
 
 ## Frontière
 Cœur : le Fonds national d'aide, sa loi, ses programmes (Takaful, UCT), les ménages couverts, les

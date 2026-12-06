@@ -1,7 +1,7 @@
 # Fiche du plan — chapitre « Personal income tax » (volume income-tax)
 
 Plan structuré : `income-tax-income-tax-plan.yml`. Cible : `site/en/income-tax/_income_tax.qmd`.
-Matériau unique : `impot-revenu-note-documentaire.md` (2026-12-06). Aucun fait ajouté.
+Matériau unique : `income-tax-research-note.md` (2026-12-06). Aucun fait ajouté.
 
 ## Frontière
 Cœur : l'impôt sur les personnes physiques (barème, exonérations, plafonds). Secondaire : la
@@ -46,7 +46,7 @@ Objet de chaque loi : « non relevé » au-delà de l'intitulé ; contexte : auc
   seulement) ; numéros de JO non lus.
 
 ## Lacunes et questions au documentaliste
-- `dispositifs/impot-revenu.yml` n'existe pas : étapes datées et classement (`portee`,
+- `dispositifs/income-tax.yml` n'existe pas : étapes datées et classement (`portee`,
   `rupture_de`, `ce_que_cherche`, `avant`/`apres`) à y créer ; les blocs `registre`, `reformes`,
   `etat_du_droit` du plan en dépendent (`socle-squelette` exige `--dispositif`). À renseigner dans
   `plan.dispositif` ensuite.

@@ -1,7 +1,7 @@
 [project]
-name = "reperes-socio-fiscaux-jordanie"
+name = "jordan-tax-benefit-guide"
 version = "0.1.0"
-description = "Socio-fiscal benchmarks for Jordan (English edition): sources, taxation, social security. Built on socle-socio-fiscal."
+description = "Jordan tax-benefit guide (English edition): sources, taxation, social security. Built on socle-socio-fiscal."
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }

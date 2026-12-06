@@ -41,7 +41,7 @@ Contributions are levied on wages up to a ceiling. The ceiling is 3,000 JD (art.
 
 ## The major reforms {#sec-ss-reforms}
 
-The contribution system rests on one rupture, Law No. 1 of 2014, which Law No. 24 of 2019, Law No. 11 of 2023 and the regulations of 2024 then adjust. Law No. 1 of 2014 was signed on 13 January 2014. It repeals Law No. 19 of 2001 (art. 107) and provides for the recalculation of the pensions granted under temporary Law No. 7 of 2010 (art. 108). Law No. 24 of 2019 amends art. 4, 45, 55, 64 and 66 and enters into force on its publication. Law No. 11 of 2023 amends Law No. 1 of 2014; art. 59 (c) as amended allows a reduction of the employer's old-age contribution for young Jordanians. The regulations of 2024 amend the coverage, benefits and committees regulations, reduce the employer's old-age contribution for young Jordanians and organise maternity protection. The table summarises the texts classified as ruptures.
+The contribution system rests on one break, Law No. 1 of 2014, which Law No. 24 of 2019, Law No. 11 of 2023 and the regulations of 2024 then adjust. Law No. 1 of 2014 was signed on 13 January 2014. It repeals Law No. 19 of 2001 (art. 107) and provides for the recalculation of the pensions granted under temporary Law No. 7 of 2010 (art. 108). Law No. 24 of 2019 amends art. 4, 45, 55, 64 and 66 and enters into force on its publication. Law No. 11 of 2023 amends Law No. 1 of 2014; art. 59 (c) as amended allows a reduction of the employer's old-age contribution for young Jordanians. The regulations of 2024 amend the coverage, benefits and committees regulations, reduce the employer's old-age contribution for young Jordanians and organise maternity protection. The table summarises the texts classified as breaks.
 
 
 {{< include _gen/ss-reforms-reformes.md >}}
@@ -79,7 +79,7 @@ On 1 September 2024, effective date of Regulation No. 56 of 2024, the contributi
 {{< include _gen/ss-state-of-law-etat-du-droit.md >}}
 
 
-<!-- TODO (juriste) : l'état du droit engendré range le règl. 45/2024 à « 2024 onwards » alors que sa date d'effet est en conflit ; corriger la date dans dispositifs/securite-sociale.yml -->
+<!-- TODO (juriste) : l'état du droit engendré range le règl. 45/2024 à « 2024 onwards » alors que sa date d'effet est en conflit ; corriger la date dans dispositifs/social-security.yml -->
 
 <!-- TODO (donnees) population couverte (assurés cotisants, employeurs) : source à trouver -->
 

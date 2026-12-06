@@ -1,6 +1,6 @@
 # Plan du chapitre « Social security » (volume social-security), édition anglaise.
-dispositif: dispositifs/securite-sociale.yml
-# Matériau : docs/notes/securite-sociale-note-documentaire.md (seule source factuelle).
+dispositif: dispositifs/social-security.yml
+# Matériau : docs/notes/social-security-research-note.md (seule source factuelle).
 chapitre:
   titre: Social security contributions and pensions
   ancre: sec-social-security

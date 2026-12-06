@@ -1,6 +1,6 @@
 # Plan du chapitre « General sales tax » (volume sales-tax), édition anglaise.
-dispositif: dispositifs/taxe-ventes.yml
-# Matériau : docs/notes/gst-note-documentaire.md (seule source factuelle).
+dispositif: dispositifs/sales-tax.yml
+# Matériau : docs/notes/sales-tax-research-note.md (seule source factuelle).
 chapitre:
   titre: General sales tax
   ancre: sec-sales-tax

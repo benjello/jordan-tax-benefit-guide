@@ -1,7 +1,7 @@
 # Plan du chapitre « Cash transfers » (volume cash-transfers), édition anglaise.
-dispositif: dispositifs/aide-nationale.yml
-# Matériau : docs/notes/transferts-note-documentaire.md (sections 1 et 1 bis) et
-# docs/notes/cadre-note-documentaire.md (déflateur) ; dispositifs/aide-nationale.yml.
+dispositif: dispositifs/national-aid-fund.yml
+# Matériau : docs/notes/cash-transfers-research-note.md (sections 1 et 1 bis) et
+# docs/notes/framework-research-note.md (déflateur) ; dispositifs/national-aid-fund.yml.
 chapitre:
   titre: Cash transfers
   ancre: sec-cash-transfers

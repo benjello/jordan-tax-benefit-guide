@@ -1,6 +1,6 @@
 # Plan du chapitre « Income tax » (volume income-tax), édition anglaise.
-dispositif: impot-revenu
-# Matériau : docs/notes/impot-revenu-note-documentaire.md (seule source factuelle).
+dispositif: dispositifs/income-tax.yml
+# Matériau : docs/notes/income-tax-research-note.md (seule source factuelle).
 # Pas de dispositifs/<id>.yml à ce jour : les blocs engendrés attendent ce fichier (voir fiche .md).
 chapitre:
   titre: Personal income tax

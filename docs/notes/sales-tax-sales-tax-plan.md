@@ -1,7 +1,7 @@
 # Fiche du plan — chapitre « General sales tax » (volume sales-tax)
 
 Plan structuré : `sales-tax-sales-tax-plan.yml`. Cible : `site/en/sales-tax/_sales_tax.qmd`.
-Matériau unique : `gst-note-documentaire.md` et `dispositifs/taxe-ventes.yml`. Aucun fait ajouté.
+Matériau unique : `sales-tax-research-note.md` et `dispositifs/sales-tax.yml`. Aucun fait ajouté.
 
 ## Frontière
 Cœur : taux général, taxe spéciale, taux zéro, exonérations, taux réduits des tableaux. Pas de

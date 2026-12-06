@@ -1,4 +1,4 @@
-# Consignes pour les agents — repères socio-fiscaux (Jordanie), édition anglaise
+# Consignes pour les agents — Jordan tax-benefit guide (repères socio-fiscaux, Jordanie, édition anglaise)
 
 Renvois seulement : le contenu vit dans le README, les notes et le socle.
 

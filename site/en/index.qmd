@@ -1,5 +1,5 @@
 ---
-title: Socio-Fiscal Benchmarks — Jordan
+title: Jordan Tax-Benefit Guide
 subtitle: Taxation and social protection, from the law
 format:
   html:

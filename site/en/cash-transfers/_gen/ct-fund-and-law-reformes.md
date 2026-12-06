@@ -1,7 +1,7 @@
 <!-- Engendré par socle-engendrer depuis le dispositif : ne pas éditer. -->
 
-| Date | Texte | Avant → après | Ce que la loi cherche, dans ses mots |
+| Date | Text | Before → after | What the law seeks, in its own words |
 |---|---|---|---|
-| 1986 onwards | National Aid Fund Law No. 36 of 1986, art. 6 (resources), art. 8 (instructions on categories, conditions and amounts) | — | objet non relevé |
+| 1986 onwards | National Aid Fund Law No. 36 of 1986, art. 6 (resources), art. 8 (instructions on categories, conditions and amounts) | — | purpose not recorded |
 
-Note de lecture : « ce que la loi cherche » cite l'intitulé, la rubrique ou l'exposé des motifs du texte qui porte la réforme.
+Reading note: “what the law seeks” quotes the title, heading or explanatory memorandum of the text that carries the reform.

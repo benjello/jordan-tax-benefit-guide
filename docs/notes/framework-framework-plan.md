@@ -1,7 +1,7 @@
 # Fiche du plan — chapitre « Framework » (volume framework)
 
 Plan structuré : `framework-framework-plan.yml`. Cible : `site/en/framework/_framework.qmd`.
-Matériau unique : `cadre-note-documentaire.md`. Aucun fait ajouté. Pas de dispositif ni de texte
+Matériau unique : `framework-research-note.md`. Aucun fait ajouté. Pas de dispositif ni de texte
 de loi : le champ `dispositif` du plan est facultatif et reste vide.
 
 ## Frontière
