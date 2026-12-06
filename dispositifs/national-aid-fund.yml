@@ -32,14 +32,70 @@ etapes:
       - titre: Ministry of Planning and International Cooperation, Rapid Social Assessment of the Emergency Cash Transfer additional financing (2021)
         article: p. 7, 9 and 26
 
-  - id: uct-2024
-    periode: 2024 onwards
-    date_effet: "2024"
+  # Instructions lues en image le 2026-12-07 (sources-mena corpus/jordanie, registre, entrée NAF).
+  - id: uct-instructions-2022
+    periode: April 2022 onwards
+    date_effet: "2022-04-01"
     nature: >
-      The Takaful-1 programme is renamed the Unified Cash Transfer in 2024; it reaches 194,137
-      households in May 2025, of which 51,437 transferred from the Fund's former programme.
+      The amended instructions No. 3 of 2022 of the Unified Cash Transfer programme exclude
+      households by asset criteria and an actual income above 750 dinars a month, set an absolute
+      poverty line of 100 dinars for one person rising to 750 dinars for ten or more, estimate income
+      by a model built on the household survey and pay 40 dinars for the first person and 15 dinars
+      for each of the next four, up to 100 dinars a month, plus 36 dinars for some groups when funds
+      allow.
     portee: etape
     statut: verifie
     textes:
+      - titre: Amended instructions No. 3 of 2022 of the Unified Cash Transfer programme for needy families
+        article: art. 1, 14, 15, 16, 19 and 20
+
+  # Rapport annuel 2022 du NAF lu en image le 2026-12-07 (sources-mena, registre, entrée NAF) ;
+  # remplace l'étape uct-2024 (« renamed in 2024 » : lecture erronée, la Banque mondiale parle
+  # déjà des bénéficiaires de l'UCT en 2022).
+  - id: uct-2022
+    periode: 2022 onwards
+    date_effet: "2022"
+    nature: >
+      The complementary support programme (Takaful-1), created in the expansion of 2019 to 2021,
+      is raised in 2022 to 120,000 households with a budget of 140 million dinars a year, paid
+      monthly instead of quarterly and renamed the Unified Cash Transfer; it pays 11,629,145
+      dinars a month to 120,266 households at the end of 2022 and reaches 194,137 households in
+      May 2025, of which 51,437 transferred from the Fund's former programme.
+    portee: etape
+    statut: verifie
+    textes:
+      - titre: National Aid Fund, annual report 2022
+        article: p. 22
       - titre: World Bank, implementation support mission, project P173974 (2025)
         article: p. 1-3
+
+  - id: instructions-2023
+    periode: November 2023 onwards
+    date_effet: "2023-11-01"
+    nature: >
+      The amended instructions No. 5 of 2023 on financial aid for the protection of needy families
+      set the monthly aid by a formula: the standard gap, of 0 to 200 dinars, divided by the ten
+      classes of need, times the complement to 10 of the household's score. The share of the 200
+      dinar gap that can be covered is 25 per cent for one person, 50 per cent for two, 75 per
+      cent for three and 100 per cent for four or more.
+    portee: etape
+    statut: verifie
+    textes:
+      - titre: Amended instructions No. 5 of 2023 on financial aid for the protection of needy families (board decision 2023/3/4 of 20 November 2023)
+        article: art. 1, 2, 35 and 36
+
+  - id: instructions-2026
+    periode: 2026 onwards
+    date_effet: "2026"
+    nature: >
+      The instructions of 2026 on the monthly cash aid to households and persons in special cases
+      pay 50 dinars a month to one elderly person and 65 dinars to two or more, and a monthly aid
+      of 40 to 100 dinars to households with persons with disabilities or humanitarian cases,
+      according to household income and the number of persons concerned. They set aside earlier
+      instructions on these categories where they conflict.
+    portee: etape
+    statut: verifie
+    textes:
+      - titre: Instructions on the monthly cash aid to households and persons in special cases of 2026
+        article: art. 1, 10, 11, 16, 17 and 35
+        jo: Official Gazette No. 6043, p. 1361-1369

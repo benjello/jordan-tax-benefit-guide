@@ -23,7 +23,7 @@ sections:
         categories entitled to aid and the amounts.
       - >-
         Two to four points: Takaful-2 and Takaful-3 as temporary emergency transfers (2020-2021);
-        Takaful-1 renamed Unified Cash Transfer in 2024, 194,137 households in May 2025; budget of
+        Takaful-1 renamed Unified Cash Transfer in 2022, 194,137 households in May 2025; budget of
         the Fund of 259.2 million JD in 2024 (actual). Gaps only in TODOs.
   - id: fund-and-law
     type: mise_en_place
@@ -49,7 +49,8 @@ sections:
       - >-
         Table: programme, period, households covered, status (Takaful-2: 241,332 households in
         2020; Takaful-3: 155,376 in 2021, temporary transfers closed in December 2021; Unified Cash
-        Transfer, formerly Takaful-1, renamed in 2024: 194,137 households in May 2025, of which
+        Transfer, formerly Takaful-1, renamed in 2022: 120,266 households at the end of 2022 (NAF
+        annual report 2022, p. 22) and 194,137 households in May 2025, of which
         51,437 from the former programme of the Fund and more than 20,000 new). Table note: World
         Bank, project P173974, 2025, p. 1-3.
       - >-
@@ -58,13 +59,14 @@ sections:
         headed by a woman; 109,327 workers received wage subsidies under the project. One sentence
         only: the section on subsidies is a separate chapter, no content.
     todo:
-      - "(documentaliste) conditions d'éligibilité et ciblage de Takaful-1 et de l'UCT : instructions sur naf.gov.jo non lues"
-      - "(documentaliste) rapports annuels du Fonds : naf.gov.jo non accessible par script"
+      - "(documentaliste) instructions UCT postérieures à 2022 non trouvées ; écart terrains 74 880 JD (instructions) / 69 120 JD commun (manuel)"
+      - "(documentaliste) rapports annuels du Fonds 2017-2021 (Internet Archive) non capturés ; rapport 2022 p. 25-38 non lues"
   - id: amounts
     type: calcul
     titre: Amounts
     etablit: >-
-      The monthly amounts of the 2021 emergency transfer; the current scale is open.
+      The monthly amounts of the 2021 emergency transfer; the current scale: the formula of the
+      2023 instructions and the flat amounts of the 2026 instructions on special cases.
     prose:
       - >-
         Table: household size (1, 2, 3 or more persons), monthly amount in JD (50, 70, 136),
@@ -72,9 +74,14 @@ sections:
         JD a month. Source: Ministry of Planning and International Cooperation, 2021, p. 7, 9 and
         26. Say nothing of the 45 and 180 JD amounts of 2018 nor of the Takaful ceilings of 2020.
       - >-
-        Current scale: no content, TODO.
+        Current scale (research note, section 1 bis, verifie): formula of art. 36 a of the amended
+        instructions No. 5 of 2023 (G, N, m, F), standard gap of 0 to 200 JD (art. 2), ten classes
+        (art. 35), table of the maximum share covered by household size (art. 36 b). Then the 2026
+        instructions on special cases: elderly 50 / 65 JD (art. 10-11), table of art. 17 for
+        disability and humanitarian cases (income brackets 0-350 to 751-970 JD), art. 35 setting
+        aside conflicting earlier instructions. Do not reproduce table 8 of 2023.
     todo:
-      - "(documentaliste) barème courant : instructions des aides monétaires mensuelles (2022, modifiées en 2023) et instructions de Takaful-1 non lues"
+      - "(documentaliste) seuil d'éligibilité du ménage standard (4,8 personnes) absent des instructions UCT de 2022 ; date du JO 6043 non relevée ; instructions DNU 2023 scannées, non lues"
   - id: cost
     type: rendement
     titre: What the Fund costs

@@ -74,12 +74,13 @@ etapes:
       wages paid by the employer, 6.5 per cent withheld from the insured, and 17.5 per cent of the
       contributory wage for voluntary members; the new art. 59 (c) allows private employers a
       reduction, set by regulation and of at most 50 per cent of that contribution, for young
-      Jordanians under 30 not previously insured.
+      Jordanians under 30 not previously insured. It also repeals art. 4 (d), the exemption of young
+      workers introduced in 2019 (art. 2).
     portee: ajustement
     statut: verifie
     textes:
       - titre: Law No. 11 of 2023 amending the Social Security Law
-        article: art. 1, art. 6 (art. 59 a and c)
+        article: art. 1, art. 2 (art. 4 d), art. 6 (art. 59 a and c)
         jo: Official Gazette No. 5851, p. 1782, 16 April 2023
 
   - periode: 2024 onwards

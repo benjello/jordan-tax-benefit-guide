@@ -13,7 +13,7 @@ divergent, l'image est retenue.
 | Loi 7/2010 (temporaire) | art. 108 : recalcul des retraites attribuées | — | p.96 | verifie |
 | Loi 1/2014 | signée le 13/1/2014 ; entrée en vigueur non citée | non cité | p.96 | verifie |
 | Loi 24/2019 | en vigueur à sa publication ; modifie art. 4, 45, 55, 64, 66 | JO p.5554-5557 ; n° 5599 du 1/10/2019 (note du texte 2021) | ssc-loi-24-2019 p.1, 3, 4 | verifie (pages), annonce (n°) |
-| Loi 11/2023 | modificative ; texte absent du corpus | — | note de la consolidée p.55 | annonce |
+| Loi 11/2023 | en vigueur au 1/1/2023 (art. 1) ; modifie art. 4, 9, 14, 44, 59, 67, 71, 72, 76, 78, 81, 85, 85 bis, 91 | JO 5851, p.1782, 16/4/2023 | reproduction Adaleh (sources-mena, adaleh-ssc-loi-11-2023-ar.html), lue le 2026-12-07 | verifie |
 | Règl. 14/2015 mod. 56/2024 (assujettissement, taux art. 12) | effet 1/9/2024 | JO 5947 (page de garde SSC) | p.1-2, 16 | verifie (citation SSC) |
 | Règl. 15/2015 mod. 60/2024 (prestations) | effet 12/9/2024 | JO 5949 | p.1-2 | verifie (citation SSC) |
 | Règl. 16/2015 mod. 59/2024 (commissions) | effet 12/9/2024 | JO 5949 | p.1 | verifie (citation SSC) |
@@ -77,6 +77,22 @@ Réductions :
   « 75,5 » → 6,5 % ; art. 62 → 2,5 %.
 - Texte 2021 : intègre la loi 24/2019 mais pas la loi 11/2023.
 - Règl. 45/2024 : conflit de date d'effet ; durée de la réduction non fixée dans le texte lu.
-- JO non cités : loi 1/2014, loi 11/2023, règl. 45 et 74 ; n° 5947 et 5949 non vérifiés au JO.
-- Non trouvés : plafond indexé courant, taux santé, texte de la loi 11/2023 ; règles militaires
-  partielles ; prestations chômage, accidents, maternité non résumées.
+- JO non cités : loi 1/2014, règl. 45 et 74 ; n° 5947 et 5949 non vérifiés au JO.
+- Loi 11/2023 (verifie, 2026-12-07) : art. 2 abroge l'art. 4 d (exemption des jeunes de 2019) ;
+  art. 44 a (maternité : ou 6 cotisations dans les 12 mois) ; art. 59 a (11 / 6,5 / 17,5 %),
+  59 c (réduction ≤ 50 % moins de 30 ans, couverture complète à 30 ans, volontaire complémentaire),
+  59 d (agriculture : accidents et maternité ; couverture partielle d'autres groupes par règlement) ;
+  art. 71 b (militaires : 240 cotisations et 45 ans avant 60/55 ans, ou 180 après) ; art. 72 a
+  (forces armées 17 / 21,5 / 26 % selon la croissance réelle < = > 5 % ; secteur public 2 %
+  accidents) ; art. 76 c (planchers 40/45/50 % du salaire moyen des militaires, < 120, 120-179,
+  ≥ 180 cotisations) ; art. 81 c (pension de réversion) ; art. 85 g (cumul ≤ 500 JD) ; art. 91 b
+  (exceptions au plafond de l'art. 91 a — pension avec majorations ≤ salaire moyen de calcul,
+  loi consolidée anglaise SSC 2025 — : pension relevée au minimum ; pension militaire ≤ dernier
+  salaire) ; art. 67 h (référence médicale de la SSC pour les non-militaires des forces armées) ;
+  art. 78 a 1 et 3 (militaires : loi la plus favorable entre la loi SSC et la loi sur la retraite
+  militaire ; règlement des affaires des assurés militaires) ; art. 85 bis (services civils ou
+  militaires incomplets recomptés sous la loi SSC, sans charge pour le Trésor) ; art. 72 a 4
+  (6,5 % prélevés sur les militaires). Tous résumés au chapitre le 2026-12-07 ; le taux militaire
+  du chapitre (17 %) est désormais rattaché à l'art. 72 a.
+- Non trouvés : plafond indexé courant, taux santé ; règles militaires partielles (hors loi
+  11/2023) ; prestations chômage, accidents, maternité non résumées.

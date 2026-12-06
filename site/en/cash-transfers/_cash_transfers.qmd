@@ -4,10 +4,11 @@
 
 The National Aid Fund Law creates the National Aid Fund, financed mainly by appropriations of the budget law (art. 6). Its board of directors sets by instructions the categories entitled to aid, their conditions and the amount or nature of the aid (art. 8). The Fund pays the cash transfers described in this chapter.
 
-Three points frame the chapter.
+Four points frame the chapter.
 
 - Two emergency programmes, Takaful-2 and Takaful-3, pay temporary transfers in 2020 and 2021 and close in December 2021.
-- Takaful-1 is renamed Unified Cash Transfer in 2024 and reaches 194,137 households in May 2025.
+- The monthly aid of the Fund follows a formula set by its instructions of 2023, and flat amounts set in 2026 for elderly persons (50 or 65 JD a month), persons with disabilities and humanitarian cases (40 to 100 JD).
+- Takaful-1 takes the name Unified Cash Transfer in 2022, when 120,266 households receive it each month; it reaches 194,137 households in May 2025.
 - The budget of the Fund is 259.2 million JD in 2024 (actual figure of chapter 2802 of the budget law), about 284 million JD a year in the budget laws for 2025 to 2028.
 
 ## The National Aid Fund and its law {#sec-ct-fund-and-law}
@@ -21,23 +22,59 @@ The National Aid Fund Law of 1986 is the text on which the transfers rest. It cr
 
 ## The programmes and the households covered {#sec-ct-programmes}
 
-Three programmes, all paid through the Fund, appear in @tbl-ct-programmes. Takaful-2 and Takaful-3 are temporary emergency transfers; the Unified Cash Transfer is the name taken in 2024 by Takaful-1.
+Three programmes, all paid through the Fund, appear in @tbl-ct-programmes. Takaful-2 and Takaful-3 are temporary emergency transfers; the Unified Cash Transfer is the name taken in 2022 by Takaful-1, the complementary support programme that the Fund created in its expansion of 2019 to 2021.
 
 | Programme | Period | Households covered |
 |---|---|---|
 | Takaful-2 (emergency transfers) | 2020 | 241,332 |
 | Takaful-3 (emergency transfers) | 2021 | 155,376 |
+| Unified Cash Transfer (formerly Takaful-1) | End of 2022 | 120,266 |
 | Unified Cash Transfer (formerly Takaful-1) | May 2025 | 194,137, of which 51,437 from the former programme of the Fund and more than 20,000 new households |
 
 : Programmes of cash transfers and households covered {#tbl-ct-programmes}
 
-Source: World Bank, implementation support mission, project P173974, 2025, p. 1-3. The temporary transfers close in December 2021.
+Source: World Bank, implementation support mission, project P173974, 2025, p. 1-3; National Aid Fund, annual report 2022, p. 22 (end of 2022). The temporary transfers close in December 2021.
+
+The Fund added 25,000 households to the complementary support programme in 2019 and 30,000 in each of 2020 and 2021. In 2022 it raised the programme to 120,000 households, with an annual budget of 140 million JD, paid it monthly instead of quarterly and renamed it Unified Cash Transfer. At the end of 2022 the programme paid 11,629,145 JD a month to 120,266 households of 711,915 persons. The monthly financial aid of the Fund, the older programme for households whose head cannot work, paid 45 to 200 JD a month, 7,867,394 JD in all, to 99,049 households of 317,907 persons; elderly persons and their households were 27 % of these households, households of persons with a permanent total disability 16 % (annual report 2022, p. 17 and 22).
 
 Of the beneficiaries of the Unified Cash Transfer in 2022, 74 % had received Takaful-2 or Takaful-3. Over its whole duration the project covered 455,913 households against a target of 400,000, of which 19.3 % were headed by a woman, and 109,327 workers received wage subsidies under the project.
 
-<!-- TODO (documentaliste) conditions d'éligibilité et ciblage de Takaful-1 et de l'UCT : instructions sur naf.gov.jo non lues -->
+### Eligibility and targeting of the Unified Cash Transfer {#sec-ct-uct-targeting}
 
-<!-- TODO (documentaliste) rapports annuels du Fonds : naf.gov.jo non accessible par script -->
+The amended instructions No. 3 of 2022 of the Unified Cash Transfer programme for needy families, in force from 1 April 2022, already use the name Unified Cash Transfer. They list the asset criteria that keep a household out of the programme: two or more real estate properties; thresholds of 69,120 JD for the value of buildings, 74,880 JD for land and 10,250 JD for the return on agricultural units or on financial assets; livestock with an estimated product of 352 JD or more; two or more vehicles, or a vehicle five years old or less; a domestic worker; a sole proprietorship with capital of 3,000 JD or more, a share above 3,000 JD in a company, or two firms; the membership of the head of household in a professional association. The total actual income of the household must not exceed 750 JD a month (art. 14). The operations manual of the programme (fifth version, 2022) states the same criteria as ceilings, adds an income per person of at most 100 JD a month and an income not subject to income tax, and requires that the head of household not work in the public sector; it groups buildings and land under a single ceiling of 69,120 JD (p. 5). Registration has been open all year since 15 May 2022, and eligibility is checked again every two years (p. 7 and 10). The Fund then compares each household with the absolute poverty line of @tbl-ct-uct-poverty-line (art. 15).
+
+| Household size<br>(persons) | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 or more |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Absolute poverty line<br>(JD a month) | 100 | 200 | 300 | 400 | 500 | 550 | 600 | 650 | 700 | 750 |
+
+: Monthly absolute poverty line of the Unified Cash Transfer, by household size, 2022 {#tbl-ct-uct-poverty-line}
+
+Source: National Aid Fund, amended instructions No. 3 of 2022 of the Unified Cash Transfer programme for needy families, art. 14 and 15, p. 3 (copy of the Internet Archive, 14 April 2025).
+
+The income of the household is estimated by a model of consumption built on the household expenditure and income survey of the Department of Statistics, which weighs the characteristics of the head of household, the household, its assets, its dwelling and its place of residence. The Fund retains the higher of declared and estimated income and ranks households by income per person, the poorest first (art. 16 and 18).
+
+<!-- TODO (documentaliste) instructions UCT postérieures à 2022 (seuil du ménage standard de 4,8 personnes) non trouvées ; écart terrains 74 880 JD (instructions, art. 14) / plafond commun 69 120 JD (manuel, p. 5) -->
+
+### Targeted aid and additional services {#sec-ct-other-aid}
+
+Besides its two monthly programmes, the Fund pays targeted aid. Emergency aid goes to households hit by an exceptional event: in 2022 it reached 5,444 households for 1,100,400 JD, 79 % of them headed by a woman; the death of a member of the household (44 % of cases), the imprisonment of the head (26 %) and the death of the head (22 %) were the main events. Immediate aid, granted by the managers of the branches for urgent needs such as arrears of bills, treatment or school needs, reached 6,066 households for 110,800 JD. Physical rehabilitation aid pays for medical devices, at most 600 JD a person a year; it reached 733 persons for 311,263 JD. A quarterly additional aid, paid every three months on top of the monthly financial aid to large households and households with several sick or disabled members, reached 24,794 households for 2,269,950 JD (annual report 2022, p. 26-30).
+
+Each December the Fund pays a winter aid to all households of the monthly financial aid and of the Unified Cash Transfer, and in 2022 the government added a fuel support paid to the same households for six months, from July 2022 to January 2023; both depend on the size of the household (@tbl-ct-winter).
+
+| Household | Households | Winter aid<br>(JD a household) | Winter aid paid<br>(JD) | Fuel support<br>(JD a household) | Fuel support paid<br>(JD) |
+|---|---:|---:|---:|---:|---:|
+| One or two persons | 50,608 | 12 | 567,435 | 8 | 2,260,614 |
+| Three or four persons | 41,732 | 15 | 584,893 | 11 | 2,563,180 |
+| Five persons or more | 127,133 | 18 | 2,138,193 | 14 | 9,938,104 |
+| Total | 219,473 | | 3,290,521 | | 14,761,898 |
+
+: Winter aid and fuel support of the National Aid Fund, 2022 {#tbl-ct-winter}
+
+Source: National Aid Fund, annual report 2022, p. 31. The first row also covers humanitarian, exceptional and disability cases of one person; the second, humanitarian cases and disability cases of two persons; the third, disability cases of three persons.
+
+The Fund also links its beneficiaries to services under the name Takaful+ (p. 34-38). In 2022, 16,607 beneficiaries were insured under civil health insurance, by art. 42 of the civil health insurance regulation No. 83 of 2004; solar energy systems were installed for 5,539 households, with the Ministry of Energy and Mineral Resources; 26,917 children of beneficiary households, aged 10 to 18, joined the Makani centres run with UNICEF; and the Fund handed out 200 food parcels and 600 purchase vouchers worth 25 to 30 JD. Its training and employment programmes, for members aged 18 to 40 of beneficiary households, placed 444 persons in jobs with partners and 1,122 through the national employment platform Sajjel, and funded 502 home-based projects (p. 33).
+
+<!-- TODO (documentaliste) rapports annuels du Fonds 2017-2021 dans l'Internet Archive, non capturés ; carburants 2022 : le produit nombre × montant × 6 dépasse le total d'environ 7 % (effectifs variables au cours de la période ?) -->
 
 ## Amounts {#sec-ct-amounts}
 
@@ -55,7 +92,39 @@ Source: Ministry of Planning and International Cooperation, Rapid Social Assessm
 
 The scale of the current monthly aid is fixed by the instructions of the board of directors under art. 8 of the law.
 
-<!-- TODO (documentaliste) barème courant : instructions des aides monétaires mensuelles (2022, modifiées en 2023) et instructions de Takaful-1 non lues -->
+Under the instructions of 2022 of the Unified Cash Transfer, an eligible household receives 40 JD for the first person and 15 JD for each of the second to fifth persons, up to 100 JD a month (art. 19). When funds allow, 36 JD are added for a household with a person with a disability, a person with a chronic illness approved by the humanitarian cases committee, or an elderly person, and for families of orphans, of a prisoner, of a divorced woman and her children, or of absent or missing persons (art. 20).
+
+The amended instructions No. 5 of 2023 on financial aid for the protection of needy families, in force from 1 November 2023, compute the monthly aid by a formula (art. 36 a):
+
+$$\text{aid} = \frac{G}{N} \times (10 - m) \times F$$
+
+where $G$ is the standard poverty gap, the difference between the household's computed monthly income and the ceiling of the monthly aid, from 0 to 200 JD (art. 2); $N$ is the number of classes of need, ten; $m$ is the household's score; and $F$ is a utilisation factor equal to 1. The ten classes run from class 1 (score up to 1, need of 100 %) to class 10 (score above 9, need of 10 %) (art. 35). The share of the 200 JD gap that the aid may cover depends on household size, as @tbl-ct-coverage shows.
+
+| Household size<br>(persons) | Maximum share of the 200 JD gap covered |
+|---|---|
+| 1 | 25 % |
+| 2 | 50 % |
+| 3 | 75 % |
+| 4 or more | 100 % |
+
+: Maximum coverage of the standard gap of 200 JD, instructions of 2023 {#tbl-ct-coverage}
+
+Source: National Aid Fund, amended instructions No. 5 of 2023 on financial aid for the protection of needy families (board decision 2023/3/4 of 20 November 2023), art. 2, 35 and 36, p. 1 and 15.
+
+The instructions of 2026 on the monthly cash aid to households and persons in special cases, in force on their publication in the Official Gazette, add flat amounts for three groups. An elderly person, a woman over 60 or a man over 65, whose monthly income per person does not exceed 1.5 times the eligibility threshold of the standard household (4.8 persons) of the Unified Cash Transfer, receives 50 JD a month, and 65 JD when two or more elderly persons qualify (art. 10 and 11). Households with persons with disabilities, whose income does not exceed twice that threshold (art. 16), and humanitarian cases of chronic illness (art. 12 and 14) receive the amounts of @tbl-ct-special-cases (art. 17). These instructions set aside earlier instructions on the same groups where they conflict (art. 35).
+
+| Monthly household income<br>(JD) | 1 person<br>(JD) | 2 persons<br>(JD) | 3 or more persons<br>(JD) |
+|---|---|---|---|
+| 0-350 | 50 | 75 | 100 |
+| 351-500 | 45 | 70 | 85 |
+| 501-750 | 40 | 60 | 75 |
+| 751-970 | 40 | 50 | 65 |
+
+: Monthly aid to persons with disabilities and humanitarian cases, by household income and number of persons concerned, 2026 {#tbl-ct-special-cases}
+
+Source: National Aid Fund, instructions on the monthly cash aid to households and persons in special cases of 2026, art. 17, Official Gazette No. 6043, p. 1366.
+
+<!-- TODO (documentaliste) seuil d'éligibilité du ménage standard (4,8 personnes) absent des instructions UCT de 2022 : instructions postérieures non trouvées ; date du JO 6043 non relevée ; instructions DNU 2023 scannées, non lues -->
 
 ## What the Fund costs {#sec-ct-cost}
 
