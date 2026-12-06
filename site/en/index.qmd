@@ -14,7 +14,15 @@ These benchmarks document Jordan's taxes, social contributions and benefits, one
 
 ::: {.sommaire-parties}
 
-### III. Generation and allocation of primary income {#partie-1}
+### I. The framework {#partie-1}
+
+The aggregates against which the other volumes are read: population, national accounts, prices and public revenue.
+
+- [Framework](./framework/)
+
+  Population, gross domestic product at current and constant prices, consumer prices and tax revenue, with the deflator used to express dinars at constant 2023 prices.
+
+### III. Generation and allocation of primary income {#partie-2}
 
 Taxes on products and production: what is levied on sales and imports of goods and services.
 
@@ -22,7 +30,7 @@ Taxes on products and production: what is levied on sales and imports of goods a
 
   The general sales tax: its general rate, the special tax, zero-rated and exempt goods, the reduced rates, and its lineage since the law of 1994.
 
-### IV. Secondary distribution of income {#partie-2}
+### IV. Secondary distribution of income {#partie-3}
 
 Current taxes on income and social contributions: what households and firms pay, and the cash benefits they receive.
 

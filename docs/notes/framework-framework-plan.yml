@@ -1,0 +1,87 @@
+# Plan du chapitre « Framework » (volume framework), édition anglaise.
+# Pas de dispositif (aucun texte de loi) : le schéma Plan le permet (dispositif facultatif).
+# Matériau : docs/notes/cadre-note-documentaire.md (seule source factuelle).
+chapitre:
+  titre: Framework
+  ancre: sec-framework
+  prefixe: fw
+qmd: site/en/framework/_framework.qmd
+sections:
+  - id: in-brief
+    type: en_bref
+    titre: In brief
+    etablit: >-
+      The aggregates against which the other volumes are read, and the conventions for reading
+      them.
+    prose:
+      - >-
+        One sentence: population of 11.9 million at end-2025; GDP of 43,743 million JD in current
+        prices in 2025 (provisional); growth of 5.1 % in value and 2.8 % in volume in 2025.
+      - >-
+        Two to four points: the four families of figures (population, national accounts, prices,
+        public revenue); the implicit deflator is calculated, not published; tax revenue is given
+        for January to September only.
+  - id: population
+    type: autre
+    titre: Population
+    etablit: Year-end population, 1995-2025.
+    prose:
+      - >-
+        Table: year, population, for 1995, 2000, 2005, 2010, 2014, 2015 (census figure 9,531,700;
+        re-estimated 9,559,000), 2016, 2020, 2023, 2024, 2025. Source: Department of Statistics,
+        Statistical Yearbook of Jordan 2025, table 2.1, year-end. Say that the 2015 figure is the
+        census result and give the re-estimate in a note. Do not comment on the breaks of 2004 and
+        2015 beyond saying that the series has breaks at those dates.
+    todo:
+      - "(documentaliste) notes 5 et 7 du tableau 2.1 (ruptures de 2004 et 2015) : non lues"
+  - id: national-accounts
+    type: autre
+    titre: National accounts
+    etablit: GDP at current and constant prices, 2017-2025, and the implicit deflator.
+    prose:
+      - >-
+        Table: year, GDP at current prices, GDP at constant 2023 prices (millions of JD), implicit
+        deflator (2023 = 100). Current prices: table 23.1; constant prices: table 23.4 of the
+        yearbook. 2024 and 2025 are provisional. The deflator is calculated here as current over
+        constant, not published in the yearbook. Growth in 2025: 5.1 % in value, 2.8 % in volume.
+        National-accounts family of figures only; do not mix with budget figures.
+    todo:
+      - "(donnees) déflateur avant 2017 : à constituer"
+  - id: prices
+    type: autre
+    titre: Consumer prices
+    etablit: Consumer price index, all items, 2021-2025.
+    prose:
+      - >-
+        Table: year, index (2018 = 100, all items), 2021 to 2025 (table 22.1.4 of the yearbook).
+        One sentence on the change between 2021 and 2025 only if it follows from the figures; no
+        interpretation. State that the CPI base (2018) differs from that of the GDP deflator
+        (2023).
+    todo:
+      - "(donnees) IPC avant 2021 : à constituer"
+  - id: public-revenue
+    type: autre
+    titre: Public revenue
+    etablit: Tax revenue, January to September 2025 and 2026.
+    prose:
+      - >-
+        Table: category, January-September 2025, January-September 2026 (millions of JD): total,
+        taxes on income and profits, taxes on goods and services, taxes on international trade,
+        taxes on financial transactions. Source: Ministry of Finance, monthly bulletin of October
+        2026, table 28. The period is partial (nine months), so the figures are not annual
+        revenue and are not comparable with annual series. Budget family of figures.
+    todo:
+      - "(donnees) séries annuelles longues de recettes fiscales : à constituer"
+      - "(donnees) salaire minimum : 290 JD au 1er janvier 2025 annoncé par la presse ; décision officielle à trouver ; non repris dans le texte"
+  - id: reading-other-volumes
+    type: autre
+    titre: How to read the other volumes
+    etablit: The conversion of current dinars to constant 2023 dinars.
+    prose:
+      - >-
+        Amounts in current dinars are converted to constant 2023 dinars by dividing by the
+        implicit deflator of the national accounts table (2023 = 100) and multiplying by 100,
+        in the volumes on the general sales tax and on cash transfers. Give the formula in
+        symbols and one dated worked example from the table (e.g. 2021: deflator 95.7). The
+        deflator is calculated, and covers 2017-2025 only; earlier years are not converted.
+base_legislative: false

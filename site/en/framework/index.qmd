@@ -1,0 +1,5 @@
+---
+title: Framework
+---
+
+This volume sets out the aggregates against which the other volumes of the benchmarks are read: the population, the national accounts, consumer prices and tax revenue of Jordan. It also states how amounts in current dinars are converted to constant dinars in the volumes on the general sales tax and on cash transfers.

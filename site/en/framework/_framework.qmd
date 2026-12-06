@@ -1,0 +1,95 @@
+# Framework {#sec-framework}
+
+## In brief {#sec-fw-in-brief}
+
+Jordan had a population of 11,937,000 at the end of 2025. Gross domestic product (GDP) in 2025 was 43,743 million JD in current prices (provisional), a growth of 5.1 % in value and 2.8 % in volume over 2024.
+
+Three points frame the chapter.
+
+- Consumer prices rose by about 10 % between 2021 and 2025.
+- The implicit GDP deflator is calculated in this chapter as the ratio of current to constant GDP; the yearbook does not publish it.
+- Tax revenue is given for January to September only, and is not annual revenue.
+
+## Population {#sec-fw-population}
+
+@tbl-fw-population gives the population at the end of the year, from the Department of Statistics (*Statistical Yearbook of Jordan 2025*, table 2.1). The series has breaks in 2004 and 2015. The figure for 2015 is the census result; the population of that year has been re-estimated at 9,559,000.
+
+| Year | Population |
+|---|---|
+| 1995 | 4,264,000 |
+| 2000 | 4,857,000 |
+| 2005 | 5,758,000 |
+| 2010 | 6,698,000 |
+| 2014 | 8,804,000 |
+| 2015 | 9,531,700 |
+| 2016 | 9,798,000 |
+| 2020 | 10,806,000 |
+| 2023 | 11,516,000 |
+| 2024 | 11,734,000 |
+| 2025 | 11,937,000 |
+
+: Population at the end of the year, 1995-2025 {#tbl-fw-population}
+
+<!-- TODO (documentaliste) notes 5 et 7 du tableau 2.1 (ruptures de 2004 et 2015) : non lues -->
+
+## National accounts {#sec-fw-national-accounts}
+
+@tbl-fw-gdp gives GDP at current prices (table 23.1 of the *Statistical Yearbook of Jordan 2025*) and at constant prices with 2023 as the base year (table 23.4), in millions of JD. The figures for 2024 and 2025 are provisional. The implicit deflator is calculated here as GDP at current prices divided by GDP at constant prices, with 2023 = 100; it is not published in the yearbook. Growth in 2025 was 5.1 % in value and 2.8 % in volume.
+
+| Year | GDP at current prices | GDP at constant 2023 prices | Implicit deflator (calculated, 2023 = 100) |
+|---|---|---|---|
+| 2017 | 32,330 | 35,345 | 91.5 |
+| 2018 | 33,679 | 36,000 | 93.6 |
+| 2019 | 34,535 | 36,668 | 94.2 |
+| 2020 | 34,032 | 36,246 | 93.9 |
+| 2021 | 35,999 | 37,606 | 95.7 |
+| 2022 | 37,997 | 38,639 | 98.3 |
+| 2023 | 39,848 | 39,848 | 100.0 |
+| 2024 | 41,619 | 40,866 | 101.8 |
+| 2025 | 43,743 | 42,021 | 104.1 |
+
+: GDP at current and constant prices and implicit deflator, 2017-2025, millions of JD {#tbl-fw-gdp}
+
+<!-- TODO (donnees) déflateur avant 2017 : à constituer -->
+
+## Consumer prices {#sec-fw-prices}
+
+@tbl-fw-cpi gives the consumer price index, all items, with 2018 = 100 (table 22.1.4 of the *Statistical Yearbook of Jordan 2025*). The index rose from 102.46 in 2021 to 112.67 in 2025, an increase of about 10 % (calculated). Its base year, 2018, differs from that of the GDP deflator, 2023.
+
+| Year | Index (2018 = 100) |
+|---|---|
+| 2021 | 102.46 |
+| 2022 | 106.79 |
+| 2023 | 109.02 |
+| 2024 | 110.71 |
+| 2025 | 112.67 |
+
+: Consumer price index, all items, 2021-2025 {#tbl-fw-cpi}
+
+<!-- TODO (donnees) IPC avant 2021 : à constituer -->
+
+## Public revenue {#sec-fw-public-revenue}
+
+@tbl-fw-revenue gives tax revenue in the first nine months of 2025 and 2026, from the monthly bulletin of the Ministry of Finance of October 2026 (table 28), in millions of JD. The period is partial, from January to September: the figures are not annual revenue and cannot be compared with annual series.
+
+| Category | January-September 2025 | January-September 2026 |
+|---|---|---|
+| Total tax revenue | 5,122.0 | 5,158.3 |
+| Taxes on income and profits | 1,470.0 | 1,521.6 |
+| Taxes on goods and services | 3,383.9 | 3,338.2 |
+| Taxes on international trade | 186.6 | 212.8 |
+| Taxes on financial transactions | 81.5 | 85.7 |
+
+: Tax revenue, January-September 2025 and 2026, millions of JD {#tbl-fw-revenue}
+
+<!-- TODO (donnees) séries annuelles longues de recettes fiscales : à constituer -->
+
+<!-- TODO (donnees) salaire minimum : 290 JD au 1er janvier 2025 annoncé par la presse ; décision officielle à trouver ; non repris dans le texte -->
+
+## How to read the other volumes {#sec-fw-reading-other-volumes}
+
+The volumes on the general sales tax and on cash transfers express amounts in current dinars and, where a series is followed over time, in constant 2023 dinars. The conversion uses the implicit deflator $P_t$ of @tbl-fw-gdp (2023 = 100):
+
+$$X_t^{2023} = \frac{X_t}{P_t} \times 100$$
+
+where $X_t$ is the amount in current dinars of year $t$. For 2021, $P_{2021} = 95.7$, so 100 JD of 2021 equal $100 / 95.7 \times 100 \approx 104.5$ JD at constant 2023 prices. The deflator covers 2017 to 2025; amounts for earlier years are not converted.

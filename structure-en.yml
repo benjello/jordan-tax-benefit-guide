@@ -39,6 +39,18 @@ site:
   toc_depth: 4
   freeze: true
 parties:
+- titre: I. The framework
+  compte: cadre
+  resume: 'The aggregates against which the other volumes are read: population, national accounts,
+    prices and public revenue.'
+  volumes:
+  - slug: framework
+    titre: Framework
+    resume: 'Population, gross domestic product at current and constant prices, consumer prices and
+      tax revenue, with the deflator used to express dinars at constant 2023 prices.'
+    chapitres:
+    - index.qmd
+    - _framework.qmd
 - titre: III. Generation and allocation of primary income
   compte: revenus_primaires
   resume: 'Taxes on products and production: what is levied on sales and imports of goods and
