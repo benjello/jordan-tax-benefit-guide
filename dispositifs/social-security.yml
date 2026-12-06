@@ -64,15 +64,23 @@ etapes:
         article: art. 2 (art. 4 d), art. 64 (h)
         jo: Official Gazette, p. 5554-5557
 
+  # Texte lu le 2026-12-07 dans la reproduction du centre Adaleh (adaleh.info, Art.aspx?Typ=2&Id=1382 ;
+  # sources-mena corpus/jordanie/adaleh-ssc-loi-11-2023-ar.html), pas dans le JO lui-même.
   - periode: 2023 onwards
+    date_effet: "2023-01-01"
     nature: >
-      Law No. 11 of 2023 amends Law No. 1 of 2014; among other things, art. 59 (c) allows a
-      reduction of up to 50 per cent of the employer's old-age contribution for young Jordanians
-      under 30 not previously insured.
+      Law No. 11 of 2023 amends Law No. 1 of 2014 with effect from 1 January 2023 (art. 1). Art. 59
+      (a), as amended, sets the old-age, disability and death contributions at 11 per cent of
+      wages paid by the employer, 6.5 per cent withheld from the insured, and 17.5 per cent of the
+      contributory wage for voluntary members; the new art. 59 (c) allows private employers a
+      reduction, set by regulation and of at most 50 per cent of that contribution, for young
+      Jordanians under 30 not previously insured.
     portee: ajustement
-    statut: annonce
+    statut: verifie
     textes:
       - titre: Law No. 11 of 2023 amending the Social Security Law
+        article: art. 1, art. 6 (art. 59 a and c)
+        jo: Official Gazette No. 5851, p. 1782, 16 April 2023
 
   - periode: 2024 onwards
     nature: >
