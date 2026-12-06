@@ -14,7 +14,15 @@ These benchmarks document Jordan's taxes, social contributions and benefits, one
 
 ::: {.sommaire-parties}
 
-### IV. Secondary distribution of income {#partie-1}
+### III. Generation and allocation of primary income {#partie-1}
+
+Taxes on products and production: what is levied on sales and imports of goods and services.
+
+- [General sales tax](./sales-tax/)
+
+  The general sales tax: its general rate, the special tax, zero-rated and exempt goods, the reduced rates, and its lineage since the law of 1994.
+
+### IV. Secondary distribution of income {#partie-2}
 
 Current taxes on income and social contributions: what households and firms pay, and the cash benefits they receive.
 

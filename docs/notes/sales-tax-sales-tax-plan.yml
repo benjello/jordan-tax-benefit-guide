@@ -1,0 +1,110 @@
+# Plan du chapitre « General sales tax » (volume sales-tax), édition anglaise.
+dispositif: dispositifs/taxe-ventes.yml
+# Matériau : docs/notes/gst-note-documentaire.md (seule source factuelle).
+chapitre:
+  titre: General sales tax
+  ancre: sec-sales-tax
+  prefixe: gst
+qmd: site/en/sales-tax/_sales_tax.qmd
+date_etat: "2023-01-01"
+sections:
+  - id: in-brief
+    type: en_bref
+    titre: In brief
+    etablit: >-
+      A tax on the supply and import of goods and services, governed by General Sales Tax Law No. 6
+      of 1994 as amended, with a general rate of 16 % in the consolidated law, a special tax on
+      goods of Schedule 1, zero-rated and exempt goods, and reduced rates set out in schedules.
+    prose:
+      - >-
+        One sentence: Law No. 6 of 1994 levies the tax on the supply and import of goods and
+        services at a general rate, which is 16 % in the consolidated law (art. 6 a). Say nothing
+        of when or by which text the rate moved from 13 % to 16 %.
+      - >-
+        Two to four points: special tax on goods of Schedule 1 (art. 6 b); zero rate (Schedule 2,
+        art. 7 a) and exemptions (Schedule 3, art. 7 b); rates of 2, 4, 5 and 10 % in schedules
+        and 7 % on services in development zones; receipts of 4.24 billion JD in 2024 (budget
+        line 1141). Gaps only in TODOs.
+  - id: how-it-works
+    type: calcul
+    titre: How the tax works
+    etablit: >-
+      The general rate, the special tax, the zero rate, the exemptions and the reduced rates.
+    prose:
+      - >-
+        General rate: 16 % on the supply or import of goods and services (art. 6 a). Registered
+        person and tax zone defined as in the note's glossary (art. 2). The 13 % rate is a
+        historical rate (see the reforms), not repeated here.
+      - >-
+        Special tax on goods of Schedule 1 (art. 6 b): rates are fixed by regulation; give no rate.
+        Zero rate (Schedule 2, art. 7 a: goods of the schedule, sales in free zones, exports) and
+        exemptions (Schedule 3, art. 7 b). Rates of 2, 4, 5 and 10 % appear in the titles of
+        schedules; state only that, with no legal basis. 7 % on services consumed in development
+        zones (Regulation No. 120 of 2015, art. 4).
+      - >-
+        Table of rates: object, rate, provision. One row per item above; rate cell empty or
+        "set by regulation" for the special tax.
+    todo:
+      - "(documentaliste) taux de la taxe spéciale (tableau 1) : absents du corpus ; tableau 1 et annexes anglaises non disponibles"
+      - "(juriste) base légale des taux de 2, 4, 5 et 10 % : non citée par les tableaux"
+  - id: reforms
+    type: reformes
+    titre: The major reforms
+    etablit: >-
+      Law No. 6 of 1994 is the rupture; Law No. 36 of 2000 (13 %) is a stage; the amendments of
+      2002-2012 and Regulation No. 120 of 2015 are adjustments.
+    prose:
+      - >-
+        Law No. 6 of 1994 (Official Gazette No. 3970, p. 1037, 31 May 1994; art. 1 in force on
+        publication) replaces Consumption Tax Law No. 34 of 1988 (art. 76). Law No. 36 of 2000
+        sets the general rate at 13 % from 1 January 2001 (art. 6 a). Context and object of each
+        reform: no source, TODO.
+      - >-
+        Between reforms (2002-2012): temporary laws 25/2002 and 23/2003 made permanent by 32/2008
+        and 25/2009, laws 5/2004 and 32/2004, temporary law 29/2009 (residence, rates unchanged),
+        law 26/2012, the last amendment listed. State that the rate in force in the consolidated
+        law is 16 %; do not date or attribute the change from 13 %.
+    blocs:
+      - type: reformes
+      - type: registre
+        titre: "General sales tax laws, 1994-2015: texts, entry into force and Official Gazette reference"
+        ancres: true
+    todo:
+      - "(documentaliste) texte et date du passage de 13 % à 16 % : non identifiés (lois 23/2003 et 25/2009 absentes du corpus)"
+      - "(documentaliste) contexte et objet de chaque réforme : aucune source d'époque dans la note"
+      - "(documentaliste) numéros et dates du JO des lois 1995-2012 : annoncés par la consolidation, vérifiés pour 36/2000 et 29/2009 seulement"
+      - "(documentaliste) aucune modification postérieure à 2012 listée ; JO du règlement 120/2015 : seule la page 9429 est connue"
+  - id: law-in-force
+    type: etat_du_droit
+    titre: The law in force
+    etablit: >-
+      The consolidated law of 2022 (Arabic) and 2023 (English), the texts in force and the rates.
+    prose:
+      - >-
+        The state of the law is that of the consolidated texts (Arabic 2022, English 2023), which
+        list no amendment after Law No. 26 of 2012; present the general rate of 16 % and refer
+        back to the table of rates without repeating it.
+      - >-
+        Population covered (registered persons): no figure in the note; leave a TODO.
+    blocs:
+      - type: etat_du_droit
+        date: "2023-01-01"
+    todo:
+      - "(donnees) nombre de personnes enregistrées : source à trouver"
+  - id: yield
+    type: rendement
+    titre: What the tax yields
+    etablit: >-
+      Receipts of the general sales tax in the budget laws, 2019-2028, in current dinars.
+    prose:
+      - >-
+        Series of line 1141 of the revenue tables of the budget laws, in current JD: actual 2019,
+        2022 and 2024; revised 2025; budget 2025; forecast 2026; projections 2027 and 2028. Say
+        these are budget figures. Table with year, status of the figure, amount in JD; source
+        (budget law and table) in a note under the table. Line 1141 is the sum of sub-lines 001
+        to 004. No constant-price series: TODO.
+    todo:
+      - "(donnees) rendement 2009-2017 : ligne 1141 des lois de budget non lue (scans) ; 2020, 2021 et 2023 non relevés"
+      - "(donnees) série en JD constants et en part du PIB : à constituer (aucune série dans data/seriescache)"
+      - "(donnees) dépenses fiscales 2019-2020 (rapport du ministère des Finances, 2022) : GST intérieure 1 104,6 et 1 060,7 ; importation 461,9 et 495,6 ; unité non écrite (millions de JD vraisemblable) ; à confirmer avant toute présentation"
+base_legislative: false

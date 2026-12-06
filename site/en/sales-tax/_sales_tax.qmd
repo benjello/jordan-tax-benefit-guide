@@ -1,0 +1,84 @@
+# General sales tax {#sec-sales-tax}
+
+## In brief {#sec-gst-in-brief}
+
+General Sales Tax Law No. 6 of 1994 taxes the supply and import of goods and services at a general rate, which is 16 % in the consolidated law (art. 6 a). The law replaced the consumption tax of Law No. 34 of 1988 (art. 76) and has been amended repeatedly since, the last amendment listed in the consolidated text being Law No. 26 of 2012.
+
+Four points frame the chapter.
+
+- A special tax applies to the goods of Schedule 1, at rates set by regulation (art. 6 b).
+- Goods of Schedule 2, sales in free zones and exports are zero-rated (art. 7 a); goods of Schedule 3 are exempt (art. 7 b).
+- Schedules carry further rates of 2, 4, 5 and 10 %, and services consumed in development zones are taxed at 7 %.
+- The tax yielded 4.24 billion JD in 2024, according to the revenue tables of the budget law (line 1141).
+
+## How the tax works {#sec-gst-how-it-works}
+
+The tax is levied on the supply and import of goods and services. A registered person is a person entered with the tax administration, and the tax zone is the territory outside the development zones, the Aqaba zone, the free zones, the duty-free shops and the warehouses (art. 2). The general rate is 16 % (art. 6 a). Other rates and treatments depart from it by object, as set out in @tbl-gst-rates.
+
+| Object | Rate | Provision |
+|---|---|---|
+| Supply or import of goods and services | 16 % (general rate) | art. 6 a |
+| Goods of Schedule 1 | Special tax, specific or ad valorem rates set by regulation | art. 2, 6 b |
+| Goods of Schedule 2, sales in free zones, exports | 0 % (zero-rated) | art. 7 a |
+| Goods of Schedule 3 | Exempt | art. 7 b |
+| Goods and services listed in schedules whose titles state 2, 4, 5 and 10 % | 2 %, 4 %, 5 % and 10 % | schedules of the consolidated law |
+| Services consumed in development zones | 7 % | Regulation No. 120 of 2015, art. 4 |
+
+: Rates and treatments under the general sales tax, consolidated law of 2022-2023 {#tbl-gst-rates}
+
+The special tax of art. 6 b is distinct from the general rate: it applies to the goods of Schedule 1 at specific or ad valorem rates fixed by regulation. The schedules of the consolidated law carry reduced rates of 2, 4, 5 and 10 % in the titles of their tables. Services consumed in development zones are taxed at 7 % by art. 4 of Regulation No. 120 of 2015.
+
+<!-- TODO (documentaliste) taux de la taxe spéciale (tableau 1) : absents du corpus ; tableau 1 et annexes anglaises non disponibles -->
+
+<!-- TODO (juriste) base légale des taux de 2, 4, 5 et 10 % : non citée par les tableaux -->
+
+## The major reforms {#sec-gst-reforms}
+
+The tax rests on one rupture, Law No. 6 of 1994, published in Official Gazette No. 3970 (p. 1037) on 31 May 1994 and in force on publication (art. 1). It replaces the consumption tax of Law No. 34 of 1988 (art. 76) by a tax on the supply and import of goods and services, with a special tax, a zero rate and exemptions defined by schedule (art. 6 and 7). Law No. 36 of 2000 then sets the general rate at 13 % from 1 January 2001 (art. 6 a; Official Gazette No. 4457, 1 October 2000). The table summarises the text classified as a rupture.
+
+{{< include _gen/gst-reforms-reformes.md >}}
+
+Between 2002 and 2012 the law is amended by a series of texts. Temporary laws No. 25 of 2002 and No. 23 of 2003 are made permanent by Laws No. 32 of 2008 and No. 25 of 2009, and Laws No. 5 and No. 32 of 2004 also amend art. 6. Temporary Law No. 29 of 2009, in force on 1 January 2010, amends the definition of residence and leaves the rates unchanged. Law No. 26 of 2012 is the last amendment listed in the consolidated text. The general rate in force in the consolidated law is 16 %. Regulation No. 120 of 2015 later sets the 7 % rate for services consumed in development zones.
+
+{{< include _gen/gst-reforms-registre.md >}}
+
+<!-- TODO (documentaliste) texte et date du passage de 13 % à 16 % : non identifiés (lois 23/2003 et 25/2009 absentes du corpus) -->
+
+<!-- TODO (documentaliste) contexte et objet de chaque réforme : aucune source d'époque dans la note -->
+
+<!-- TODO (documentaliste) numéros et dates du JO des lois 1995-2012 : annoncés par la consolidation, vérifiés pour 36/2000 et 29/2009 seulement -->
+
+<!-- TODO (documentaliste) aucune modification postérieure à 2012 listée ; JO du règlement 120/2015 : seule la page 9429 est connue -->
+
+## The law in force {#sec-gst-law-in-force}
+
+The law in force is that of the consolidated texts, published in Arabic in 2022 and in English in 2023. They list no amendment after Law No. 26 of 2012. The general rate is 16 %, and the other rates and treatments are those of @tbl-gst-rates. The table below lists the texts that apply and what each contributes.
+
+{{< include _gen/gst-law-in-force-etat-du-droit.md >}}
+
+<!-- TODO (donnees) nombre de personnes enregistrées : source à trouver -->
+
+## What the tax yields {#sec-gst-yield}
+
+Line 1141 of the revenue tables of the budget laws records the receipts of the general sales tax. These are budget figures, in current dinars: the actual receipts of 2019, 2022 and 2024, then the revised figure and the budget of 2025, the forecast of 2026 and the projections of 2027 and 2028. Receipts rise from 3.30 billion JD in 2019 to 4.24 billion JD in 2024, and the budget laws project 5.66 billion JD for 2028.
+
+| Year | Status of the figure | Receipts<br>(JD, current) |
+|---|---|---|
+| 2019 | Actual | 3,302,388,569 |
+| 2022 | Actual | 4,167,526,060 |
+| 2024 | Actual | 4,238,401,462 |
+| 2025 | Revised | 4,712,000,000 |
+| 2025 | Budget | 4,849,000,000 |
+| 2026 | Forecast | 5,176,000,000 |
+| 2027 | Projection | 5,450,000,000 |
+| 2028 | Projection | 5,655,000,000 |
+
+: Receipts of the general sales tax, line 1141 of the budget laws, 2019-2028 {#tbl-gst-yield}
+
+Source: revenue tables (table 8) of the budget laws of 2021 (actual 2019), 2024 (actual 2022) and 2026 (actual 2024, revised and budget 2025, forecast 2026, projections 2027-2028). Line 1141 is the sum of sub-lines 001 to 004.
+
+<!-- TODO (donnees) rendement 2009-2017 : ligne 1141 des lois de budget non lue (scans) ; 2020, 2021 et 2023 non relevés -->
+
+<!-- TODO (donnees) série en JD constants et en part du PIB : à constituer (aucune série dans data/seriescache) -->
+
+<!-- TODO (donnees) dépenses fiscales 2019-2020 (rapport du ministère des Finances, 2022) : GST intérieure 1 104,6 et 1 060,7 ; importation 461,9 et 495,6 ; unité non écrite (millions de JD vraisemblable) ; à confirmer avant toute présentation -->

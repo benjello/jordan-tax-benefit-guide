@@ -39,6 +39,18 @@ site:
   toc_depth: 4
   freeze: true
 parties:
+- titre: III. Generation and allocation of primary income
+  compte: revenus_primaires
+  resume: 'Taxes on products and production: what is levied on sales and imports of goods and
+    services.'
+  volumes:
+  - slug: sales-tax
+    titre: General sales tax
+    resume: 'The general sales tax: its general rate, the special tax, zero-rated and exempt goods,
+      the reduced rates, and its lineage since the law of 1994.'
+    chapitres:
+    - index.qmd
+    - _sales_tax.qmd
 - titre: IV. Secondary distribution of income
   compte: distribution_secondaire
   resume: 'Current taxes on income and social contributions: what households and firms pay, and
