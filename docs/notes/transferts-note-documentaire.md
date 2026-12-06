@@ -36,6 +36,21 @@ famille (Banque mondiale, 2018) ; plafond Takaful 136 JD par mois pour trois per
 Guide citoyen 2027 (p.13) : programme « passer de l'aide à la productivité » pour les bénéficiaires du
 NAF (titre seulement).
 
+## 1 bis. Textes et montants (ajout du 2026-12-06)
+
+- Loi du NAF n° 36 de 1986 (faolex-loi-36-1986-nationale-aide-ar-en.pdf, copie FAOLEX, source
+  secondaire ; numéro et année : annonce, OCR illisible). Art. 8 : le conseil d'administration
+  fixe par instructions les catégories ayant droit à l'aide, leurs conditions et le montant ou la
+  nature de l'aide (verifie). Art. 6 : ressources du fonds, dont les crédits de la loi de budget.
+- Transferts d'urgence 2021 (ministère de la Planification, évaluation sociale du financement
+  additionnel, mop-ect-rsa-additional-financing-ar-2021.pdf, p.9 et 26, verifie) : 136 JD par mois
+  pour un ménage de 3 personnes ou plus, 70 JD pour 2, 50 JD pour 1, pendant 6 mois, alignés sur le
+  plafond de Takaful ; conditions : revenu par personne inférieur à 100 JD par mois (p.7, 9).
+- Banque mondiale, article du 17/10/2024 (en ligne, non capturé) : budget des transferts récurrents
+  passé de 100 à 240 millions de JD entre 2019 et 2023 (secondaire).
+- Barème courant : instructions des aides monétaires mensuelles (2022), modifiées en 2023 ;
+  instructions de Takaful-1 : sur naf.gov.jo, non lues.
+
 ## 2. Subventions (loi de budget 2026, tableau 6 « خلاصة الموازنة », p.8) — verifie
 
 | Ligne | 2024 réalisé | 2025 budget et réestimé | 2026 | 2027 | 2028 |

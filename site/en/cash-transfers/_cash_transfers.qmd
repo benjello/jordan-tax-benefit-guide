@@ -1,0 +1,81 @@
+# Cash transfers {#sec-cash-transfers}
+
+## In brief {#sec-ct-in-brief}
+
+The National Aid Fund Law creates the National Aid Fund, financed mainly by appropriations of the budget law (art. 6). Its board of directors sets by instructions the categories entitled to aid, their conditions and the amount or nature of the aid (art. 8). The Fund pays the cash transfers described in this chapter.
+
+Three points frame the chapter.
+
+- Two emergency programmes, Takaful-2 and Takaful-3, pay temporary transfers in 2020 and 2021 and close in December 2021.
+- Takaful-1 is renamed Unified Cash Transfer in 2024 and reaches 194,137 households in May 2025.
+- The budget of the Fund is 259.2 million JD in 2024 (actual figure of chapter 2802 of the budget law), about 284 million JD a year in the budget laws for 2025 to 2028.
+
+## The National Aid Fund and its law {#sec-ct-fund-and-law}
+
+The National Aid Fund Law of 1986 is the text on which the transfers rest. It creates the Fund and states its resources, which include the appropriations of the budget law (art. 6). It does not fix the aid itself: the board of directors of the Fund sets by instructions the categories of persons entitled to aid, the conditions of entitlement and the amount or nature of the aid (art. 8). The scale of the transfers is therefore a matter of instructions, set out in the section on amounts.
+
+
+{{< include _gen/ct-fund-and-law-reformes.md >}}
+
+<!-- TODO (documentaliste) texte en vigueur du Fonds et de l'UCT (loi, règlement, instructions) et date ; antécédent et contexte de la loi de 1986 -->
+
+## The programmes and the households covered {#sec-ct-programmes}
+
+Three programmes, all paid through the Fund, appear in @tbl-ct-programmes. Takaful-2 and Takaful-3 are temporary emergency transfers; the Unified Cash Transfer is the name taken in 2024 by Takaful-1.
+
+| Programme | Period | Households covered |
+|---|---|---|
+| Takaful-2 (emergency transfers) | 2020 | 241,332 |
+| Takaful-3 (emergency transfers) | 2021 | 155,376 |
+| Unified Cash Transfer (formerly Takaful-1) | May 2025 | 194,137, of which 51,437 from the former programme of the Fund and more than 20,000 new households |
+
+: Programmes of cash transfers and households covered {#tbl-ct-programmes}
+
+Source: World Bank, implementation support mission, project P173974, 2025, p. 1-3. The temporary transfers close in December 2021.
+
+Of the beneficiaries of the Unified Cash Transfer in 2022, 74 % had received Takaful-2 or Takaful-3. Over its whole duration the project covered 455,913 households against a target of 400,000, of which 19.3 % were headed by a woman, and 109,327 workers received wage subsidies under the project.
+
+<!-- TODO (documentaliste) conditions d'éligibilité et ciblage de Takaful-1 et de l'UCT : instructions sur naf.gov.jo non lues -->
+
+<!-- TODO (documentaliste) rapports annuels du Fonds : naf.gov.jo non accessible par script -->
+
+## Amounts {#sec-ct-amounts}
+
+In 2021 the emergency transfer pays a monthly amount that depends on the size of the household, for six months. The amounts are aligned on the ceiling of Takaful, and the transfer is paid to households whose income is below 100 JD a month per person, as @tbl-ct-amounts shows.
+
+| Household size<br>(persons) | Monthly amount<br>(JD) |
+|---|---|
+| 3 or more | 136 |
+| 2 | 70 |
+| 1 | 50 |
+
+: Monthly amount of the emergency cash transfer, 2021, for six months {#tbl-ct-amounts}
+
+Source: Ministry of Planning and International Cooperation, Rapid Social Assessment of the Emergency Cash Transfer additional financing, 2021, p. 7, 9 and 26.
+
+The scale of the current monthly aid is fixed by the instructions of the board of directors under art. 8 of the law.
+
+<!-- TODO (documentaliste) barème courant : instructions des aides monétaires mensuelles (2022, modifiées en 2023) et instructions de Takaful-1 non lues -->
+
+## What the Fund costs {#sec-ct-cost}
+
+The budget of the Fund is chapter 2802 of the budget laws, in current expenditure. @tbl-ct-cost gives the actual figure of 2024, the budget and the revised figure of 2025, the budget of 2026 and the indicative figures of 2027 and 2028. The budget stays close to 284 million JD from 2025 to 2028. For 2024, the only year with an actual figure, the amount in dinars of 2023 is 254.6 million JD.
+
+| Year | Status of the figure | Budget of the Fund<br>(JD, current) | Budget of the Fund<br>(million JD of 2023) |
+|---|---|---|---|
+| 2024 | Actual | 259,190,669 | 254.6 |
+| 2025 | Budget | 284,204,000 | |
+| 2025 | Revised | 283,690,000 | |
+| 2026 | Budget | 284,638,000 | |
+| 2027 | Indicative | 284,702,000 | |
+| 2028 | Indicative | 284,765,000 | |
+
+: Budget of the National Aid Fund, chapter 2802, 2024-2028 {#tbl-ct-cost}
+
+Source: budget laws of 2025 (table, p. 3) and 2026 (tables, p. 3 and 14); the 2026 total of 285,189,000 JD includes 551,000 JD of capital expenditure. Constant dinars: the 2024 amount divided by the implicit GDP deflator of 101.8 (2023 = 100), computed as current over constant GDP from the *Statistical Yearbook of Jordan 2025*; the deflator is not published, and the 2024 national accounts are provisional, so the constant figure is a calculation on provisional accounts.
+
+The budget law of 2022 attributes 87,000,000 JD to the Fund among its estimated expenditure for children. That amount is the share of the Fund's spending imputed to children, not the budget of the Fund.
+
+<!-- TODO (donnees) série 2019-2023 du budget du Fonds en JD courants et constants (lois de budget antérieures non relevées) ; déflateur 2025-2028 non réalisé -->
+
+<!-- TODO (documentaliste) hausse du budget des transferts récurrents de 100 à 240 millions de JD entre 2019 et 2023 : source secondaire (Banque mondiale, 17 octobre 2024) non capturée -->

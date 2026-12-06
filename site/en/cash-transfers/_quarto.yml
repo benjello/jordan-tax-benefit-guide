@@ -1,0 +1,39 @@
+# Généré par socle-structurer (socle.structure) — ne pas éditer à la main.
+project:
+  type: book
+  output-dir: _site
+lang: en
+book:
+  title: Cash transfers
+  author: Mahdi Ben Jelloul
+  page-footer:
+    center: '[Home](../index.html) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en)'
+  chapters:
+  - index.qmd
+  - _cash_transfers.qmd
+bibliography:
+- references.json
+csl: precis-en.csl
+format:
+  html:
+    theme:
+    - cosmo
+    include-after-body:
+    - _socle_infobulles.html
+    include-before-body:
+    - _socle_fil.html
+    fig-cap-location: top
+    tbl-cap-location: top
+    number-depth: 4
+    toc: true
+    toc-depth: 4
+crossref:
+  fig-title: Figure
+  tbl-title: Table
+  fig-prefix: figure
+  tbl-prefix: table
+  title-delim:  —
+execute:
+  echo: false
+  warning: false
+  freeze: auto

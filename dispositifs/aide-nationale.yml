@@ -1,0 +1,45 @@
+# Dispositif « transferts monétaires du Fonds national d'aide » (Jordanie).
+# Chapitre site/en/cash-transfers/_cash_transfers.qmd (anglais).
+# Source unique : docs/notes/transferts-note-documentaire.md.
+
+id: aide-nationale
+titre: Cash transfers of the National Aid Fund
+etapes:
+  - id: loi-1986
+    periode: 1986 onwards
+    date_effet: "1986"
+    nature: >
+      The National Aid Fund Law creates the National Aid Fund, financed mainly by appropriations of
+      the budget law (art. 6). Its board of directors sets by instructions the categories entitled
+      to aid, their conditions and the amount or nature of the aid (art. 8).
+    portee: rupture
+    rupture: true
+    statut: annonce
+    textes:
+      - titre: National Aid Fund Law No. 36 of 1986
+        article: art. 6 (resources), art. 8 (instructions on categories, conditions and amounts)
+
+  - periode: 2020-2021
+    nature: >
+      Temporary emergency cash transfers: Takaful-2 reaches 241,332 households in 2020 and
+      Takaful-3 155,376 households in 2021. In 2021 the emergency transfer pays 136 dinars a month
+      to households of three or more, 70 dinars to two persons and 50 dinars to one person, for six
+      months, for households with an income below 100 dinars a month per person. The temporary
+      transfers end in December 2021.
+    portee: etape
+    statut: verifie
+    textes:
+      - titre: Ministry of Planning and International Cooperation, Rapid Social Assessment of the Emergency Cash Transfer additional financing (2021)
+        article: p. 7, 9 and 26
+
+  - id: uct-2024
+    periode: 2024 onwards
+    date_effet: "2024"
+    nature: >
+      The Takaful-1 programme is renamed the Unified Cash Transfer in 2024; it reaches 194,137
+      households in May 2025, of which 51,437 transferred from the Fund's former programme.
+    portee: etape
+    statut: verifie
+    textes:
+      - titre: World Bank, implementation support mission, project P173974 (2025)
+        article: p. 1-3

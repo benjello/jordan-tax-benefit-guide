@@ -34,4 +34,8 @@ Current taxes on income and social contributions: what households and firms pay,
 
   Contributions to the Social Security Corporation and the pensions they finance: rates by branch, wage ceiling, reductions for young workers, and the old-age and early pensions.
 
+- [Cash transfers](./cash-transfers/)
+
+  The cash transfers of the National Aid Fund: the law of 1986, the emergency transfers of 2020-2021, the Unified Cash Transfer, the households covered and the budget of the Fund.
+
 :::
