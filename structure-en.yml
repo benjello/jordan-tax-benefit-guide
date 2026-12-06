@@ -51,3 +51,4 @@ parties:
       amendment.'
     chapitres:
     - index.qmd
+    - _income_tax.qmd

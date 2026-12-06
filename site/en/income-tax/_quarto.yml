@@ -10,6 +10,7 @@ book:
     center: '[Home](../index.html) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en)'
   chapters:
   - index.qmd
+  - _income_tax.qmd
 bibliography:
 - references.json
 csl: precis-en.csl

@@ -4,5 +4,7 @@ This volume documents Jordan's personal income tax: the current law, its schedul
 exemptions, and the lineage of the successive income tax laws that preceded it. The tax is
 governed today by Income Tax Law No. 34 of 2014, amended by Law No. 38 of 2018.
 
-The chapters are in preparation. Each will tie every rule to the text that lays it down, and each
-text to its publication in the *Official Gazette*.
+The [personal income tax](_income_tax.html) chapter presents the lineage of the laws, the
+computation of the tax, the four successive schedules and the law on 1 January 2020. It ties each
+rule to the text that lays it down, and each text to its publication in the *Official Gazette*
+where that reference is known.
