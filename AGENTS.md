@@ -1,0 +1,24 @@
+# Consignes pour les agents — repères socio-fiscaux (Jordanie), édition anglaise
+
+Renvois seulement : le contenu vit dans le README, les notes et le socle.
+
+- **Démarrer une session** : `uv run --project ../socle-socio-fiscal socle-session demarrer .`
+- **Backlog** : `docs/notes/backlog-2026-12-06.md`. Tout report y va, jamais seulement dans la conversation.
+- **Sources** : le registre et le corpus sont dans `../sources-mena` (section `jordanie` de
+  `sources/registre.yml`, PDF dans `corpus/jordanie/`, index plein texte :
+  `../sources-mena/scripts/session.sh index chercher '<mot>' --pays jordanie`). Rien n'est copié ici.
+- **Langue** : le site est en **anglais** (`structure-en.yml`, `site/en/`). Les textes de loi font
+  foi en **arabe** ; les traductions anglaises de l'ISTD sont non officielles : citer l'arabe,
+  donner l'anglais comme aide.
+- **Agents** : génériques du socle, câblés par `socle.toml` (`socle-agents --configurer .`) ;
+  ne jamais éditer les fichiers générés. Modèles les moins coûteux d'abord ; pas d'agent opus
+  (architecte, rédacteur) sans accord de l'humain.
+
+## Invariants
+
+- Toujours `uv run` pour Python.
+- Aucune affirmation sans source vérifiée ; chaque texte rattaché à sa publication au Journal
+  officiel (numéro, date, page). L'archive du JO jordanien n'est pas en ligne : référence au JO
+  telle que citée par le texte lui-même, statut `annonce` tant qu'elle n'est pas vue.
+- Aucune donnée ni PDF versionnés.
+- Ne pas committer sans relecture humaine, sauf consigne explicite.

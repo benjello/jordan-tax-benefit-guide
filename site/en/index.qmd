@@ -1,0 +1,25 @@
+---
+title: Socio-Fiscal Benchmarks — Jordan
+subtitle: Taxation and social protection, from the law
+format:
+  html:
+    include-in-header: _socle_accueil.html
+---
+
+::: {.objet-precis}
+These benchmarks document Jordan's taxes, social contributions and benefits, one scheme at a time: their history, the laws that govern them — each tied to its publication in the *Official Gazette* (al-Jarida al-Rasmiya) — and the figures where schedules or series exist. Laws are authoritative in Arabic; English translations, where cited, are unofficial. Every statement refers to the text or source on which it rests, so that the reader can check it.
+:::
+
+## Parts
+
+::: {.sommaire-parties}
+
+### IV. Secondary distribution of income {#partie-1}
+
+Current taxes on income and social contributions: what households and firms pay, and the cash benefits they receive.
+
+- [Income tax](./income-tax/)
+
+  The personal income tax: its schedule, allowances and exemptions, and its lineage through successive income tax laws, from the Mandate period to the law of 2014 and its 2018 amendment.
+
+:::

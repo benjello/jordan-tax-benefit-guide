@@ -1,0 +1,57 @@
+corpus/
+*.pdf
+*.xls
+*.xlsx
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+.DS_Store
+
+# Quarto
+site/_site/
+.quarto/
+**/.quarto/
+
+# figures générées au rendu
+site/figures/
+site/_fig/
+site/.figcache/
+
+# script des infobulles injecté par socle-assembler
+**/_socle_infobulles.html
+**/_socle_fil.html
+**/_socle_accueil.html
+
+# artefacts à la racine de site/ (régénérés ; les volumes ont les leurs)
+/site/_glossaire.qmd
+/site/_glossaire.infobulles.html
+/site/precis.csl
+
+# configuration pi générée par socle-agents (propre à la machine)
+.pi/settings.json
+
+# Données : jamais versionnées (corpus, microdonnées, tableurs, archives, scans)
+data/raw/
+donnees/
+*.sav
+*.dta
+*.sas7bdat
+*.parquet
+*.zip
+*.7z
+*.doc
+*.docx
+*.tif
+*.tiff
+.claude/settings.local.json
+
+# Rendu assemblé et sorties de livres
+local_site/
+**/_site/
+site/*/index.html
+site/*/index_files/

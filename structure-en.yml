@@ -1,0 +1,53 @@
+# Manifeste multi-book (schéma socle.structure) — Jordanie, édition anglaise.
+# Engendre les _quarto.yml des volumes + l'accueil :
+#   uv run socle-structurer --manifeste structure-en.yml --racine site
+# Plan : séquence des comptes nationaux (gabarit du socle) ; les comptes sans volume sont
+# annoncés « forthcoming ». Libellés de navigation du socle (français par défaut) surchargés ici.
+site:
+  titre: Socio-Fiscal Benchmarks — Jordan
+  sous_titre: Taxation and social protection, from the law
+  auteur: Mahdi Ben Jelloul
+  langue: en
+  langues:
+  - en
+  langue_defaut: en
+  csl: precis-en.csl  # copie locale de precis.csl en locale en-GB, à remonter au socle
+  theme:
+  - cosmo
+  crossref:
+    fig: Figure
+    tbl: Table
+  pied_de_page: '[Home](../index.html) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en)'
+  libelle_accueil: Home
+  titre_parties: Parts
+  titre_pages: Other pages
+  libelle_vues: Views
+  libelle_a_venir: forthcoming
+  mention_autre_edition: ({langue})
+  gabarit_parties: sequence-comptes
+  comptes_vides: a_venir
+  bibliography:
+  - references.json
+  objet: 'These benchmarks document Jordan''s taxes, social contributions and benefits, one
+    scheme at a time: their history, the laws that govern them — each tied to its publication in
+    the *Official Gazette* (al-Jarida al-Rasmiya) — and the figures where schedules or series exist.
+    Laws are authoritative in Arabic; English translations, where cited, are unofficial. Every
+    statement refers to the text or source on which it rests, so that the reader can check it.'
+  pages_generales:
+  - index
+  number_depth: 4
+  toc_depth: 4
+  freeze: true
+parties:
+- titre: IV. Secondary distribution of income
+  compte: distribution_secondaire
+  resume: 'Current taxes on income and social contributions: what households and firms pay, and
+    the cash benefits they receive.'
+  volumes:
+  - slug: income-tax
+    titre: Income tax
+    resume: 'The personal income tax: its schedule, allowances and exemptions, and its lineage
+      through successive income tax laws, from the Mandate period to the law of 2014 and its 2018
+      amendment.'
+    chapitres:
+    - index.qmd
