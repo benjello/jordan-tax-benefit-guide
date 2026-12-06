@@ -11,7 +11,7 @@ etapes:
   - periode: 1933-1964
     nature: >
       Successive income tax laws of 1933 (in force from April 1933), No. 50 of 1951, No. 12 of 1954
-      and No. 25 of 1964 (in force from 1 April 1964). Their schedules are not yet established.
+      and No. 25 of 1964 (in force from 1 April 1964).
     portee: etape
     statut: annonce
     textes:
@@ -22,8 +22,7 @@ etapes:
 
   - periode: 1982-1984
     nature: >
-      A temporary income tax law, No. 34 of 1982, is cited by the current law; its text has not
-      been found.
+      A temporary income tax law, No. 34 of 1982, is cited by the current law.
     portee: ajustement
     statut: annonce
     textes:

@@ -1,0 +1,159 @@
+# Plan du chapitre « Social security » (volume social-security), édition anglaise.
+dispositif: dispositifs/securite-sociale.yml
+# Matériau : docs/notes/securite-sociale-note-documentaire.md (seule source factuelle).
+chapitre:
+  titre: Social security contributions and pensions
+  ancre: sec-social-security
+  prefixe: ss
+qmd: site/en/social-security/_social_security.qmd
+date_etat: "2024-09-01"
+sections:
+  - id: in-brief
+    type: en_bref
+    titre: In brief
+    etablit: >-
+      Compulsory social insurance run by the Social Security Corporation under Law No. 1 of 2014:
+      contributions by branch, split between employer and employee, on wages up to an indexed
+      ceiling, and the pensions they finance.
+    prose:
+      - >-
+        One sentence: Social Security Law No. 1 of 2014, as amended in 2019 and 2023 and by the
+        regulations of 2024, levies contributions of 14.25 % (employer) and 7.5 % (employee) of
+        wages, subject to a ceiling.
+      - >-
+        Two to four points: rates by branch; ceiling of 3,000 JD revised each January according to
+        inflation (no current value); reductions for young workers; old-age pension at 60 (men) and
+        55 (women). Say what the note does not establish only as a gap in a TODO, never as a
+        statement in the text.
+  - id: calculation
+    type: calcul
+    titre: How contributions are computed
+    etablit: >-
+      Contribution rate by branch, employer and employee shares, totals, and the wage ceiling on
+      which they are levied.
+    prose:
+      - >-
+        Table by branch (old age, disability and death 11 / 6.5; work injuries 2 / none; maternity
+        0.75 / none; unemployment 0.5 / 1), with the totals 14.25 % and 7.5 % (excluding military
+        personnel and hazardous occupations). Old-age rate: rises by 0.5 point (employer) and 0.25
+        point (employee) each 1 January from 2014 up to 11 and 6.5 (art. 59). Hazardous
+        occupations: employer +1 point. Voluntary insured: 14.5 % (ceiling 17.5 %). Military
+        personnel: employer 17 %, employee 6.5 %; do not give the growth-linked rule beyond what
+        the note states.
+      - >-
+        Wage ceiling: 3,000 JD (art. 20 a), revised each January according to inflation (art. 20
+        b); 5,000 JD for the cases of art. 20 c and for military personnel. State no current value
+        and compute no maximum contribution. Health: not quantified, enters into force by decision
+        of the Council of Ministers (art. 3); say only that.
+    todo:
+      - "(documentaliste) valeur courante du plafond indexé : non trouvée ; ne calculer aucune cotisation maximale"
+      - "(documentaliste) taux de la branche santé : non chiffré"
+      - "(documentaliste) règles militaires partielles ; prestations chômage, accidents du travail, maternité non résumées"
+  - id: reforms
+    type: reformes
+    titre: The major reforms
+    etablit: >-
+      Law No. 1 of 2014 is the one rupture; laws 24/2019 and 11/2023 and the regulations of 2024
+      adjust it.
+    prose:
+      - >-
+        One paragraph per text. Law 1/2014 (signed 13 January 2014; repeals Law 19/2001, art. 107;
+        recalculation of pensions under temporary Law 7/2010, art. 108). Law 24/2019 (art. 4, 45,
+        55, 64, 66; young workers; early retirement of new entrants). Law 11/2023: existence and
+        art. 59 (c) only. Regulations 56, 60, 59, 45 and 74 of 2024.
+      - >-
+        Antecedents: Laws 30/1978 and 19/2001 mentioned only as existing (cited or repealed by Law
+        1/2014); say nothing of their content. Object and context of each reform: no source in the
+        note, leave TODOs.
+    blocs:
+      - type: reformes
+    todo:
+      - "(documentaliste) contexte et objet de chaque réforme : aucune source d'époque dans la note"
+      - "(documentaliste) texte de la loi 11/2023 : absent du corpus ; seule la mention de l'art. 59 (c) est lue"
+      - "(documentaliste) JO non cités : loi 1/2014, loi 11/2023, règl. 45 et 74 ; n° 5947 et 5949 non vérifiés"
+      - "(juriste) classement : loi 24/2019 comme étape de 1/2014 ; deux lectures possibles ; la revue humaine tranche"
+    sous_sections:
+      - id: law-2014
+        titre: "Law No. 1 of 2014"
+        etablit: "Old age, disability and death, work injuries, maternity and unemployment; rising old-age rate."
+        prose:
+          - >-
+            Branches covered, the phased rise of the old-age rate, the old-age pension rule.
+            Lineage in one sentence: Laws 30/1978, 19/2001 and 7/2010 exist; contents not given.
+        blocs:
+          - type: registre
+            titre: "Social security laws, 1978-2024: texts, entry into force and Official Gazette reference"
+            ancres: true
+      - id: reforms-2019-2024
+        titre: "Amendments of 2019, 2023 and 2024"
+        etablit: "Law 24/2019, Law 11/2023 and the regulations of 2024."
+        prose:
+          - >-
+            Law 24/2019 enters into force on publication (Official Gazette pp. 5554-5557).
+            Regulation 56/2024 effective 1 September 2024; regulations 60 and 59 effective 12
+            September 2024. Regulation 45/2024: date of effect in conflict (art. 1 says on
+            publication, cover page says 1 August 2024): give no date.
+        todo:
+          - "(documentaliste) règl. 45/2024 : conflit de date d'effet (publication ou 1/8/2024) ; durée de la réduction non fixée"
+  - id: state-of-law
+    type: etat_du_droit
+    titre: The law on 1 September 2024
+    etablit: >-
+      The rates by branch and the reductions in force from the effective date of Regulation 56/2024.
+    prose:
+      - >-
+        Rates restated by Regulation 14/2015 as amended by 56/2024 (art. 12), effective 1 September
+        2024; refer back to the table of the computation section without repeating it.
+      - >-
+        Population covered: no figure in the note; leave a TODO, state nothing.
+    blocs:
+      - type: etat_du_droit
+        date: "2024-09-01"
+    todo:
+      - "(donnees) population couverte (assurés cotisants, employeurs) : source à trouver"
+  - id: young-workers
+    type: secondaire
+    titre: Reductions for young workers
+    etablit: >-
+      Three measures reduce or remove the employer's old-age contribution for young workers.
+    prose:
+      - >-
+        Table of three measures: Law 24/2019 art. 2 (art. 4 d): no old-age insurance, employer pays
+        1 % for disability and death, firms of 25 employees or fewer, workers aged 28 or under,
+        five years at most. Law 1/2014 art. 59 (c) as of 2023: up to 50 % of the employer's
+        old-age share, Jordanians under 30 not previously insured. Regulation 45/2024 art. 3: 40 %
+        (25 employees or fewer), 20 % (26 to 50), Jordanian under 30, firm not wholly public, on
+        request. Do not date Regulation 45/2024.
+    todo:
+      - "(architecte) pas de bloc registre : le registre du dispositif ne distingue pas les réductions ; tableau écrit à la main par le rédacteur depuis la note"
+      - "(documentaliste) règl. 45/2024 : durée de la réduction non fixée dans le texte lu"
+  - id: pensions
+    type: secondaire
+    titre: Old-age and early pensions
+    etablit: >-
+      Conditions and computation of the old-age pension, and of the early pension under the 2014
+      regime and for new entrants after Law 24/2019.
+    prose:
+      - >-
+        Old-age (art. 62): 60 (men), 55 (women); 180 months of contributions, 84 of them actual;
+        2.5 % per year on the first 1,500 JD of the average wage of the last 36 months, 2 % above;
+        dependants +12 % (first), +6 % (second and third).
+      - >-
+        Early pension, 2014 regime (art. 64): age 50 with 252 (men) or 228 (women) actual months,
+        or 300 months at 45; last 60 months; reduction by age (schedule not given in the note).
+        New entrants after Law 24/2019 (art. 64 h): men 55 and 252 months, women 52 and 228
+        months; reductions for men 22, 18, 14, 10 and 5 % (ages 55 to 59), for women 25, 15 and 5 %
+        (ages 52 to 54).
+    todo:
+      - "(documentaliste) barème des réductions de la retraite anticipée du régime 2014 (art. 64) : non repris dans la note"
+  - id: yield
+    type: rendement
+    titre: What contributions yield
+    etablit: Receipts and benefits of the Corporation over time.
+    prose:
+      - >-
+        Not documented in the note: do not write. Placeholder until a series exists (current and
+        constant dinars).
+    todo:
+      - "(donnees) recettes de cotisations et dépenses de pensions de la SSC : série à constituer (JD courants et constants)"
+base_legislative: false

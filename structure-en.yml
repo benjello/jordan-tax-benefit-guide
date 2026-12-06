@@ -52,3 +52,10 @@ parties:
     chapitres:
     - index.qmd
     - _income_tax.qmd
+  - slug: social-security
+    titre: Social security
+    resume: 'Contributions to the Social Security Corporation and the pensions they finance: rates
+      by branch, wage ceiling, reductions for young workers, and the old-age and early pensions.'
+    chapitres:
+    - index.qmd
+    - _social_security.qmd

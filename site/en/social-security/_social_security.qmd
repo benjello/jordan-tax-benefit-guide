@@ -1,0 +1,116 @@
+# Social security contributions and pensions {#sec-social-security}
+
+## In brief {#sec-ss-in-brief}
+
+Social insurance in Jordan is administered by the Social Security Corporation under Social Security Law No. 1 of 2014, as amended in 2019 and 2023 and by regulations of 2024. Contributions are levied on wages, up to a ceiling, in shares paid by the employer and by the employee: 14.25 % of wages for the employer and 7.5 % for the employee, before the rates specific to military personnel and hazardous occupations.
+
+
+Four points frame the chapter.
+
+- The old-age, disability and death branch carries most of the contribution: 11 % for the employer and 6.5 % for the employee, reached by increases of 0.5 and 0.25 point each 1 January from 2014.
+- The wage on which contributions are levied is limited by a ceiling of 3,000 JD, revised each January according to inflation.
+- Three measures reduce the employer's old-age contribution for young workers (2019, 2023 and 2024).
+- The old-age pension is due at 60 for men and 55 for women; early pensions are available under conditions that differ for new entrants after 2019.
+
+
+## How contributions are computed {#sec-ss-calculation}
+
+Law No. 1 of 2014 covers old age, disability and death, work injuries, maternity and unemployment. Each branch has its own contribution rate, expressed as a percentage of the insured person's wage and shared between the employer and the employee as follows.
+
+| Branch | Employer<br>(% of wage) | Employee<br>(% of wage) |
+|---|---|---|
+| Old age, disability and death | 11 | 6.5 |
+| Work injuries | 2 | none |
+| Maternity | 0.75 | none |
+| Unemployment | 0.5 | 1 |
+| Total | 14.25 | 7.5 |
+
+: Contribution rates by branch, from 1 September 2024 {#tbl-ss-rates}
+
+The old-age, disability and death rate is set by art. 59 of the law and rises by 0.5 point for the employer and 0.25 point for the employee each 1 January from 2014, up to the 11 % and 6.5 % shown. The rates for the other branches are those of art. 12 of Coverage Regulation No. 14 of 2015 as amended by Regulation No. 56 of 2024. The totals exclude military personnel and hazardous occupations. For hazardous occupations the employer pays 1 additional point. For military personnel the employer pays 17 % and the employee 6.5 %. Voluntary insured persons pay 14.5 % of the wage, up to 17.5 %.
+
+
+Contributions are levied on wages up to a ceiling. The ceiling is 3,000 JD (art. 20 a) and is revised each January according to inflation (art. 20 b). A ceiling of 5,000 JD applies to the cases of art. 20 c and to military personnel. The health branch has no rate: its entry into force depends on a decision of the Council of Ministers (art. 3).
+
+
+<!-- TODO (documentaliste) valeur courante du plafond indexé : non trouvée ; ne calculer aucune cotisation maximale -->
+
+<!-- TODO (documentaliste) taux de la branche santé : non chiffré -->
+
+<!-- TODO (documentaliste) règles militaires partielles ; prestations chômage, accidents du travail, maternité non résumées -->
+
+## The major reforms {#sec-ss-reforms}
+
+The contribution system rests on one rupture, Law No. 1 of 2014, which Law No. 24 of 2019, Law No. 11 of 2023 and the regulations of 2024 then adjust. Law No. 1 of 2014 was signed on 13 January 2014. It repeals Law No. 19 of 2001 (art. 107) and provides for the recalculation of the pensions granted under temporary Law No. 7 of 2010 (art. 108). Law No. 24 of 2019 amends art. 4, 45, 55, 64 and 66 and enters into force on its publication. Law No. 11 of 2023 amends Law No. 1 of 2014; art. 59 (c) as amended allows a reduction of the employer's old-age contribution for young Jordanians. The regulations of 2024 amend the coverage, benefits and committees regulations, reduce the employer's old-age contribution for young Jordanians and organise maternity protection. The table summarises the texts classified as ruptures.
+
+
+{{< include _gen/ss-reforms-reformes.md >}}
+
+Two earlier laws are known by their relation to the law of 2014: temporary Law No. 30 of 1978 is cited in art. 89 (d), and Law No. 19 of 2001 is repealed by art. 107.
+
+
+<!-- TODO (documentaliste) contexte et objet de chaque réforme : aucune source d'époque dans la note -->
+
+<!-- TODO (documentaliste) texte de la loi 11/2023 : absent du corpus ; seule la mention de l'art. 59 (c) est lue -->
+
+<!-- TODO (documentaliste) JO non cités : loi 1/2014, loi 11/2023, règl. 45 et 74 ; n° 5947 et 5949 non vérifiés -->
+
+<!-- TODO (juriste) classement : loi 24/2019 comme étape de 1/2014 ; deux lectures possibles ; la revue humaine tranche -->
+
+### Law No. 1 of 2014 {#sec-ss-law-2014}
+
+Law No. 1 of 2014 covers five branches: old age, disability and death, work injuries, maternity and unemployment. It raises the old-age, disability and death contribution in steps each 1 January from 2014 to 11 % for the employer and 6.5 % for the employee, sets the wage ceiling (art. 20) and defines the old-age pension (art. 62) and the early pension (art. 64). It follows temporary Law No. 30 of 1978, Law No. 19 of 2001 and temporary Law No. 7 of 2010.
+
+
+{{< include _gen/ss-law-2014-registre.md >}}
+
+### Amendments of 2019, 2023 and 2024 {#sec-ss-reforms-2019-2024}
+
+Law No. 24 of 2019 enters into force on its publication (Official Gazette, pp. 5554-5557). Its art. 2 introduces a measure for young workers and its art. 64 (h) sets the conditions of early retirement for new entrants; both are presented in the sections below. Regulation No. 56 of 2024, which amends the coverage regulation and restates the contribution rates, is effective on 1 September 2024; Regulations No. 60 and No. 59 of 2024, which amend the benefits and committees regulations, are effective on 12 September 2024. Regulation No. 45 of 2024 reduces the employer's old-age contribution for young Jordanians. Regulation No. 74 of 2024 organises maternity protection.
+
+
+<!-- TODO (documentaliste) règl. 45/2024 : conflit de date d'effet (publication ou 1/8/2024) ; durée de la réduction non fixée -->
+
+## The law on 1 September 2024 {#sec-ss-state-of-law}
+
+On 1 September 2024, effective date of Regulation No. 56 of 2024, the contribution rates are those restated by art. 12 of Coverage Regulation No. 14 of 2015 as amended, shown in @tbl-ss-rates. The table below lists the texts in force and what each contributes.
+
+
+{{< include _gen/ss-state-of-law-etat-du-droit.md >}}
+
+
+<!-- TODO (juriste) : l'état du droit engendré range le règl. 45/2024 à « 2024 onwards » alors que sa date d'effet est en conflit ; corriger la date dans dispositifs/securite-sociale.yml -->
+
+<!-- TODO (donnees) population couverte (assurés cotisants, employeurs) : source à trouver -->
+
+## Reductions for young workers {#sec-ss-young-workers}
+
+Three measures reduce or remove the employer's old-age contribution for young workers. They differ by age limit, firm size and form of the reduction.
+
+| Text | Age of the worker | Firms concerned | Effect on the employer's contribution |
+|---|---|---|---|
+| Law No. 24 of 2019, art. 2 (art. 4 d) | 28 or under | 25 employees or fewer | No old-age insurance for five years at most; the employer pays 1 % for disability and death |
+| Law No. 1 of 2014, art. 59 (c), as amended in 2023 | Under 30, Jordanian, not previously insured | none stated | Reduction of up to 50 % of the employer's old-age share |
+| Regulation No. 45 of 2024, art. 3 | Under 30, Jordanian | Firms not wholly public, on request: 25 employees or fewer, then 26 to 50 | Reduction of 40 % (25 employees or fewer) or 20 % (26 to 50) |
+
+: Reductions of the employer's old-age contribution for young workers {#tbl-ss-young}
+
+
+<!-- TODO (architecte) pas de bloc registre : le registre du dispositif ne distingue pas les réductions ; tableau écrit à la main par le rédacteur depuis la note -->
+
+<!-- TODO (documentaliste) règl. 45/2024 : durée de la réduction non fixée dans le texte lu -->
+
+## Old-age and early pensions {#sec-ss-pensions}
+
+The old-age pension (art. 62) is due at 60 for men and 55 for women, after 180 months of contributions, of which 84 must be actual contributions. It equals 2.5 % per year of service of the average wage of the last 36 months, on the first 1,500 JD, and 2 % above. The pension is increased by 12 % for the first dependant and by 6 % for each of the second and third dependants.
+
+
+Early retirement is governed by art. 64. Under the regime of 2014, the insured person may retire from the age of 50 with 252 actual months of contributions for men and 228 for women, or with 300 months from the age of 45; the pension is computed on the last 60 months and reduced according to age. Law No. 24 of 2019 (art. 64 h) sets stricter conditions for new entrants: men need 55 years and 252 months, women 52 years and 228 months. The pension is reduced by 22, 18, 14, 10 and 5 % for men retiring at 55 to 59, and by 25, 15 and 5 % for women retiring at 52 to 54.
+
+
+<!-- TODO (documentaliste) barème des réductions de la retraite anticipée du régime 2014 (art. 64) : non repris dans la note -->
+
+## What contributions yield {#sec-ss-yield}
+
+
+<!-- TODO (donnees) recettes de cotisations et dépenses de pensions de la SSC : série à constituer (JD courants et constants) -->
