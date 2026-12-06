@@ -1,0 +1,178 @@
+# Plan du chapitre « Income tax » (volume income-tax), édition anglaise.
+dispositif: impot-revenu
+# Matériau : docs/notes/impot-revenu-note-documentaire.md (seule source factuelle).
+# Pas de dispositifs/<id>.yml à ce jour : les blocs engendrés attendent ce fichier (voir fiche .md).
+chapitre:
+  titre: Personal income tax
+  ancre: sec-income-tax
+  prefixe: it
+qmd: site/en/income-tax/_income_tax.qmd
+date_etat: "2020-01-01"
+sections:
+  - id: in-brief
+    type: en_bref
+    titre: In brief
+    etablit: >-
+      A tax on the income of natural persons, levied on net taxable income by progressive
+      brackets after personal and dependant exemptions, governed since 2015 by law 34/2014 as
+      amended by law 38/2018.
+    prose:
+      - >-
+        One sentence: the personal income tax of Jordan is today a six-bracket schedule from 5 %
+        to 30 % applied to taxable income, after exemptions (law 34/2014, art. 11 and 9, as
+        replaced by law 38/2018).
+      - >-
+        Two to four points: the schedule was rewritten at each of four dates (1985, 2010, 2015,
+        2019); exemptions fall from 12,000 JD (2015-2018) to 10,000 (2019) then 9,000 (2020);
+        a national solidarity contribution applies above 200,000 JD. Say what the note does not
+        establish only as a gap, never as a statement.
+  - id: origins
+    type: mise_en_place
+    titre: Origins of the tax
+    etablit: >-
+      The tax descends from a 1933 law and successive laws (1951, 1954, 1964, a temporary law of
+      1982-1984), none of whose schedules is established by the note; the first schedule read on
+      the page is that of law 57/1985.
+    prose:
+      - >-
+        The antecedent is the 1933 income tax law, in force in April 1933 according to its text.
+        State the lineage 1933, 50/1951, 12/1954, 25/1964 in one sentence each, status
+        announced: no schedule, rate or exemption of these laws is given.
+      - >-
+        Name law 34/1982 (temporary, 1982-1984) only as cited in the consolidated English text
+        (p.43); no file, no date of entry into force.
+    todo:
+      - "(documentaliste) lois 1933, 50/1951, 12/1954 : chiffres brouillés ; barème 1933 (tableau A) non extrait"
+      - "(documentaliste) loi 25/1964 : année d'entrée en vigueur brouillée ; numéro lu seulement dans la consolidée anglaise"
+      - "(documentaliste) loi temporaire 34/1982 : aucun fichier"
+      - "(documentaliste) modifications de la loi 57/1985 non recensées"
+    blocs:
+      - type: registre
+        titre: "Income tax laws, 1933-2018: texts, entry into force and Official Gazette reference"
+        ancres: true
+  - id: calculation
+    type: calcul
+    titre: How the tax is computed
+    etablit: >-
+      From gross income to tax due: net income, taxable income after losses, exemptions and
+      donations, then the brackets; resident status at 183 days.
+    prose:
+      - >-
+        Chain of liquidation in numbered steps, each tied to its article of law 34/2014 as
+        amended: gross income (employment, business activity, investment income), net income
+        (term added by 38/2018), taxable income, brackets, solidarity contribution. Definitions
+        only as in the note's glossary.
+      - >-
+        Worked example, only the one the note gives: 1,000,000 JD of taxable income gives
+        250 + 500 + 750 + 1,000 + 245,000 = 247,500 JD. Formula in symbols, one notation for
+        the chapter.
+    todo:
+      - "(documentaliste) numéros d'articles de la chaîne de liquidation hors art. 9 et 11 : à relever"
+  - id: reforms
+    type: reformes
+    titre: The major reforms
+    etablit: >-
+      Four successive schedules, each with its own exemptions: 1985, 2010, 2015, 2019.
+    prose:
+      - >-
+        One paragraph per reform: what the law seeks (own words of its title; "object not
+        recorded" where the note has none), context (no source in the note: leave a TODO),
+        before -> after.
+      - >-
+        Between reforms: one sentence each on 1985-2009 (no change recorded in the note, but the
+        amendments of law 57/1985 are not listed) and on the passage from the temporary law to
+        the permanent one.
+    blocs:
+      - type: reformes
+    todo:
+      - "(documentaliste) contexte de chaque réforme : aucune source d'époque dans la note"
+      - "(donnees) figure du taux marginal supérieur : aucune série dans data/seriescache ; ne pas produire tant que le point 45 % / 55 % de 57/1985 n'est pas tranché"
+    sous_sections:
+      - id: reform-1985
+        titre: "Law 57/1985: twelve brackets"
+        etablit: "Twelve brackets from 5 % to 55 %, personal allowances of 400, 600 and 200 JD."
+        prose:
+          - >-
+            Schedule as read on the page (art. 17, JO p.1411) with the allowances (art. 13, JO
+            p.1409). The 55 % top rate and the 45 % ceiling in art. 17 B are in contradiction
+            in the same article: state the contradiction as open, assert neither figure as the
+            top rate.
+        blocs:
+          - type: registre
+            titre: "Schedule of law 57/1985 by bracket, with allowances"
+        todo:
+          - "(juriste) art. 17 B (45 %) contre tranches 50 % et 55 % : trancher avant toute phrase sur le taux maximal"
+      - id: reform-2009
+        titre: "Temporary law 28/2009: two rates"
+        etablit: "From 1 January 2010, 7 % up to 12,000 JD and 14 % above; 12,000 JD exemptions."
+        prose:
+          - >-
+            Single-source status (verified in one source); annual reduction (art. 11 C) not
+            verified, not mentioned as a rule.
+        todo:
+          - "(documentaliste) loi 28/2009 : seconde source ; réduction annuelle art. 11 C"
+      - id: reform-2014
+        titre: "Law 34/2014: three rates"
+        etablit: "From 1 January 2015, 7 %, 14 % and 20 %; exemptions of 12,000 JD, 4,000 JD for expenses, ceiling 28,000 JD."
+        prose:
+          - >-
+            Figures from the English text (verified); the Arabic digits are to be re-read before
+            publication.
+        todo:
+          - "(documentaliste) relire sur l'image les chiffres arabes de 34/2014 p.13-14"
+      - id: reform-2018
+        titre: "Law 38/2018: six brackets and lower exemptions"
+        etablit: "From 1 January 2019, brackets from 5 % to 30 %; exemptions 10,000 JD (2019) then 9,000 JD (2020); solidarity account."
+        prose:
+          - >-
+            Replaces art. 9 and art. 11 and defines net income (art. 2). Two readings of the
+            classification: a rupture (new schedule, new exemptions, new financing line) or a
+            stage of law 34/2014 (amending law, same architecture). Give both; human review
+            decides.
+  - id: state-of-law
+    type: etat_du_droit
+    titre: The law on 1 January 2020
+    etablit: >-
+      The schedule, the exemptions and the ceilings in force from 2020, and the solidarity
+      contribution.
+    prose:
+      - >-
+        The schedule in a short table (six brackets), then the exemptions: personal 9,000,
+        dependants 9,000 without limit on number, expenses 1,000 per taxpayer, spouse and child
+        (3,000 at most for children), ceilings of 23,000. Non-resident Jordanians: dependants
+        resident in Jordan.
+      - >-
+        Population covered: no figure in the note; leave a TODO, state nothing.
+    blocs:
+      - type: etat_du_droit
+        date: "2020-01-01"
+      - type: registre
+        titre: "Exemptions and deductions of the individual taxpayer, 2015-2020: personal, dependants, expenses, ceilings"
+    todo:
+      - "(donnees) population couverte (contribuables, part exonérée) : source à trouver"
+  - id: solidarity
+    type: secondaire
+    titre: National solidarity account contribution
+    etablit: >-
+      An additional 1 % on the taxable income of individuals above 200,000 JD, created by law
+      38/2018 (art. 11 F.1.f); it also applies to companies (F.1.a-e).
+    prose:
+      - >-
+        Born of law 38/2018. Rate and threshold read in the consolidated English text only;
+        say so. Companies are outside the chapter's scope: mention only.
+    blocs:
+      - type: registre
+        titre: "National solidarity contribution: rate and threshold by law"
+    todo:
+      - "(documentaliste) taux et seuil à confirmer dans le texte arabe de 38/2018"
+  - id: yield
+    type: rendement
+    titre: What the tax yields
+    etablit: Revenue of the personal income tax over time.
+    prose:
+      - >-
+        Not documented in the note: do not write. Placeholder until a budget series exists
+        (budget family first, current and constant dinars).
+    todo:
+      - "(donnees) recettes de l'impôt sur le revenu des personnes physiques : série à constituer (budgétaire d'abord, JD courants et constants)"
+base_legislative: false

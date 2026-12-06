@@ -1,0 +1,82 @@
+# Note documentaire — sécurité sociale (SSC, Jordanie)
+
+Établie le 2026-12-06 par l'agent `sources-jordanie` (haiku), en lecture seule sur
+`../sources-mena/corpus/jordanie/ssc-*.pdf`. Pages = pages du PDF. Quand l'OCR et l'image
+divergent, l'image est retenue.
+
+## 1. Lignée
+
+| Texte | Objet, entrée en vigueur | JO | Preuve | Statut |
+|---|---|---|---|---|
+| Loi 30/1978 (temporaire) | citée art. 89 (د) de la loi 1/2014 | — | loi 1/2014 p.88 | verifie (citation) |
+| Loi 19/2001 | abrogée par l'art. 107 de la loi 1/2014 | — | p.96 | verifie |
+| Loi 7/2010 (temporaire) | art. 108 : recalcul des retraites attribuées | — | p.96 | verifie |
+| Loi 1/2014 | signée le 13/1/2014 ; entrée en vigueur non citée | non cité | p.96 | verifie |
+| Loi 24/2019 | en vigueur à sa publication ; modifie art. 4, 45, 55, 64, 66 | JO p.5554-5557 ; n° 5599 du 1/10/2019 (note du texte 2021) | ssc-loi-24-2019 p.1, 3, 4 | verifie (pages), annonce (n°) |
+| Loi 11/2023 | modificative ; texte absent du corpus | — | note de la consolidée p.55 | annonce |
+| Règl. 14/2015 mod. 56/2024 (assujettissement, taux art. 12) | effet 1/9/2024 | JO 5947 (page de garde SSC) | p.1-2, 16 | verifie (citation SSC) |
+| Règl. 15/2015 mod. 60/2024 (prestations) | effet 12/9/2024 | JO 5949 | p.1-2 | verifie (citation SSC) |
+| Règl. 16/2015 mod. 59/2024 (commissions) | effet 12/9/2024 | JO 5949 | p.1 | verifie (citation SSC) |
+| Règl. 45/2024 (réduction vieillesse, PME) | ⚠ art. 1 « à publication » ; page de garde 1/8/2024 | non cité | p.2, 5 | verifie ; conflit de date |
+| Règl. 74/2024 (protection de la maternité) | Conseil des ministres 15/10/2024 ; à publication | non cité | p.1, 5-7 | verifie |
+
+## 2. Taux de cotisation (part employeur / part salarié, en % du salaire)
+
+| Branche | Employeur | Salarié | Preuve | Statut |
+|---|---|---|---|---|
+| Vieillesse, invalidité, décès | 11 | 6,5 | loi p.55 (montée de 0,5 et 0,25 pt chaque 1er janvier dès 2014) ; consolidée p.55 (image) ; règl. 14 p.16 | verifie (3 sources) |
+| Accidents du travail | 2 | — | loi p.35 ; règl. 14 p.16 | verifie |
+| Maternité | 0,75 | — | loi p.45 ; règl. 14 p.16 | verifie |
+| Chômage | 0,5 | 1 | loi p.49 ; règl. 14 p.16 | verifie |
+| Santé | non chiffré | — | art. 3 : entrée en vigueur par décision du Conseil des ministres (p.13) | annonce |
+| Métiers dangereux | +1 | — | loi p.59 | verifie |
+| Militaires | 17 (21,5 ou 26 selon la croissance réelle, seuil 5 %) | 6,5 | règl. 14 p.16-17 | verifie (règle partielle) |
+| Volontaires | — | 14,5 (plafond 17,5) | loi p.55 | verifie |
+
+Totaux (calcul) : employeur 14,25 %, salarié 7,5 % (hors militaires et métiers dangereux).
+
+Plafond de salaire : 3 000 JD (art. 20 أ, loi p.29), révisé chaque janvier selon l'inflation
+(art. 20 ب) ; 5 000 JD pour les cas de l'art. 20 ج et les militaires (p.74). ⚠ Valeur courante non
+trouvée : ne pas calculer de cotisation maximale.
+
+Réductions :
+
+| Mesure | Taux | Conditions | Preuve | Statut |
+|---|---|---|---|---|
+| Loi 1/2014 art. 59 ج (version 2023) | jusqu'à 50 % de la part employeur vieillesse | Jordaniens de moins de 30 ans non assurés auparavant | consolidée p.55 | verifie |
+| Règl. 45/2024 art. 3 | 40 % (≤ 25 salariés) ; 20 % (26-50) | Jordanien de moins de 30 ans, entreprise pas entièrement publique, sur demande | p.5-7 | verifie |
+| Loi 24/2019 art. 2 (art. 4 د) | pas de vieillesse ; l'employeur paie 1 % invalidité-décès | ≤ 25 salariés, ≤ 28 ans, 5 ans au plus | JO p.5554 (image) | verifie |
+
+## 3. Pensions
+
+- Vieillesse (art. 62, p.56) : 60 ans (hommes), 55 ans (femmes) ; 180 mois de cotisation dont 84
+  effectifs. 2,5 % par année sur les 1 500 premiers JD du salaire moyen des 36 derniers mois, 2 %
+  au-delà. Personnes à charge : +12 % (première), +6 % (deuxième et troisième). verifie.
+- Anticipée, régime 2014 (art. 64, p.58-60) : 50 ans et 252 (H) / 228 (F) mois effectifs, ou 300
+  mois à 45 ans ; 60 derniers mois ; réduction selon l'âge.
+- Anticipée, entrants après la loi 24/2019 (art. 64 ح, texte 2021 p.63 ; JO p.5556-5557) : H 55 ans
+  et 252 mois ; F 52 ans et 228 mois. Réductions H 22/18/14/10/5 % (55 à 59 ans) ; F 25/15/5 % (52 à
+  54 ans).
+
+## 4. Glossaire (candidats, art. 2, p.11-12)
+
+| Arabe | Anglais | Définition |
+|---|---|---|
+| المؤمن عليه | insured person | personne physique soumise à la loi |
+| صاحب العمل | employer | personne employant au moins un salarié soumis à la loi |
+| إصابة العمل | work injury | accident du travail ou de trajet, maladie du tableau 1 |
+| العجز الكلي الإصابي الدائم | permanent total work disability | incapacité d'au moins 75 % |
+| المهن الخطرة | hazardous occupations | métiers exposés à des risques malgré les normes |
+| الحد الأعلى للأجر | wage ceiling | art. 20 أ |
+| المعالون | dependants | art. 62 ج |
+| بدل رعاية الطفل | childcare allowance | règl. 74/2024 art. 4 |
+
+## 5. Reports et lacunes
+
+- OCR fautif corrigé par l'image : loi 24/2019 « 15 » → 25 ; art. 64 ح « 157 » → 252 ; art. 59
+  « 75,5 » → 6,5 % ; art. 62 → 2,5 %.
+- Texte 2021 : intègre la loi 24/2019 mais pas la loi 11/2023.
+- Règl. 45/2024 : conflit de date d'effet ; durée de la réduction non fixée dans le texte lu.
+- JO non cités : loi 1/2014, loi 11/2023, règl. 45 et 74 ; n° 5947 et 5949 non vérifiés au JO.
+- Non trouvés : plafond indexé courant, taux santé, texte de la loi 11/2023 ; règles militaires
+  partielles ; prestations chômage, accidents, maternité non résumées.

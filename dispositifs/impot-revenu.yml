@@ -1,0 +1,94 @@
+# Dispositif « impôt sur le revenu des personnes physiques » de la Jordanie — étapes datées et textes.
+# Validé par socle.dispositif ; alimente la chronologie et la base législative du chapitre
+# site/en/income-tax/_income_tax.qmd. Texte publié : en anglais.
+# Source unique : docs/notes/impot-revenu-note-documentaire.md (corpus ../sources-mena/corpus/jordanie).
+# statut : verifie (texte lu) | annonce (connu par un autre texte ou par un texte illisible).
+# Les numéros d'édition du Journal officiel n'ont pas été lus : seules les pages sont données.
+
+id: impot-revenu
+titre: Personal income tax
+etapes:
+  - periode: 1933-1964
+    nature: >
+      Successive income tax laws of 1933 (in force from April 1933), No. 50 of 1951, No. 12 of 1954
+      and No. 25 of 1964 (in force from 1 April 1964). Their schedules are not yet established.
+    portee: etape
+    statut: annonce
+    textes:
+      - titre: Income Tax Law of 1933
+      - titre: Income Tax Law No. 50 of 1951
+      - titre: Income Tax Law No. 12 of 1954
+      - titre: Income Tax Law No. 25 of 1964
+
+  - periode: 1982-1984
+    nature: >
+      A temporary income tax law, No. 34 of 1982, is cited by the current law; its text has not
+      been found.
+    portee: ajustement
+    statut: annonce
+    textes:
+      - titre: Temporary Income Tax Law No. 34 of 1982
+
+  - id: loi-1985
+    periode: 1985-2009
+    date_effet: "1985"
+    nature: >
+      Income Tax Law No. 57 of 1985 taxes individuals on a schedule of twelve brackets, from 5 per
+      cent on the first 1,000 dinars to 55 per cent above 36,000 dinars, after personal allowances
+      of 400 dinars for a single person and 600 dinars for a married person, plus 200 dinars per
+      dependent child or parent.
+    portee: rupture
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Income Tax Law No. 57 of 1985
+        article: art. 13 (allowances), art. 17 (schedule)
+        jo: Official Gazette, p. 1403, 1409 and 1411
+
+  - id: loi-2009
+    periode: 2010-2014
+    date_effet: "2010-01-01"
+    nature: >
+      Temporary Income Tax Law No. 28 of 2009 replaces the twelve brackets with two rates: 7 per
+      cent up to 12,000 dinars and 14 per cent above, with an allowance of 12,000 dinars for the
+      taxpayer and 12,000 dinars for dependents.
+    portee: rupture
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Temporary Income Tax Law No. 28 of 2009
+        article: art. 1 (entry into force), schedule and allowances
+
+  - id: loi-2014
+    periode: 2015-2018
+    date_effet: "2015-01-01"
+    nature: >
+      Income Tax Law No. 34 of 2014 sets three rates for individuals: 7 per cent up to 10,000
+      dinars, 14 per cent from 10,000 to 20,000 dinars and 20 per cent above, with allowances of
+      12,000 dinars for the taxpayer, 12,000 dinars for dependents and 4,000 dinars of expenses,
+      within a ceiling of 28,000 dinars.
+    portee: rupture
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Income Tax Law No. 34 of 2014
+        article: art. 1 (entry into force), art. 9 (allowances), art. 11 (schedule)
+        jo: Official Gazette, p. 7390
+
+  - id: loi-2018
+    periode: 2019 onwards
+    date_effet: "2019-01-01"
+    nature: >
+      Law No. 38 of 2018, amending Law No. 34 of 2014, sets six rates — 5, 10, 15 and 20 per cent
+      on successive bands of 5,000 dinars, 25 per cent up to 1,000,000 dinars and 30 per cent
+      above — and lowers the allowances to 10,000 dinars for the taxpayer and 10,000 dinars for
+      dependents in 2019, then 9,000 dinars each from 2020, with deductible expenses within a
+      ceiling of 23,000 dinars. It also creates a national solidarity account, fed by 1 per cent of
+      individuals' taxable income above 200,000 dinars.
+    portee: rupture
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Law No. 38 of 2018 amending Income Tax Law No. 34 of 2014
+        article: art. 2, art. 9 (allowances), art. 11 (schedule, solidarity contribution)
+        jo: Official Gazette, p. 7285

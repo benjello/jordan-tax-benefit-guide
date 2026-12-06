@@ -1,0 +1,95 @@
+# Personal income tax {#sec-income-tax}
+
+<!-- Squelette engendré par socle-squelette depuis le plan de l'architecte. Le rédacteur ne remplit que les marqueurs PROSE ; les blocs _gen/ se régénèrent par socle-engendrer. -->
+
+## In brief {#sec-it-in-brief}
+
+<!-- PROSE (rédacteur) : One sentence: the personal income tax of Jordan is today a six-bracket schedule from 5 % to 30 % applied to taxable income, after exemptions (law 34/2014, art. 11 and 9, as replaced by law 38/2018). — ce que la section établit : A tax on the income of natural persons, levied on net taxable income by progressive brackets after personal and dependant exemptions, governed since 2015 by law 34/2014 as amended by law 38/2018. -->
+
+<!-- PROSE (rédacteur) : Two to four points: the schedule was rewritten at each of four dates (1985, 2010, 2015, 2019); exemptions fall from 12,000 JD (2015-2018) to 10,000 (2019) then 9,000 (2020); a national solidarity contribution applies above 200,000 JD. Say what the note does not establish only as a gap, never as a statement. -->
+
+## Origins of the tax {#sec-it-origins}
+
+<!-- PROSE (rédacteur) : The antecedent is the 1933 income tax law, in force in April 1933 according to its text. State the lineage 1933, 50/1951, 12/1954, 25/1964 in one sentence each, status announced: no schedule, rate or exemption of these laws is given. — ce que la section établit : The tax descends from a 1933 law and successive laws (1951, 1954, 1964, a temporary law of 1982-1984), none of whose schedules is established by the note; the first schedule read on the page is that of law 57/1985. -->
+
+<!-- PROSE (rédacteur) : Name law 34/1982 (temporary, 1982-1984) only as cited in the consolidated English text (p.43); no file, no date of entry into force. -->
+
+{{< include _gen/it-origins-registre.md >}}
+
+<!-- TODO (documentaliste) lois 1933, 50/1951, 12/1954 : chiffres brouillés ; barème 1933 (tableau A) non extrait -->
+
+<!-- TODO (documentaliste) loi 25/1964 : année d'entrée en vigueur brouillée ; numéro lu seulement dans la consolidée anglaise -->
+
+<!-- TODO (documentaliste) loi temporaire 34/1982 : aucun fichier -->
+
+<!-- TODO (documentaliste) modifications de la loi 57/1985 non recensées -->
+
+## How the tax is computed {#sec-it-calculation}
+
+<!-- PROSE (rédacteur) : Chain of liquidation in numbered steps, each tied to its article of law 34/2014 as amended: gross income (employment, business activity, investment income), net income (term added by 38/2018), taxable income, brackets, solidarity contribution. Definitions only as in the note's glossary. — ce que la section établit : From gross income to tax due: net income, taxable income after losses, exemptions and donations, then the brackets; resident status at 183 days. -->
+
+<!-- PROSE (rédacteur) : Worked example, only the one the note gives: 1,000,000 JD of taxable income gives 250 + 500 + 750 + 1,000 + 245,000 = 247,500 JD. Formula in symbols, one notation for the chapter. -->
+
+<!-- TODO (documentaliste) numéros d'articles de la chaîne de liquidation hors art. 9 et 11 : à relever -->
+
+## The major reforms {#sec-it-reforms}
+
+<!-- PROSE (rédacteur) : One paragraph per reform: what the law seeks (own words of its title; "object not recorded" where the note has none), context (no source in the note: leave a TODO), before -> after. — ce que la section établit : Four successive schedules, each with its own exemptions: 1985, 2010, 2015, 2019. -->
+
+{{< include _gen/it-reforms-reformes.md >}}
+
+<!-- PROSE (rédacteur) : Between reforms: one sentence each on 1985-2009 (no change recorded in the note, but the amendments of law 57/1985 are not listed) and on the passage from the temporary law to the permanent one. -->
+
+<!-- TODO (documentaliste) contexte de chaque réforme : aucune source d'époque dans la note -->
+
+<!-- TODO (donnees) figure du taux marginal supérieur : aucune série dans data/seriescache ; ne pas produire tant que le point 45 % / 55 % de 57/1985 n'est pas tranché -->
+
+### Law 57/1985: twelve brackets {#sec-it-reform-1985}
+
+<!-- PROSE (rédacteur) : Schedule as read on the page (art. 17, JO p.1411) with the allowances (art. 13, JO p.1409). The 55 % top rate and the 45 % ceiling in art. 17 B are in contradiction in the same article: state the contradiction as open, assert neither figure as the top rate. — ce que la section établit : Twelve brackets from 5 % to 55 %, personal allowances of 400, 600 and 200 JD. -->
+
+{{< include _gen/it-reform-1985-registre.md >}}
+
+<!-- TODO (juriste) art. 17 B (45 %) contre tranches 50 % et 55 % : trancher avant toute phrase sur le taux maximal -->
+
+### Temporary law 28/2009: two rates {#sec-it-reform-2009}
+
+<!-- PROSE (rédacteur) : Single-source status (verified in one source); annual reduction (art. 11 C) not verified, not mentioned as a rule. — ce que la section établit : From 1 January 2010, 7 % up to 12,000 JD and 14 % above; 12,000 JD exemptions. -->
+
+<!-- TODO (documentaliste) loi 28/2009 : seconde source ; réduction annuelle art. 11 C -->
+
+### Law 34/2014: three rates {#sec-it-reform-2014}
+
+<!-- PROSE (rédacteur) : Figures from the English text (verified); the Arabic digits are to be re-read before publication. — ce que la section établit : From 1 January 2015, 7 %, 14 % and 20 %; exemptions of 12,000 JD, 4,000 JD for expenses, ceiling 28,000 JD. -->
+
+<!-- TODO (documentaliste) relire sur l'image les chiffres arabes de 34/2014 p.13-14 -->
+
+### Law 38/2018: six brackets and lower exemptions {#sec-it-reform-2018}
+
+<!-- PROSE (rédacteur) : Replaces art. 9 and art. 11 and defines net income (art. 2). Two readings of the classification: a rupture (new schedule, new exemptions, new financing line) or a stage of law 34/2014 (amending law, same architecture). Give both; human review decides. — ce que la section établit : From 1 January 2019, brackets from 5 % to 30 %; exemptions 10,000 JD (2019) then 9,000 JD (2020); solidarity account. -->
+
+## The law on 1 January 2020 {#sec-it-state-of-law}
+
+<!-- PROSE (rédacteur) : The schedule in a short table (six brackets), then the exemptions: personal 9,000, dependants 9,000 without limit on number, expenses 1,000 per taxpayer, spouse and child (3,000 at most for children), ceilings of 23,000. Non-resident Jordanians: dependants resident in Jordan. — ce que la section établit : The schedule, the exemptions and the ceilings in force from 2020, and the solidarity contribution. -->
+
+{{< include _gen/it-state-of-law-etat-du-droit.md >}}
+
+<!-- PROSE (rédacteur) : Population covered: no figure in the note; leave a TODO, state nothing. -->
+
+{{< include _gen/it-state-of-law-registre.md >}}
+
+<!-- TODO (donnees) population couverte (contribuables, part exonérée) : source à trouver -->
+
+## National solidarity account contribution {#sec-it-solidarity}
+
+<!-- PROSE (rédacteur) : Born of law 38/2018. Rate and threshold read in the consolidated English text only; say so. Companies are outside the chapter's scope: mention only. — ce que la section établit : An additional 1 % on the taxable income of individuals above 200,000 JD, created by law 38/2018 (art. 11 F.1.f); it also applies to companies (F.1.a-e). -->
+
+{{< include _gen/it-solidarity-registre.md >}}
+
+<!-- TODO (documentaliste) taux et seuil à confirmer dans le texte arabe de 38/2018 -->
+
+## What the tax yields {#sec-it-yield}
+
+<!-- PROSE (rédacteur) : Not documented in the note: do not write. Placeholder until a budget series exists (budget family first, current and constant dinars). — ce que la section établit : Revenue of the personal income tax over time. -->
+
+<!-- TODO (donnees) recettes de l'impôt sur le revenu des personnes physiques : série à constituer (budgétaire d'abord, JD courants et constants) -->
