@@ -1,5 +1,5 @@
 ```{=comment}
-Engendré par socle-engendrer depuis le dispositif : ne pas éditer.
+Engendré par socle-engendrer depuis le cache des séries : ne pas éditer.
 ```
 
 | Year | Spending, current prices (million JD) | Spending, 2025 prices (million JD) | % of general expenditure | % of GDP |

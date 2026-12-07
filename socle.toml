@@ -11,3 +11,9 @@ voisins = ["../sources-mena", "../socle-socio-fiscal", "../reperes-socio-fiscaux
 relais = "docs/notes/backlog-*.md"
 nb_relais = 3
 nb_fichiers = 10
+
+# Index du corpus (sources-mena) pour `socle-besoins` et le contrôle « besoins » de
+# socle-verifier-tout (non bloquant ; sauté si l'index est absent).
+[besoins]
+index = "../sources-mena/corpus/index.db"
+pays = "jordanie"

@@ -1,5 +1,5 @@
 ```{=comment}
-Engendré par socle-engendrer depuis le dispositif : ne pas éditer.
+Engendré par socle-engendrer depuis le cache des séries : ne pas éditer.
 ```
 
 | Year | Staple foodstuffs | Foodstuffs and fuels | Fuel compensation | Fodder | Wheat and fodder | Goods |

@@ -1,5 +1,5 @@
 ```{=comment}
-Engendré par socle-engendrer depuis le dispositif : ne pas éditer.
+Engendré par socle-engendrer depuis le cache des séries : ne pas éditer.
 ```
 
 | Year | Yield, current prices (million JD) | Yield, 2025 prices (million JD) | % of tax revenue | % of general revenue | % of GDP |
