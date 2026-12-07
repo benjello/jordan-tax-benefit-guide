@@ -1,0 +1,67 @@
+# Plan « comptabilité nationale » de la Jordanie (socle.plan) : rattache chaque dispositif
+# (même id que dispositifs/<id>.yml) au cadre macro et déclare les séries du rendement.
+# Séries : data/seriescache/, écrites par scripts/series_budget.py (lois de budget, colonne
+# « réalisé » ; annuaire statistique 2025, tableaux 23.1 et 23.4). Libellés en anglais : ils
+# s'affichent dans les tableaux de l'édition anglaise.
+
+titre: National accounts plan — Jordan
+pays: JO
+serie_pib: jo-pib-courant          # base 2023 (colonne base du cache), 2017-2025
+unite: million JD
+serie_prix: jo-deflateur-pib       # déflateur implicite du PIB, 2023 = 100 (calculé)
+annee_prix: 2025                   # comme scripts/constant_dinars.py (ANNEE_BASE)
+denominateurs:
+  recettes_fiscales: {serie: jo-budget-recettes-fiscales, libelle: tax revenue}
+  recettes_publiques: {serie: jo-budget-recettes-publiques, libelle: general revenue}
+  depenses_publiques: {serie: jo-budget-depenses-publiques, libelle: general expenditure}
+
+rattachements:
+  - ref: income-tax
+    libelle: Personal income tax (article 1111)
+    operation: D.51
+    libelle_operation: taxes on income
+    ligne_tofe: Tax revenue
+    # Article 1111 (individus et salariés) ; le chapitre 111 entier (sociétés et contribution
+    # nationale comprises) est jo-budget-impots-revenu.
+    serie_rendement: jo-budget-ir-personnes
+    denominateurs: [recettes_fiscales, recettes_publiques]
+    ruptures:            # catalog.yml : le réalisé 2018 (loi de 2020) exclut les 29 unités
+      2019: "from 2019 the general budget includes 29 public units that the actual of 2018 leaves out"
+    volume: income-tax
+    chapitre: _income_tax
+    ancre: sec-it-yield
+
+  - ref: sales-tax
+    libelle: General sales tax (article 1141)
+    operation: D.211
+    libelle_operation: value added type taxes
+    ligne_tofe: Tax revenue
+    serie_rendement: jo-budget-taxe-ventes
+    serie_comptes: jo-impots-nets-produits
+    libelle_comptes: Net taxes on products, national accounts
+    denominateurs: [recettes_fiscales, recettes_publiques]
+    ruptures:            # catalog.yml : le réalisé 2018 (loi de 2020) exclut les 29 unités
+      2019: "from 2019 the general budget includes 29 public units that the actual of 2018 leaves out"
+    volume: sales-tax
+    chapitre: _sales_tax
+    ancre: sec-gst-yield
+
+  - ref: social-security
+    libelle: Social security contributions
+    operation: D.61
+    serie_rendement:     # a_reconstituer : cotisations hors budget général (rapports de la SSC)
+
+  - ref: national-aid-fund
+    libelle: Recurrent cash aid of the National Aid Fund (table 6)
+    categorie: prestation
+    operation: D.62
+    libelle_operation: social benefits other than social transfers in kind
+    # Ligne « المعونة النقدية المتكررة » du tableau 6 des lois de budget (réalisé 2015-2024) ;
+    # avant 2015 classée dans le soutien aux unités (jo-budget-soutien-unites) : pas de raccord.
+    serie_rendement: jo-budget-naf-aide-recurrente
+    denominateurs: [depenses_publiques]
+    ruptures:            # catalog.yml : périmètre du budget général (dénominateur)
+      2019: "from 2019 the general budget includes 29 public units that the actual of 2018 leaves out"
+    volume: cash-transfers
+    chapitre: _cash_transfers
+    ancre: sec-ct-cost

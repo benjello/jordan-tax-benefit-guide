@@ -1,4 +1,6 @@
-<!-- Engendré par socle-engendrer depuis le dispositif : ne pas éditer. -->
+```{=comment}
+Engendré par socle-engendrer depuis le dispositif : ne pas éditer.
+```
 
 ::: {.chronologie-repliable titre="Schedule of law 57/1985 by bracket, with allowances"}
 

@@ -8,23 +8,34 @@ chapitre:
 qmd: site/en/social-security/_social_security.qmd
 date_etat: "2024-09-01"
 sections:
-  - id: in-brief
+  - id: overview
     type: en_bref
-    titre: In brief
+    titre: Overview
     etablit: >-
-      Compulsory social insurance run by the Social Security Corporation under Law No. 1 of 2014:
-      contributions by branch, split between employer and employee, on wages up to an indexed
-      ceiling, and the pensions they finance.
+      Compulsory social insurance run by the Social Security Corporation under Law No. 1 of 2014
+      (the one break whose text is read): contributions by branch, split between employer and
+      employee, on wages up to an indexed ceiling, and the pensions they finance.
     prose:
       - >-
-        One sentence: Social Security Law No. 1 of 2014, as amended in 2019 and 2023 and by the
-        regulations of 2024, levies contributions of 14.25 % (employer) and 7.5 % (employee) of
-        wages, subject to a ceiling.
+        Opening, under the level-1 title (r. 16.0): law 1/2014, the Corporation, five branches, the
+        health branch pending a decision of the Council of Ministers (art. 3).
       - >-
-        Two to four points: rates by branch; ceiling of 3,000 JD revised each January according to
-        inflation (no current value); reductions for young workers; old-age pension at 60 (men) and
-        55 (women). Say what the note does not establish only as a gap in a TODO, never as a
-        statement in the text.
+        One paragraph (r. 16.1): employers and employees, 14.25 % and 7.5 % of wages since
+        1 September 2024, ceiling of 3,000 JD (art. 20); the 1978 antecedent known by citation
+        only; 2019, 2023 and 2024 amend the law.
+      - >-
+        Table tbl-ss-breaks (Date and text | What the law seeks, in its own words | Before → after
+        | What it creates): 30/1978 (not read), 1/2014, 24/2019, 11/2023, regulations of 2024;
+        purpose not recorded.
+      - >-
+        Four points in bold: the old-age branch carries most of the rate (11 of 14.25 %, 6.5 of
+        7.5 %); ceiling of 3,000 JD revised each January (no current value); three reductions for
+        young workers since 2019; old-age pension at 60 (men) and 55 (women). Then the plan of the
+        chapter with its @sec- references.
+    todo:
+      - "(donnees) poids : recettes de cotisations et nombre d'assurés cotisants de la Social Security Corporation (rapport annuel) ; part du PIB"
+      - "(figures) frise des textes de la sécurité sociale, 1978-2024"
+      - "(socle) liens des dates vers les lignes du registre (#r-<id>, r. 18a) : socle-engendrer n'écrit pas encore les ancres"
   - id: calculation
     type: calcul
     titre: How contributions are computed
@@ -151,6 +162,10 @@ sections:
     type: rendement
     titre: What contributions yield
     etablit: Receipts and benefits of the Corporation over time.
+    recherche:            # socle-besoins : index du corpus sources-mena
+      - '"الاشتراكات" AND "الضمان الاجتماعي"'
+      - '"contributions" AND "Social Security Corporation"'
+      - '"annual report" AND "Social Security"'
     prose:
       - >-
         Not documented in the note: do not write. Placeholder until a series exists (current and

@@ -9,23 +9,39 @@ chapitre:
 qmd: site/en/income-tax/_income_tax.qmd
 date_etat: "2020-01-01"
 sections:
-  - id: in-brief
+  - id: overview
     type: en_bref
-    titre: In brief
+    titre: Overview
     etablit: >-
-      A tax on the income of natural persons, levied on net taxable income by progressive
-      brackets after personal and dependant exemptions, governed since 2015 by law 34/2014 as
-      amended by law 38/2018.
+      A tax on the income of natural persons, levied on taxable income by progressive brackets
+      after personal and dependant exemptions, governed since 2015 by law 34/2014 as amended by
+      law 38/2018; four breaks (1985, 2010, 2015, 2019).
     prose:
       - >-
-        One sentence: the personal income tax of Jordan is today a six-bracket schedule from 5 %
-        to 30 % applied to taxable income, after exemptions (law 34/2014, art. 11 and 9, as
-        replaced by law 38/2018).
+        Opening, under the level-1 title (r. 16.0): the object of the chapter and the founding
+        text in force, law 34/2014 as amended by law 38/2018 (art. 9 exemptions, art. 11 schedule).
       - >-
-        Two to four points: the schedule was rewritten at each of four dates (1985, 2010, 2015,
-        2019); exemptions fall from 12,000 JD (2015-2018) to 10,000 (2019) then 9,000 (2020);
-        a national solidarity contribution applies above 200,000 JD. Say what the note does not
-        establish only as a gap, never as a statement.
+        One paragraph (r. 16.1): who pays (individuals: employment, business, investment income),
+        the schedule since 2019 (six brackets, 5 % to 30 %, exemptions capped at 23,000 JD from
+        2020), four breaks, with the call to the breaks table.
+      - >-
+        Breaks table tbl-it-breaks, four columns (Date and text | What the law seeks, in its own
+        words | Before → after | What it creates), one row per break of the device file (57/1985,
+        28/2009, 34/2014, 38/2018); purpose not recorded for all four; no top rate for 57/1985
+        (art. 17 B to settle).
+      - >-
+        Three points in bold: each break rewrote rates and exemptions at once; exemptions fall from
+        12,000 JD (2015-2018) to 10,000 (2019) then 9,000 (2020); top rate 30 % above 1,000,000 JD,
+        solidarity contribution of 1 % above 200,000 JD.
+      - >-
+        Weight: taxes on income and profits (companies included) 1,470.0 of 5,122.0 million JD of
+        tax revenue in January-September 2025, 29 % (calculated), relative link to the Framework
+        volume (sec-fw-public-revenue). Personal tax alone (article 1111): 396 million JD in
+        2024, 6.2 % of tax revenue, 1.0 % of GDP (tbl-it-yield). Then the plan of the chapter in
+        prose with its @sec- cross-references.
+    todo:
+      - "(figures) frise des barèmes, 1985-2019 (nombre de tranches, taux supérieur une fois l'art. 17 B de la loi 57/1985 tranché)"
+      - "(socle) liens des dates vers les lignes du registre (#r-<id>, r. 18a) : socle-engendrer n'écrit pas encore les ancres"
   - id: origins
     type: mise_en_place
     titre: Origins of the tax
@@ -168,11 +184,25 @@ sections:
   - id: yield
     type: rendement
     titre: What the tax yields
-    etablit: Revenue of the personal income tax over time.
+    etablit: >-
+      Actual receipts of the personal income tax in the budget laws, 2007-2024, in current and
+      constant dinars, as a share of tax revenue, general revenue and GDP.
     prose:
       - >-
-        Not documented in the note: do not write. Placeholder until a budget series exists
-        (budget family first, current and constant dinars).
+        Article 1111 of the revenue tables of the budget laws (actual column: individuals 001
+        and employees 002; in 2007 also the social services tax 003): 99 million JD in 2007,
+        396 million in 2024; budget figures, actual only. Gaps (2008-2011, 2013) and the
+        2018-2019 break said in words. Companies (article 1112) and the national contribution
+        account (1113) are outside the series.
+      - >-
+        In 2025 dinars: 222 million in 2017, 405 in 2024. About 4.5 % of tax revenue in 2017,
+        6.2 % in 2024; 0.6 % of GDP in 2017, 1.0 % in 2024. The step in 2019 follows Law
+        No. 38 of 2018.
+    blocs:
+      - type: rendement
+        ref: income-tax
+        label: tbl-it-yield
+        legende: Receipts of the personal income tax, article 1111 of the budget laws, 2007-2024
     todo:
-      - "(donnees) recettes de l'impôt sur le revenu des personnes physiques : série à constituer (budgétaire d'abord, JD courants et constants)"
+      - "(donnees) rendement 2008-2011 et 2013 : lois de budget 2010-2013 et 2015 en images (OCR à prévoir)"
 base_legislative: false

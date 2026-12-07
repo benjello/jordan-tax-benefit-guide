@@ -55,3 +55,7 @@ local_site/
 **/_site/
 site/*/index.html
 site/*/index_files/
+
+# cache d'exécution Quarto et images des figures (régénérés au rendu ; figdata/ est versionné, comme en Tunisie)
+**/_freeze/
+**/_fig/

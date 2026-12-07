@@ -1,4 +1,6 @@
-<!-- Engendré par socle-engendrer depuis le dispositif : ne pas éditer. -->
+```{=comment}
+Engendré par socle-engendrer depuis le dispositif : ne pas éditer.
+```
 
 | Date | Text | Before → after | What the law seeks, in its own words |
 |---|---|---|---|

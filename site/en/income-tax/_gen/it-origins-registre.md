@@ -1,4 +1,6 @@
-<!-- Engendré par socle-engendrer depuis le dispositif : ne pas éditer. -->
+```{=comment}
+Engendré par socle-engendrer depuis le dispositif : ne pas éditer.
+```
 
 ::: {.chronologie-repliable titre="Income tax laws, 1933-2018: texts, entry into force and Official Gazette reference"}
 

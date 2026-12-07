@@ -1,4 +1,6 @@
-<!-- Engendré par socle-engendrer depuis le dispositif : ne pas éditer. -->
+```{=comment}
+Engendré par socle-engendrer depuis le dispositif : ne pas éditer.
+```
 
 ::: {.chronologie-repliable titre="Exemptions and deductions of the individual taxpayer, 2015-2020: personal, dependants, expenses, ceilings"}
 

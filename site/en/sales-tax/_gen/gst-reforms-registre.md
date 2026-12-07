@@ -1,4 +1,6 @@
-<!-- Engendré par socle-engendrer depuis le dispositif : ne pas éditer. -->
+```{=comment}
+Engendré par socle-engendrer depuis le dispositif : ne pas éditer.
+```
 
 ::: {.chronologie-repliable titre="General sales tax laws, 1994-2015: texts, entry into force and Official Gazette reference"}
 

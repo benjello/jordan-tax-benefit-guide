@@ -9,22 +9,38 @@ chapitre:
 qmd: site/en/cash-transfers/_cash_transfers.qmd
 date_etat: "2025-05-01"
 sections:
-  - id: in-brief
+  - id: overview
     type: en_bref
-    titre: In brief
+    titre: Overview
     etablit: >-
-      The National Aid Fund pays the cash transfers to poor households; its law dates from 1986,
-      its programmes are Takaful and the Unified Cash Transfer, and its budget is about 284 million
-      JD a year.
+      The National Aid Fund pays the cash transfers to poor households; its law of 1986 is the one
+      break, the instructions of its board (2022, 2023, 2026) are the steps; its budget is about
+      284 million JD a year.
     prose:
       - >-
-        One sentence: the National Aid Fund Law of 1986 creates the Fund, financed mainly by the
-        budget law, and gives its board of directors the power to fix by instructions the
-        categories entitled to aid and the amounts.
+        Opening, under the level-1 title (r. 16.0): the National Aid Fund Law of 1986 creates the
+        Fund, financed mainly by the budget law (art. 6), and gives its board the power to fix by
+        instructions the categories entitled to aid and the amounts (art. 8).
       - >-
-        Two to four points: Takaful-2 and Takaful-3 as temporary emergency transfers (2020-2021);
-        Takaful-1 renamed Unified Cash Transfer in 2022, 194,137 households in May 2025; budget of
-        the Fund of 259.2 million JD in 2024 (actual). Gaps only in TODOs.
+        One paragraph (r. 16.1): the two monthly programmes (monthly financial aid, Unified Cash
+        Transfer), financed by the budget of the Fund; one break, the instructions are its steps.
+      - >-
+        Breaks table tbl-ct-breaks (Date and text | What the text seeks, in its own words | Before
+        → after | What it creates): law 36/1986, instructions 3/2022, 5/2023, 2026 (titles
+        translated by us).
+      - >-
+        Four points in bold: aid set by instructions, not by law; two programmes pay each month
+        (99,049 and 120,266 households at the end of 2022; 194,137 UCT households in May 2025);
+        monthly financial aid of 2022 below that of 2017 in dinars of 2025 (fig-ct-monthly-aid);
+        Takaful-2 and Takaful-3 temporary (closed December 2021).
+      - >-
+        Weight: budget of the Fund 259.2 million JD in 2024 (actual, chapter 2802), about 284
+        million JD a year in the budget laws 2025-2028 (tbl-ct-cost). Then the plan of the chapter
+        with its @sec- references.
+    todo:
+      - "(donnees) part du budget du Fonds dans les dépenses de l'État (périmètre à dire, r. 11a) : dépenses totales 2024 (réalisation) non relevées"
+      - "(figures) frise des textes du Fonds, 1986-2026"
+      - "(socle) liens des dates vers les lignes du registre (#r-<id>, r. 18a) : socle-engendrer n'écrit pas encore les ancres"
   - id: fund-and-law
     type: mise_en_place
     titre: The National Aid Fund and its law
@@ -86,14 +102,16 @@ sections:
     type: rendement
     titre: What the Fund costs
     etablit: >-
-      The budget of the Fund (chapter 2802), 2024-2028, in current dinars, and the 2024 figure in
-      dinars of 2023.
+      The recurrent cash aid of the Fund (table 6 of the budget laws, actual 2015-2024) in current
+      and constant dinars, as a share of general expenditure and GDP (bloc rendement); then the
+      budget of the Fund (chapter 2802), 2024-2028, in current dinars, and the 2024 figure in
+      dinars of 2025 (module scripts/constant_dinars.py).
     prose:
       - >-
         Table: year, status (2024 actual; 2025 budget and revised; 2026 budget; 2027 and 2028
         indicative), amount in JD current (259,190,669; 284,204,000; 283,690,000; 284,638,000;
-        284,702,000; 284,765,000), and for 2024 only the amount in million JD of 2023 (254.6),
-        obtained by dividing by the implicit GDP deflator 101.8 (2023 = 100). Note under the table:
+        284,702,000; 284,765,000), and for 2024 and 2025 the amount in million JD of 2025 (264.9),
+        obtained with the implicit GDP deflators of 2024 and 2025 (101.8 and 104.1, 2023 = 100). Note under the table:
         the deflator is computed, not published (current over constant GDP, Statistical Yearbook
         2025) and the 2024 national accounts are provisional, so the constant figure is a
         calculation on provisional accounts. Budget figures, current expenditure of chapter 2802;
@@ -102,6 +120,11 @@ sections:
         A sentence only if useful: the budget law of 2022 attributes 87,000,000 JD to the Fund among
         the estimated expenditure for children; this is an imputed share, not the budget of the
         Fund, and is not comparable with the table.
+    blocs:
+      - type: rendement
+        ref: national-aid-fund
+        label: tbl-ct-yield
+        legende: Recurrent cash aid of the National Aid Fund, table 6 of the budget laws, 2015-2024
     todo:
       - "(donnees) série 2019-2023 du budget du Fonds en JD courants et constants (lois de budget antérieures non relevées) ; déflateur 2025-2028 non réalisé"
       - "(documentaliste) hausse du budget des transferts récurrents de 100 à 240 millions de JD entre 2019 et 2023 : source secondaire (Banque mondiale, 17 octobre 2024) non capturée"

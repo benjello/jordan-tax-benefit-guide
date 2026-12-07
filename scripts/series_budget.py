@@ -1,0 +1,319 @@
+"""Budget and national-account series of the guide, read from the PDFs of the corpus.
+
+Writes the snapshots ``data/seriescache/<id>.csv`` (columns periode, valeur, base, source) that
+the volumes read through ``socle.plan`` (yield of a scheme). Values are read, never computed,
+except: the unit (thousands of JD, then JD, are written in millions of JD; see catalog.yml),
+the GDP deflator (current over constant GDP) and articles 1111 and 1141 (sums of their sub-lines),
+the last two stated in the source column. 2024 and 2025 GDP are provisional (catalog.yml).
+
+Sources (corpus of sources-mena, ``corpus/jordanie``, not versioned):
+
+- budget laws, table 6 « خلاصة الموازنة العامة » (summary of the general budget) and table 7
+  « الإيرادات العامة » (revenue by chapter): the column « فعلي » (actual) of the law of year N
+  is the outturn of year N-2. Only actual figures are kept (no estimate, no projection).
+  Thousands of JD up to the law of 2019, JD from the law of 2020. Laws 2010-2013 and 2015 are
+  scans (no text layer): years 2008-2011 and 2013 are missing.
+- Statistical Yearbook of Jordan 2025, table 23.1 (GDP at current prices, p. 284 of the PDF)
+  and table 23.4 (constant prices, 2023 = 100, p. 287): GDP and net taxes on products, 2017-2025.
+
+Controls (tolerance: the rounding of the publication, one unit per term): domestic revenue =
+tax + non-tax; general revenue = domestic + grants; expenditure = current + capital; sum of the
+tax chapters (table 7) = tax revenue (table 6); sub-lines 001-004 of article 1141 (table 8) =
+chapter 114. A failed control is printed and the script exits with code 1.
+
+Subsidy and transfer lines of table 6 (SUBVENTIONS): one series per printed label, non-zero
+actuals only, never linked across a change of label (breaks in catalog.yml).
+
+Break: the actual of 2018 (law of 2020) excludes the 29 public units moved into the general
+budget in 2019 (note of the law of 2020): the series are not linked across 2018-2019.
+
+Usage: ``uv run python scripts/series_budget.py [--corpus ../sources-mena/corpus/jordanie]``
+"""
+from __future__ import annotations
+
+import argparse
+import re
+import subprocess
+import sys
+import unicodedata
+from pathlib import Path
+
+RACINE = Path(__file__).resolve().parent.parent
+CORPUS = RACINE.parent / "sources-mena" / "corpus" / "jordanie"
+SORTIE = RACINE / "data" / "seriescache"
+LOIS = {2009, 2014, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026}
+
+# Lines of table 6, by their label (compared after `cle`); series id.
+TABLEAU_6 = {
+    "jo-budget-recettes-interieures": "الإيرادات المحلية",
+    "jo-budget-recettes-fiscales": "الإيرادات الضريبية",
+    "jo-budget-recettes-non-fiscales": "الإيرادات غير الضريبية",
+    "jo-budget-dons": "المنح الخارجية",
+    "jo-budget-recettes-publiques": "الإيرادات العامة",
+    "jo-budget-depenses-courantes": "النفقات الجارية",
+    "jo-budget-depenses-capital": "النفقات الرأسمالية",
+    "jo-budget-depenses-publiques": "النفقات العامة",
+}
+# Subsidy and transfer lines of table 6: one series per printed label (a change of label is a
+# break of scope, never linked). Only non-zero actuals are kept: a printed 0 is the sign of a
+# line that did not exist, or was reclassified, in that year (see catalog.yml for the breaks).
+SUBVENTIONS = {
+    "jo-budget-subv-denrees": "دعم المواد التموينية",
+    "jo-budget-subv-denrees-carburants": "دعم المواد التموينية والمحروقات",
+    "jo-budget-compensation-carburants": "تعويض دعم المحروقات",
+    "jo-budget-filet-social": "شبكة الأمان الاجتماعي",
+    "jo-budget-filet-social-nominatif": "شبكة الأمان الاجتماعي/الدعم النقدي لمستحقيه",
+    "jo-budget-filet-social-global": "الدعم بما فيه الدعم النقدي ودعم الاعلاف",
+    "jo-budget-subv-fourrage": "دعم الأعلاف",
+    "jo-budget-subv-ble-fourrage": "دعم القمح والأعلاف",
+    "jo-budget-subv-produits": "دعم السلع",
+    "jo-budget-soutien-institutions": "دعم المؤسسات الحكومية",
+    "jo-budget-soutien-unites": "دعم الوحدات الحكومية",
+    "jo-budget-naf-aide-recurrente": "المعونة النقدية المتكررة",
+}
+# Chapters of table 7 kept as series (the others enter the control of the total only).
+CHAPITRES = {"111": "jo-budget-impots-revenu", "114": "jo-budget-impots-biens-services"}
+
+_NOMBRE = re.compile(r"(?<![\d,.])(\d{1,3}(?:,\d{3})+|\d+)(-?)(?![\d,]|[\u0600-\u06FF])")
+_CHAPITRE = re.compile(r"(?<!\d)(11\d)(?=\s*[\u0600-\u06FF])")
+_SOUS_LIGNE_1141 = re.compile(r"(?<!\d)00([1-4])\s*ضريبة المبيعات")
+
+
+def cle(s: str) -> str:
+    """Label key robust to the faults of the text layers (lam-alef swapped, Persian yeh, heh)."""
+    s = s.translate(str.maketrans("یکھىة", "يكهيه"))
+    return re.sub(r"[اأإآلـ\s*]", "", s)
+
+
+def texte(pdf: Path, premiere: int | None = None, derniere: int | None = None) -> list[str]:
+    cmd = ["pdftotext", "-layout"]
+    if premiere:
+        cmd += ["-f", str(premiere), "-l", str(derniere or premiere)]
+    t = subprocess.run([*cmd, str(pdf), "-"], capture_output=True, text=True, check=True).stdout
+    t = unicodedata.normalize("NFKC", t)
+    t = re.sub("[\u200e\u200f\u202a-\u202e]", "", t)
+    return t.translate(str.maketrans("یکھ", "يكه")).splitlines()
+
+
+def nombres(ligne: str) -> list[int]:
+    return [(-1 if m.group(2) else 1) * int(m.group(1).replace(",", ""))
+            for m in _NOMBRE.finditer(ligne)]
+
+
+def etiquette(ligne: str) -> str:
+    """The Arabic label of a line (numbers, codes and punctuation removed)."""
+    return re.sub(r"[\d,.%\-()]+", " ", ligne).strip()
+
+
+class Loi:
+    """Tables 6 and 7 of one budget law (actual column only)."""
+
+    def __init__(self, annee: int, pdf: Path):
+        self.annee, self.pdf = annee, pdf
+        self.lignes = texte(pdf)
+        k6 = cle("خلاصة الموازنة العامة للسنوات")
+        debut = next((i for i, ln in enumerate(self.lignes) if k6 in cle(ln)), None)
+        if debut is None:
+            raise ValueError(f"loi {annee} : tableau 6 introuvable")
+        self.debut6 = debut
+        fin = next((i for i in range(debut + 1, len(self.lignes))
+                    if cle("جدول رقم") in cle(self.lignes[i])), len(self.lignes))
+        self.t6 = self.lignes[debut:fin]
+        self.fin6 = fin
+        entete = " ".join(self.t6[:8])
+        self.milliers = bool(re.search(r"ا?ل?[اأ]?ل?ف\s*دينار|بالالف|بااللف|بالألف", entete))
+        self.page6 = sum(ln.count("\f") for ln in self.lignes[:debut]) + 1
+
+    @property
+    def unite(self) -> str:
+        return "thousands of JD" if self.milliers else "JD"
+
+    def en_millions(self, v: int) -> float:
+        return v / 1_000 if self.milliers else v / 1_000_000
+
+    def ligne_t6(self, libelle: str) -> int | None:
+        """Actual value (last number, 6 numbers required) of the table-6 line with that label."""
+        k = cle(libelle)
+        for ln in self.t6:
+            if cle(etiquette(ln)) == k:
+                ns = nombres(ln)
+                if len(ns) == 6:
+                    return ns[-1]
+                raise ValueError(f"loi {self.annee}, tableau 6, « {libelle} » : "
+                                 f"{len(ns)} nombres au lieu de 6")
+        return None
+
+    def chapitres(self) -> dict[str, int]:
+        """{code: actual} of the tax chapters 11x of table 7 (first line with 6 numbers)."""
+        out: dict[str, int] = {}
+        for ln in self.lignes[self.fin6:]:
+            if cle("تفاصيل") in cle(ln):      # table 8 reached
+                break
+            m = _CHAPITRE.search(ln)
+            if m and m.group(1) not in out and len(ns := nombres(ln)) == 6:
+                out[m.group(1)] = ns[-1]
+        return out
+
+    def article_1111(self) -> dict[str, int]:
+        """{sub-line: actual} of article 1111 (income taxes of individuals), table 8: the lines
+        with 6 numbers between the heading 1111 and the heading 1112."""
+        out: dict[str, int] = {}
+        dedans = False
+        for ln in self.lignes[self.fin6:]:
+            if re.search(r"(?<!\d)1112(?!\d)", ln):
+                if dedans:
+                    break
+            elif re.search(r"(?<!\d)1111(?!\d)", ln) and cle("الدخل من الافراد") in cle(ln):
+                dedans = True
+            elif dedans and len(ns := nombres(ln)) == 6:
+                m = re.search(r"(?<!\d)(00\d)(?=\s*[\u0600-\u06FF])", ln)
+                if m:
+                    out[m.group(1)] = ns[-1]
+        return out
+
+    def sous_lignes_1141(self) -> dict[str, int]:
+        out: dict[str, int] = {}
+        for ln in self.lignes[self.debut6:]:
+            m = _SOUS_LIGNE_1141.search(ln)
+            if m and m.group(1) not in out:
+                ns = nombres(ln)
+                if len(ns) == 6:
+                    out[m.group(1)] = ns[-1]
+        return out
+
+
+def source_loi(loi: Loi, tableau: str) -> str:
+    return f"Budget law {loi.annee}, {tableau}, column “actual” ({loi.annee - 2})"
+
+
+def controle(nom: str, gauche: int, termes: list[int], erreurs: list[str]) -> None:
+    ecart = gauche - sum(termes)
+    if abs(ecart) > len(termes):
+        erreurs.append(f"{nom} : écart {ecart}")
+
+
+def annuaire(corpus: Path) -> dict[str, dict[int, int]]:
+    """GDP (current, constant 2023) and net taxes on products, Yearbook 2025 tables 23.1/23.4."""
+    pdf = corpus / "dos-annuaire-statistique-2025-en.pdf"
+    out: dict[str, dict[int, int]] = {}
+    for page, cles in ((284, {"Gross Domestic Product": "courant",
+                              "Net Taxes on Products": "impots_produits"}),
+                       (287, {"Gross Domestic Product": "constant"})):
+        lignes = texte(pdf, page)
+        entete = next(ln for ln in lignes if "2017" in ln and "2025" in ln)
+        annees = [int(a) for a in re.findall(r"20\d\d", entete)]
+        for ln in lignes:
+            for lib, nom in cles.items():
+                if ln.strip().startswith(lib):
+                    ns = [int(x) for x in re.findall(r"\b\d+\b", ln[len(lib) + ln.find(lib):])]
+                    if len(ns) != len(annees):
+                        raise ValueError(f"annuaire p. {page}, {lib} : {ns}")
+                    out[nom] = dict(zip(annees, ns))
+    return out
+
+
+def main(argv: list[str] | None = None) -> int:
+    p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    p.add_argument("--corpus", type=Path, default=CORPUS)
+    p.add_argument("--sortie", type=Path, default=SORTIE)
+    a = p.parse_args(argv)
+    from socle import cache
+
+    series: dict[str, list[dict]] = {}
+    erreurs: list[str] = []
+    infos: list[str] = []
+    for annee in sorted(LOIS):
+        loi = Loi(annee, a.corpus / f"gbd-loi-budget-{annee}-tableaux-ar.pdf")
+        v = {sid: loi.ligne_t6(lib) for sid, lib in TABLEAU_6.items()}
+        manque = [s for s, x in v.items() if x is None]
+        if manque:
+            erreurs.append(f"loi {annee} : lignes absentes du tableau 6 : {manque}")
+        for sid, lib in SUBVENTIONS.items():
+            x = loi.ligne_t6(lib)
+            if x:
+                series.setdefault(sid, []).append(
+                    {"periode": annee - 2, "valeur": round(loi.en_millions(x), 6),
+                     "source": source_loi(loi, f"table 6, line « {lib} »")})
+        ch = loi.chapitres()
+        n = f"loi {annee}"
+        if None not in (v["jo-budget-recettes-interieures"], v["jo-budget-recettes-fiscales"],
+                        v["jo-budget-recettes-non-fiscales"]):
+            controle(f"{n} : intérieures = fiscales + non fiscales",
+                     v["jo-budget-recettes-interieures"],
+                     [v["jo-budget-recettes-fiscales"], v["jo-budget-recettes-non-fiscales"]],
+                     erreurs)
+        if None not in (v["jo-budget-recettes-publiques"], v["jo-budget-recettes-interieures"],
+                        v["jo-budget-dons"]):
+            controle(f"{n} : publiques = intérieures + dons", v["jo-budget-recettes-publiques"],
+                     [v["jo-budget-recettes-interieures"], v["jo-budget-dons"]], erreurs)
+        if None not in (v["jo-budget-depenses-publiques"], v["jo-budget-depenses-courantes"],
+                        v["jo-budget-depenses-capital"]):
+            controle(f"{n} : dépenses = courantes + capital", v["jo-budget-depenses-publiques"],
+                     [v["jo-budget-depenses-courantes"], v["jo-budget-depenses-capital"]],
+                     erreurs)
+        if ch and v["jo-budget-recettes-fiscales"] is not None:
+            controle(f"{n} : chapitres {sorted(ch)} = recettes fiscales",
+                     v["jo-budget-recettes-fiscales"], list(ch.values()), erreurs)
+        manquants = [c for c in CHAPITRES if c not in ch]
+        if manquants:
+            erreurs.append(f"{n} : chapitres absents du tableau 7 : {manquants}")
+        a1111 = loi.article_1111()
+        if not a1111:
+            erreurs.append(f"{n} : article 1111 introuvable")
+        else:
+            series.setdefault("jo-budget-ir-personnes", []).append(
+                {"periode": annee - 2, "valeur": round(loi.en_millions(sum(a1111.values())), 6),
+                 "source": source_loi(loi, "table 8, article 1111, sum of its sub-lines")})
+            if sorted(a1111) != ["001", "002"]:
+                infos.append(f"{n} : article 1111, sous-lignes {sorted(a1111)}")
+        sl = loi.sous_lignes_1141()
+        if len(sl) != 4:
+            erreurs.append(f"{n} : sous-lignes 001-004 de l'article 1141 : {sorted(sl)}")
+        else:
+            series.setdefault("jo-budget-taxe-ventes", []).append(
+                {"periode": annee - 2, "valeur": round(loi.en_millions(sum(sl.values())), 6),
+                 "source": source_loi(loi, "table 8, article 1141, sum of sub-lines 001-004")})
+            if "114" in ch and ch["114"] != sum(sl.values()):
+                infos.append(f"{n} : chapitre 114 = 1141 + {ch['114'] - sum(sl.values())} "
+                             f"({loi.unite}, autres articles)")
+        for sid, x in v.items():
+            if x is not None:
+                series.setdefault(sid, []).append(
+                    {"periode": annee - 2, "valeur": round(loi.en_millions(x), 6),
+                     "source": source_loi(loi, "table 6")})
+        for code, sid in CHAPITRES.items():
+            if code in ch:
+                series.setdefault(sid, []).append(
+                    {"periode": annee - 2, "valeur": round(loi.en_millions(ch[code]), 6),
+                     "source": source_loi(loi, f"table 7, chapter {code}")})
+
+    an = annuaire(a.corpus)
+    src = "Statistical Yearbook of Jordan 2025, table 23.1 (p. 284)"
+    series["jo-pib-courant"] = [{"periode": y, "valeur": v, "base": "2023", "source": src}
+                                for y, v in an["courant"].items()]
+    series["jo-impots-nets-produits"] = [{"periode": y, "valeur": v, "base": "2023",
+                                          "source": src}
+                                         for y, v in an["impots_produits"].items()]
+    series["jo-deflateur-pib"] = [
+        {"periode": y, "valeur": round(100 * an["courant"][y] / an["constant"][y], 4),
+         "base": "2023",
+         "source": ("calculated from the Statistical Yearbook of Jordan 2025, tables 23.1 and "
+                    "23.4 (GDP at current over constant 2023 prices)")}
+        for y in sorted(an["courant"]) if y in an["constant"]]
+    if erreurs:
+        print("[series_budget] ÉCHEC des contrôles :")
+        for e in erreurs:
+            print(f"  - {e}")
+        return 1
+    for i in infos:
+        print(f"  ℹ {i}")
+    for sid, lignes in series.items():
+        cache.ecrire(sid, sorted(lignes, key=lambda r: r["periode"]), a.sortie)
+    annees = sorted({r["periode"] for r in series["jo-budget-recettes-fiscales"]})
+    print(f"[series_budget] {len(series)} séries écrites dans {a.sortie} ; budget : "
+          f"{len(annees)} années ({annees[0]}-{annees[-1]}), contrôles OK")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

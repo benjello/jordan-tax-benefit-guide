@@ -8,23 +8,35 @@ chapitre:
 qmd: site/en/sales-tax/_sales_tax.qmd
 date_etat: "2023-01-01"
 sections:
-  - id: in-brief
+  - id: overview
     type: en_bref
-    titre: In brief
+    titre: Overview
     etablit: >-
-      A tax on the supply and import of goods and services, governed by General Sales Tax Law No. 6
-      of 1994 as amended, with a general rate of 16 % in the consolidated law, a special tax on
-      goods of Schedule 1, zero-rated and exempt goods, and reduced rates set out in schedules.
+      A tax on the supply and import of goods and services, created by General Sales Tax Law No. 6
+      of 1994 (the one break), whose general rate is set at 13 % (2001) then 16 % (2003, IMF
+      dating); departures by schedule; receipts of 4.24 billion JD in 2024.
     prose:
       - >-
-        One sentence: Law No. 6 of 1994 levies the tax on the supply and import of goods and
-        services at a general rate, which is 16 % in the consolidated law (art. 6 a). Say nothing
-        of when or by which text the rate moved from 13 % to 16 %.
+        Opening, under the level-1 title (r. 16.0): law 6/1994 replaces the consumption tax of law
+        34/1988 (art. 76), with a general rate (art. 6 a), a special tax on Schedule 1 (art. 6 b),
+        a zero rate and exemptions by schedule (art. 7).
       - >-
-        Two to four points: special tax on goods of Schedule 1 (art. 6 b); zero rate (Schedule 2,
-        art. 7 a) and exemptions (Schedule 3, art. 7 b); rates of 2, 4, 5 and 10 % in schedules
-        and 7 % on services in development zones; receipts of 4.24 billion JD in 2024 (budget
-        line 1141). Gaps only in TODOs.
+        One paragraph (r. 16.1): base (supply and import in the tax zone, art. 2), general rate of
+        16 % in the consolidated law; one break (1994), the rate laws are its steps.
+      - >-
+        Breaks table tbl-gst-breaks (Date and text | What the law seeks, in its own words |
+        Before → after | What it creates): 6/1994, 36/2000 (13 %), temporary 25/2002 (2 %,
+        IMF), temporary 23/2003 (16 % and 4 %, IMF, text not read); purpose not recorded.
+      - >-
+        Three points in bold: general rate 16 % (consolidated law; IMF dates the increase to April
+        2003); departures by schedule (special tax, zero rate, exemption, 2, 4, 5 and 10 %);
+        receipts in dinars of 2025 lower in 2024 than in 2022 (4.33 against 4.41 billion).
+      - >-
+        Weight: 4.24 billion JD in 2024 (actual, line 1141), about 10.2 % of GDP (calculated on
+        provisional GDP, 41,619 million JD). Then the plan of the chapter with its @sec- references.
+    todo:
+      - "(figures) frise des taux, 1994-2015 (taux général et taux réduit)"
+      - "(socle) liens des dates vers les lignes du registre (#r-<id>, r. 18a) : socle-engendrer n'écrit pas encore les ancres"
   - id: how-it-works
     type: calcul
     titre: How the tax works
@@ -95,16 +107,26 @@ sections:
     type: rendement
     titre: What the tax yields
     etablit: >-
-      Receipts of the general sales tax in the budget laws, 2019-2028, in current dinars.
+      Actual receipts of the general sales tax in the budget laws, 2007-2024, in current and
+      constant dinars, as a share of tax revenue, general revenue and GDP.
     prose:
       - >-
-        Series of line 1141 of the revenue tables of the budget laws, in current JD: actual 2019,
-        2022 and 2024; revised 2025; budget 2025; forecast 2026; projections 2027 and 2028. Say
-        these are budget figures. Table with year, status of the figure, amount in JD; source
-        (budget law and table) in a note under the table. Line 1141 is the sum of sub-lines 001
-        to 004. No constant-price series: TODO.
+        Article 1141 of the revenue tables of the budget laws (actual column, sum of sub-lines
+        001 to 004, special sales tax included): 1.46 billion JD in 2007, 4.24 billion in 2024;
+        budget figures, actual only. Gaps (2008-2011, 2013: laws in image form) and the
+        2018-2019 break (29 public units moved into the general budget) said in words.
+      - >-
+        In 2025 dinars (2017-2024 only, the deflator stops there): 3.41 billion in 2017, 4.41
+        in 2022, 4.33 in 2024. About two thirds of tax revenue throughout; 9.3 % of GDP in
+        2017, 11.2 % in 2021, 10.2 % in 2024. Net taxes on products of the national accounts
+        as a comparator, not the same aggregate (customs and excises included, subsidies
+        deducted).
+    blocs:
+      - type: rendement
+        ref: sales-tax
+        label: tbl-gst-yield
+        legende: Receipts of the general sales tax, article 1141 of the budget laws, 2007-2024
     todo:
-      - "(donnees) rendement 2009-2017 : ligne 1141 des lois de budget non lue (scans) ; 2020, 2021 et 2023 non relevés"
-      - "(donnees) série en JD constants et en part du PIB : à constituer (aucune série dans data/seriescache)"
+      - "(donnees) rendement 2008-2011 et 2013 : lois de budget 2010-2013 et 2015 en images (OCR à prévoir)"
       - "(donnees) dépenses fiscales 2019-2020 (rapport du ministère des Finances, 2022) : GST intérieure 1 104,6 et 1 060,7 ; importation 461,9 et 495,6 ; unité non écrite (millions de JD vraisemblable) ; à confirmer avant toute présentation"
 base_legislative: false
