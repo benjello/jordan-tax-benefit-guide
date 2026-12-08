@@ -21,6 +21,14 @@ Sources (corpus of sources-mena, ``corpus/jordanie``, not versioned):
   One source per year: the databank for 2008-2024, the Yearbook for 2025 only (the deflator of
   2025 is computed: current over constant GDP). Over 2017-2024 both sources must agree to the
   rounding of the Yearbook (control).
+- Former DoS series, base 1994 (ISIC 3), 1976-2009: table 1 « Gross Domestic Product and
+  Expenditures at Current Market Prices » (``dos-cn-s1-curr-1-en.xlsx``, sheet English), line
+  « Gross Domestic Product at Market Prices ». Written as a separate series
+  (``jo-pib-courant-base1994``, base 1994), never linked to base 2023 (overlap 2008-2009, not
+  used to link). Controls: income side (compensation + operating surplus + consumption of fixed
+  capital + taxes on production and imports - subsidies) and expenditure side (consumption +
+  stocks + GFCF + exports - imports) equal GDP; GDP agrees, to one decimal, with the base 1994
+  block of table 35 of the CBJ annual statistical bulletin (source DoS).
 - Consumer price index, all items, 2018 = 100: Central Bank of Jordan, annual statistical bulletin,
   table 45 (last block, 2006-2020, source DoS; years before 2018 rebased by the bulletin) and
   Statistical Yearbook of Jordan 2025, table 22.1.4 (p. 267), 2021-2025. Control: the yearly
@@ -243,6 +251,46 @@ def pxweb(corpus: Path) -> dict[str, dict[int, float]]:
     return out
 
 
+def pib_base1994(corpus: Path, erreurs: list[str]) -> dict[int, float]:
+    """GDP at current market prices, former base 1994 (DoS table 1, 1976-2009), with its
+    accounting controls and the comparison with the CBJ bulletin, table 35 (block 1994 = 100)."""
+    import openpyxl
+    wb = openpyxl.load_workbook(corpus / "dos-cn-s1-curr-1-en.xlsx", read_only=True,
+                                data_only=True)
+    lignes = [r for r in wb["English"].iter_rows(values_only=True) if r and r[0]]
+    assert "Current Market Prices" in str(lignes[0][0]) and "Million JD" in str(lignes[0][0])
+    annees = [int(x) for x in next(r for r in lignes if str(r[0]).strip() == "year")[1:] if x]
+    v = {" ".join(str(r[0]).split()).removesuffix(" (1)"): dict(zip(annees, r[1:])) for r in lignes
+         if r[1] is not None and str(r[0]).strip() != "year"}
+    pib = v["Gross Domestic Product at Market Prices"]
+    revenu = ("Compensation of Employees", "Operating Surplus", "Consumption of Fixed Capital",
+              "Taxes on Production and Imports")
+    depense = ("Gov. Final Consumption Expenditures", "Private Final Consumption Expenditures",
+               "Changes in Stocks", "Gross Fixed Capital Formation",
+               "Exports of Goods and Services")
+    for y in annees:
+        r = sum(v[k][y] for k in revenu) - v["Less: Subsidies"][y]
+        d = sum(v[k][y] for k in depense) - v["Less: Imports of Goods and Services"][y]
+        for nom, x in (("revenu", r), ("dépense", d),
+                       ("Expenditures on GDP", v["Expenditures on Gross Domestic Product"][y])):
+            if abs(x - pib[y]) > 0.5:
+                erreurs.append(f"PIB base 1994 {y} : {nom} {x:.1f} contre PIB {pib[y]:.1f}")
+    wb = openpyxl.load_workbook(corpus / "cbj-bulletin-statistique-annuel-en-ar.xlsx",
+                                read_only=True, data_only=True)
+    t35 = list(wb["si_35"].iter_rows(values_only=True))
+    debut = next(i for i, r in enumerate(t35)
+                 if any("(100=1994)" in str(x) and "CURRENT" in str(x) for x in r if x))
+    fin = next(i for i, r in enumerate(t35)
+               if i > debut and any("(100=2016)" in str(x) for x in r if x))
+    assert any(str(x).strip() == "GDP" for x in t35[debut + 11]), "CBJ 35 : en-tête déplacé"
+    cbj = {int(r[3]): float(r[5]) for r in t35[debut:fin]
+           if isinstance(r[3], int) and r[5] is not None}
+    for y in annees:
+        if y not in cbj or abs(round(pib[y], 1) - cbj[y]) > 0.1:
+            erreurs.append(f"PIB base 1994 {y} : DoS {pib[y]:.1f}, CBJ tableau 35 {cbj.get(y)}")
+    return {y: float(x) for y, x in pib.items()}
+
+
 def ipc(corpus: Path) -> tuple[dict[int, float], dict[int, float], dict[int, float]]:
     """CPI 2018 = 100: CBJ bulletin table 45 (block 2018 = 100), Yearbook 2025 table 22.1.4,
     and the yearly inflation rates of table 22.1.5 (for the control)."""
@@ -374,6 +422,11 @@ def main(argv: list[str] | None = None) -> int:
             "source": ("calculated from the Statistical Yearbook of Jordan 2025, tables 23.1 and "
                        "23.4 (GDP at current over constant 2023 prices)")}
            for y, v in calcule.items() if y not in px["deflateur"]])
+    series["jo-pib-courant-base1994"] = [
+        {"periode": y, "valeur": round(v, 6), "base": "1994",
+         "source": ("DoS national accounts, former series base 1994 (ISIC 3), table 1, "
+                    "Gross Domestic Product at Market Prices")}
+        for y, v in pib_base1994(a.corpus, erreurs).items()]
     cbj, an_ipc, inflation = ipc(a.corpus)
     tous = {**cbj, **an_ipc}
     for y in (2019, 2020, 2021):

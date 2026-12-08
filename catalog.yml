@@ -174,7 +174,21 @@
       url: https://dosweb.dos.gov.jo
   caveats:
     - "2008-2024 : base de données PX-Web du DoS (2024 provisoire) ; 2025 : annuaire 2025 (estimation trimestrielle provisoire). Les deux sources concordent à l'arrondi sur 2017-2024 (contrôle de scripts/series_budget.py)."
-    - "Ancienne base 1994 (1976-2009, CITI 3) non raccordée : rupture de base en 2008."
+    - "Ancienne base 1994 (1976-2009, CITI 3) : série séparée jo-pib-courant-base1994, non raccordée (rupture de base en 2008)."
+- id: jo-pib-courant-base1994
+  titre: Gross domestic product at current market prices, former base 1994
+  unite: millions de JD courants
+  base: "1994"
+  famille: pib_nominal
+  sources:
+    - nom: Department of Statistics, national accounts, former series 1976-2009 (base 1994, ISIC 3), table 1 « Gross Domestic Product and Expenditures at Current Market Prices »
+      url: https://dosweb.dos.gov.jo/nationalaccount/annual-accounts/tables_accounts/
+    - nom: Central Bank of Jordan, annual statistical bulletin, table 35 (block 1994 = 100), control only
+      url: https://www.cbj.gov.jo/En/List/Annual_Statistical_Bulletin
+  caveats:
+    - "1976-2009, lu au DoS (tableau 1, ligne « Gross Domestic Product at Market Prices »). Contrôles de scripts/series_budget.py : optiques revenu et dépense = PIB ; PIB = bulletin CBJ, tableau 35, bloc base 1994, à une décimale."
+    - "Jamais raccordée à la base 2023 (jo-pib-courant) : 2008-2009 figurent dans les deux bases avec des niveaux différents (2008 : 15 593,4 contre 18 204,1 millions de JD)."
+    - "Le bulletin CBJ prolonge la base 1994 jusqu'en 2017 (tableau 35) : non repris, la source primaire DoS s'arrête en 2009."
 - id: jo-impots-nets-produits
   titre: Net taxes on products (national accounts)
   unite: millions de JD courants

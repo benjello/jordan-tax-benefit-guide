@@ -52,8 +52,9 @@ sections:
         accounts databank of the Department of Statistics (PX-Web, base 2023, tables 1, 6 and 13;
         the deflator is published there); 2025: yearbook 2025, tables 23.1 and 23.4, the deflator
         of 2025 calculated as current over constant. 2024 and 2025 are provisional. The two
-        sources agree to the rounding over 2017-2024. The base 1994 series (1976-2009) is not
-        linked: break of base. Growth in 2025: 5.1 % in value, 2.8 % in volume.
+        sources agree to the rounding over 2017-2024. The base 1994 series (1976-2009) is given
+        apart (second table), not linked: break of base; in 2008, the year both bases cover,
+        GDP is 15,593 million JD in base 1994 and 18,204 million JD in base 2023. Growth in 2025: 5.1 % in value, 2.8 % in volume.
         National-accounts family of figures only; do not mix with budget figures.
       - >-
         Say what the deflator measures: the prices of all domestic production (consumption,
@@ -73,8 +74,17 @@ sections:
           and 13 (deflator published). 2025: Statistical Yearbook of Jordan 2025, tables 23.1 and
           23.4; the deflator of 2025 is calculated as current over constant GDP. 2024 and 2025
           are provisional.
-    todo:
-      - "(donnees) ancienne base 1994 (1976-2009) : série séparée, non raccordée"
+      - type: tableau_series
+        id: gdp-base1994
+        label: tbl-fw-gdp-base1994
+        legende: GDP at current market prices, former base 1994, 1976-2009
+        unite: million JD
+        series:
+          - {serie: jo-pib-courant-base1994, libelle: GDP at current market prices (base 1994)}
+        note: >-
+          Department of Statistics, former national accounts series (base 1994, ISIC 3),
+          table 1. Not linked to the base 2023 series of the table above: the levels differ
+          in the years both bases cover (2008-2009).
   - id: prices
     type: autre
     titre: Consumer prices

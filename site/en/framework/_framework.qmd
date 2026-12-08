@@ -34,13 +34,13 @@ Three points frame the chapter.
 
 ## National accounts {#sec-fw-national-accounts}
 
-@tbl-fw-gdp gives GDP at current prices and at constant prices with 2023 as the base year, in millions of JD, and the implicit GDP deflator. For 2008-2024 the three series come from the national accounts databank of the Department of Statistics (base 2023), which publishes the deflator; for 2025 they come from the *Statistical Yearbook of Jordan 2025* (tables 23.1 and 23.4), and the deflator of 2025 is calculated as GDP at current prices divided by GDP at constant prices. The two sources give the same figures, to the rounding, for 2017-2024. The figures for 2024 and 2025 are provisional. Growth in 2025 was 5.1 % in value and 2.8 % in volume. An older series, in base 1994, covers 1976-2009; it is not linked to the base 2023 series.
+@tbl-fw-gdp gives GDP at current prices and at constant prices with 2023 as the base year, in millions of JD, and the implicit GDP deflator. For 2008-2024 the three series come from the national accounts databank of the Department of Statistics (base 2023), which publishes the deflator; for 2025 they come from the *Statistical Yearbook of Jordan 2025* (tables 23.1 and 23.4), and the deflator of 2025 is calculated as GDP at current prices divided by GDP at constant prices. The two sources give the same figures, to the rounding, for 2017-2024. The figures for 2024 and 2025 are provisional. Growth in 2025 was 5.1 % in value and 2.8 % in volume. An older series, in base 1994, covers 1976-2009 (@tbl-fw-gdp-base1994); it is not linked to the base 2023 series. The annual statistical bulletin of the Central Bank of Jordan (table 35) extends GDP at current prices in base 1994 to 2017; the figures after 2009 are not taken up here, as the Department of Statistics, the primary source, stops in 2009. In 2008, a year covered by both bases, GDP at current prices is 15,593 million JD in base 1994 and 18,204 million JD in base 2023: the two series cannot be read as one.
 
 The implicit GDP deflator is the ratio of GDP at current prices to GDP at constant prices: it measures the prices of everything produced in Jordan, whether consumed by households, invested, exported or used by government. It is not the consumer price index (@sec-fw-prices).
 
 {{< include _gen/fw-national-accounts-tableau-series.md >}}
 
-<!-- TODO (donnees) ancienne base 1994 (1976-2009) : série séparée, non raccordée -->
+{{< include _gen/fw-gdp-base1994.md >}}
 
 ## Consumer prices {#sec-fw-prices}
 
