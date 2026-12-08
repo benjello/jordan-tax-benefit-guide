@@ -24,6 +24,9 @@ sections:
   - id: population
     type: autre
     titre: Population
+    recherche:            # socle-besoins : index du corpus sources-mena
+      - '"عدد السكان"'
+      - '"population"'
     etablit: Year-end population, 1995-2025.
     prose:
       - >-
@@ -37,6 +40,10 @@ sections:
   - id: national-accounts
     type: autre
     titre: National accounts
+    recherche:            # socle-besoins : index du corpus sources-mena
+      - '"الناتج المحلي الإجمالي"'
+      - '"constant prices"'
+      - 'deflator'
     etablit: GDP at current and constant prices, 2017-2025, and the implicit deflator.
     prose:
       - >-
@@ -50,6 +57,10 @@ sections:
   - id: prices
     type: autre
     titre: Consumer prices
+    recherche:            # socle-besoins : index du corpus sources-mena
+      - '"الرقم القياسي"'
+      - '"consumer price index"'
+      - '"التضخم"'
     etablit: Consumer price index, all items, 2021-2025.
     prose:
       - >-
@@ -62,6 +73,10 @@ sections:
   - id: public-revenue
     type: autre
     titre: Public revenue
+    recherche:            # socle-besoins : index du corpus sources-mena
+      - '"الإيرادات الضريبية"'
+      - '"الحد الأدنى للأجور"'
+      - '"minimum wage"'
     etablit: Tax revenue, January to September 2025 and 2026.
     prose:
       - >-
@@ -76,6 +91,10 @@ sections:
   - id: subsidies
     type: autre
     titre: Subsidies and transfers in the budget
+    recherche:            # socle-besoins : index du corpus sources-mena
+      - '"دعم السلع"'
+      - '"دعم المواد التموينية"'
+      - '"دعم الوحدات"'
     etablit: >-
       The subsidy and transfer lines of table 6 of the budget laws (actual, 2007, 2012,
       2014-2024), one column per heading, never linked across headings.

@@ -11,6 +11,9 @@ sections:
   - id: overview
     type: en_bref
     titre: Overview
+    recherche:            # socle-besoins : index du corpus sources-mena
+      - '"المؤمن عليهم" AND "الاشتراكات"'
+      - '"الضمان الاجتماعي" AND "إيرادات"'
     etablit: >-
       Compulsory social insurance run by the Social Security Corporation under Law No. 1 of 2014
       (the one break whose text is read): contributions by branch, split between employer and
@@ -39,6 +42,11 @@ sections:
   - id: calculation
     type: calcul
     titre: How contributions are computed
+    recherche:            # socle-besoins : index du corpus sources-mena
+      - '"تأمين الأمومة"'
+      - '"تأمين التعطل"'
+      - '"إصابات العمل" AND "نسبة"'
+      - '"الحد الأعلى" AND "الأجر"'
     etablit: >-
       Contribution rate by branch, employer and employee shares, totals, and the wage ceiling on
       which they are levied.
@@ -64,6 +72,9 @@ sections:
   - id: reforms
     type: reformes
     titre: The major reforms
+    recherche:            # socle-besoins : index du corpus sources-mena
+      - '"قانون معدل لقانون الضمان الاجتماعي"'
+      - '"الجريدة الرسمية" AND "الضمان الاجتماعي"'
     etablit: >-
       Law No. 1 of 2014 is the one rupture; laws 24/2019 and 11/2023 and the regulations of 2024
       adjust it.
@@ -98,6 +109,9 @@ sections:
             ancres: true
       - id: reforms-2019-2024
         titre: "Amendments of 2019, 2023 and 2024"
+        recherche:            # socle-besoins : index du corpus sources-mena
+          - '"قانون معدل لقانون الضمان الاجتماعي"'
+          - 'تخفيض AND "تأمين الشيخوخة"'
         etablit: "Law 24/2019, Law 11/2023 and the regulations of 2024."
         prose:
           - >-
@@ -110,6 +124,10 @@ sections:
   - id: state-of-law
     type: etat_du_droit
     titre: The law on 1 September 2024
+    recherche:            # socle-besoins : index du corpus sources-mena
+      - '"المؤمن عليهم"'
+      - '"أصحاب العمل"'
+      - '"المنشآت"'
     etablit: >-
       The rates by branch and the reductions in force from the effective date of Regulation 56/2024.
     prose:
@@ -126,6 +144,9 @@ sections:
   - id: young-workers
     type: secondaire
     titre: Reductions for young workers
+    recherche:            # socle-besoins : index du corpus sources-mena
+      - 'تخفيض AND "تأمين الشيخوخة"'
+      - '"الثلاثين"'
     etablit: >-
       Three measures reduce or remove the employer's old-age contribution for young workers.
     prose:
@@ -142,6 +163,9 @@ sections:
   - id: pensions
     type: secondaire
     titre: Old-age and early pensions
+    recherche:            # socle-besoins : index du corpus sources-mena
+      - '"التقاعد المبكر"'
+      - '"early retirement"'
     etablit: >-
       Conditions and computation of the old-age pension, and of the early pension under the 2014
       regime and for new entrants after Law 24/2019.

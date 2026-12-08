@@ -12,6 +12,10 @@ sections:
   - id: overview
     type: en_bref
     titre: Overview
+    recherche:            # socle-besoins : index du corpus sources-mena
+      - '"صندوق المعونة الوطنية" AND "الموازنة"'
+      - '"إجمالي النفقات"'
+      - '"النفقات العامة"'
     etablit: >-
       The National Aid Fund pays the cash transfers to poor households; its law of 1986 is the one
       break, the instructions of its board (2022, 2023, 2026) are the steps; its budget is about
@@ -44,6 +48,9 @@ sections:
   - id: fund-and-law
     type: mise_en_place
     titre: The National Aid Fund and its law
+    recherche:            # socle-besoins : index du corpus sources-mena
+      - '"قانون صندوق المعونة الوطنية"'
+      - '"تعليمات" AND "الدعم النقدي"'
     etablit: >-
       The Fund and the two articles of the law that matter: resources (art. 6) and the power of the
       board to fix categories, conditions and amounts (art. 8).
@@ -59,6 +66,11 @@ sections:
   - id: programmes
     type: calcul
     titre: The programmes and the households covered
+    recherche:            # socle-besoins : index du corpus sources-mena
+      - '"تعليمات" AND "الدعم النقدي"'
+      - '"التقرير السنوي" AND "صندوق المعونة"'
+      - '"الدعم التكميلي"'
+      - '"تكافل"'
     etablit: >-
       Takaful-1, Takaful-2, Takaful-3 and the Unified Cash Transfer, with the households reached.
     prose:
@@ -80,6 +92,10 @@ sections:
   - id: amounts
     type: calcul
     titre: Amounts
+    recherche:            # socle-besoins : index du corpus sources-mena
+      - '"الدعم النقدي" AND "خط الفقر"'
+      - '"المعونة الشهرية"'
+      - '"تعليمات" AND "الدعم النقدي"'
     etablit: >-
       The monthly amounts of the 2021 emergency transfer; the current scale: the formula of the
       2023 instructions and the flat amounts of the 2026 instructions on special cases.
@@ -101,6 +117,10 @@ sections:
   - id: cost
     type: rendement
     titre: What the Fund costs
+    recherche:            # socle-besoins : index du corpus sources-mena
+      - '"صندوق المعونة الوطنية" AND "الموازنة"'
+      - '"National Aid Fund"'
+      - '"الدعم التكميلي"'
     etablit: >-
       The recurrent cash aid of the Fund (table 6 of the budget laws, actual 2015-2024) in current
       and constant dinars, as a share of general expenditure and GDP (bloc rendement); then the

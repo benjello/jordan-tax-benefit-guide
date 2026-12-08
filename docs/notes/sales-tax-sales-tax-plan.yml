@@ -40,6 +40,9 @@ sections:
   - id: how-it-works
     type: calcul
     titre: How the tax works
+    recherche:            # socle-besoins : index du corpus sources-mena
+      - '"الضريبة الخاصة"'
+      - '"special tax"'
     etablit: >-
       The general rate, the special tax, the zero rate, the exemptions and the reduced rates.
     prose:
@@ -62,6 +65,10 @@ sections:
   - id: reforms
     type: reformes
     titre: The major reforms
+    recherche:            # socle-besoins : index du corpus sources-mena
+      - '"قانون معدل" AND "المبيعات"'
+      - '"قانون مؤقت"'
+      - '"الجريدة الرسمية" AND "الضريبة العامة على المبيعات"'
     etablit: >-
       Law No. 6 of 1994 is the rupture; Law No. 36 of 2000 (13 %) is a stage; the amendments of
       2002-2012 and Regulation No. 120 of 2015 are adjustments.
@@ -89,6 +96,9 @@ sections:
   - id: law-in-force
     type: etat_du_droit
     titre: The law in force
+    recherche:            # socle-besoins : index du corpus sources-mena
+      - 'registered AND "sales tax"'
+      - '"الضريبة العامة على المبيعات"'
     etablit: >-
       The consolidated law of 2022 (Arabic) and 2023 (English), the texts in force and the rates.
     prose:
@@ -106,6 +116,10 @@ sections:
   - id: yield
     type: rendement
     titre: What the tax yields
+    recherche:            # socle-besoins : index du corpus sources-mena
+      - '"الضرائب على السلع والخدمات"'
+      - '"ضريبة المبيعات"'
+      - '"النفقات الضريبية"'
     etablit: >-
       Actual receipts of the general sales tax in the budget laws, 2007-2024, in current and
       constant dinars, as a share of tax revenue, general revenue and GDP.
