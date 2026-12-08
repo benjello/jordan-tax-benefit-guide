@@ -64,7 +64,19 @@ The consumer price index and the GDP deflator measure different prices. Their ba
 
 : Tax revenue, January-September 2025 and 2026, millions of JD {#tbl-fw-revenue}
 
-<!-- TODO (donnees) séries annuelles longues de recettes fiscales : à constituer -->
+@tbl-fw-budget-revenue gives annual revenue of the general budget for 2007-2024, from the actual column of the budget laws (tables 6 and 7), in millions of JD. Tax revenue rises from 2,472 million JD in 2007 to 6,405 million JD in 2024. Taxes on goods and services bring in between 59 % and 72 % of it; taxes on income and profits rise from a fifth of it in 2007 to 28 % in 2024. Grants vary widely from year to year: 1,215 million JD in 2011, 333 million JD in 2009. From 2019 the general budget includes 29 public units that the actual of 2018 leaves out.
+
+{{< include _gen/fw-budget-revenue.md >}}
+
+The statistical database of the Central Bank of Jordan publishes the same revenue month by month from January 2009, tax by tax (@tbl-fw-cbjdb-revenue). Summed over each calendar year, its totals equal the actual of the budget laws for 2009-2024, to the rounding; for taxes on goods and services in 2011 it gives the whole chapter (2,033 million JD) rather than the general sales tax alone (2,027 million JD). In 2009 and 2010 its tax components fall short of its tax total, by 61 and 11 million JD: the total holds taxes the database does not list, the air ticket tax (16 and 11 million JD in the budget laws) and, in 2009 only, the surcharges of the other taxes chapter (45 million JD), both abolished afterwards. The database also covers 2025, which no budget law yet reports as actual: tax revenue reaches 6,839 million JD, 6.8 % more than in 2024. It splits income taxes: companies pay more than two thirds of them (69 % in 2025, 77 % in 2009 and 2019), individuals about 23 %, and the national contribution account, first recorded in 2020, the rest (149 million JD in 2025). Taxes on international trade fall from 10 % of tax revenue in 2009 to 4 % in 2025. The table is kept apart from @tbl-fw-budget-revenue because the source differs.
+
+{{< include _gen/fw-cbjdb-revenue.md >}}
+
+For earlier years, the annual statistical bulletin of the Central Bank of Jordan (table 17) summarises the final accounts of the central government budget from 1967 to 2020, from Ministry of Finance data (@tbl-fw-cbj-budget). It gives domestic revenue without splitting tax and non-tax revenue. From 1993 the figures follow a methodology adopted in 2004 (oil grants valued at international prices, oil subsidies counted in current expenditure), which is not applied to 1967-1992. The 2010-2012 figures include the supplementary budgets, and 2008 revenue includes 354.5 million JD from the sale of land in Aqaba. For 2008-2020 the bulletin and the budget laws give the same figures, to the rounding; in 2007 current expenditure is 3,698 million JD in the bulletin and 3,744 million JD in the budget law of 2009.
+
+{{< include _gen/fw-cbj-budget.md >}}
+
+<!-- TODO (donnees) détail des impôts avant 2007 (série longue par catégorie) : base CBJ nœud 103 dès 2009 seulement ; 2000-2008 : archive du bulletin mensuel CBJ (CAPTCHA, à ouvrir à la main) -->
 
 <!-- TODO (donnees) salaire minimum : 290 JD au 1er janvier 2025 annoncé par la presse ; décision officielle à trouver ; non repris dans le texte -->
 
@@ -76,13 +88,11 @@ Table 6 of the budget laws gives subsidies and transfers under headings that cha
 
 {{< include _gen/fw-subsidies-tableau-series-2.md >}}
 
-**The subsidy on staple foodstuffs falls from 218.4 million JD in 2014 to 119.2 million JD in 2017, and is no longer a heading in 2018**, the year when a safety net line for cash support appears (161.1 million JD). A subsidy on goods appears again in 2023 (157.0 million JD) and 2024 (217.6 million JD). Support to government units falls from 122.5 million JD in 2018 to 21.1 million JD in 2019, when 29 public units moved into the general budget. In 2014 the recurrent cash aid of the National Aid Fund is counted with the support to government units; from 2015 it has its own line, discussed in the volume on cash transfers.
+From 2009 to 2012 the laws print one heading for foodstuffs and fuels together: 186.1 million JD in 2009, 778.2 million JD in 2011 and 889.3 million JD in 2012. In 2013 the staple foodstuffs heading returns (260.2 million JD), and fuel compensation has its own line in 2012-2014. **The subsidy on staple foodstuffs falls from 218.4 million JD in 2014 to 119.2 million JD in 2017, and is no longer a heading in 2018**, the year when a safety net line for cash support appears (161.1 million JD). A subsidy on goods appears again in 2023 (157.0 million JD) and 2024 (217.6 million JD). Support to government units falls from 122.5 million JD in 2018 to 21.1 million JD in 2019, when 29 public units moved into the general budget. In 2014 the recurrent cash aid of the National Aid Fund is counted with the support to government units; from 2015 it has its own line, discussed in the volume on cash transfers.
 
 <!-- TODO (donnees) relire à l'image : denrées 2007, 2014, 2016, 2017 ; soutien aux unités 2012 ; valeurs 2018-2021 -->
 
 <!-- TODO (donnees) « دعم السلع » (2023) et « دعم السلع الغذائية الاستراتيجية » (imprimé 0) : rapprochement non confirmé ; tableau 8 à explorer -->
-
-<!-- TODO (donnees) années 2008-2011 et 2013 : lois de budget en images (OCR) -->
 
 ## How to read the other volumes {#sec-fw-reading-other-volumes}
 

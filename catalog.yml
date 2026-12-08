@@ -2,7 +2,7 @@
 # écrits par scripts/series_budget.py depuis le corpus de sources-mena (corpus/jordanie).
 # Budget : colonne « فعلي » (réalisé) des lois de budget, année N-2 de la loi N, lue en milliers de
 # JD (lois 2009-2019) puis en JD (lois 2020-2026), écrite en millions de JD ; lois 2010-2013
-# et 2015 en images (années 2008-2011 et 2013 absentes). Rupture : le réalisé 2018 (loi 2020)
+# et 2015 : tableaux lus dans 3.pdf (le 2.pdf de ces années donne les hypothèses du budget). Rupture : le réalisé 2018 (loi 2020)
 # exclut les 29 unités publiques passées au budget général en 2019.
 # Subventions et transferts (tableau 6) : une série par intitulé imprimé ; un changement d'intitulé
 # est une rupture de périmètre, jamais raccordée (voir les caveats de chaque série).
@@ -16,7 +16,7 @@
       url: https://www.gbd.gov.jo
   caveats: &rupture
     - "Rupture 2018-2019 : le réalisé 2018 exclut les 29 unités publiques passées au budget général en 2019."
-    - "Années 2008-2011 et 2013 absentes (lois de budget en images)."
+    - "Années 2008-2011 et 2013 lues dans le 3.pdf des lois 2010-2013 et 2015 (tableaux principaux), contrôles comptables OK ; recoupées avec le bulletin CBJ, tableau 17 (jo-cbj-*), à l'arrondi."
 - id: jo-budget-recettes-non-fiscales
   titre: Non-tax revenue of the general budget (actual)
   unite: millions de JD courants
@@ -84,7 +84,7 @@
   unite: millions de JD courants
   sources: *lois
   caveats:
-    - "Réalisés 2007 (loi 2009), 2014-2017 (lois 2016-2019) ; 2008-2013 absents (lois 2010-2013 et 2015 en images ; réalisé 2012 : voir jo-budget-subv-denrees-carburants)."
+    - "Réalisés 2007-2008 (lois 2009-2010), 2013-2017 (lois 2015-2019) ; 2009-2012 : l'intitulé regroupe denrées et carburants (voir jo-budget-subv-denrees-carburants)."
     - "Rupture d'intitulé : 2012 (loi 2014) la ligne est « دعم المواد التموينية والمحروقات » (blé et carburants confondus), série à part ; à partir de 2018 le tableau 6 ne la porte plus (réalisé 2018 : filet de sécurité, voir jo-budget-filet-social-nominatif)."
     - "Le réalisé 2017 (119 M JD, loi 2019) suit une année de transition vers le filet de sécurité sociale ; ne pas raccorder à jo-budget-filet-social-* ni à jo-budget-subv-ble-fourrage."
 - id: jo-budget-subv-denrees-carburants
@@ -92,21 +92,21 @@
   unite: millions de JD courants
   sources: *lois
   caveats:
-    - "Un seul point : réalisé 2012 (loi 2014), 889,349 milliers de JD ; l'intitulé regroupe denrées et carburants, il n'est pas comparable à jo-budget-subv-denrees."
+    - "Réalisés 2009-2012 (lois 2011-2014) ; saut en 2011 (778,2 M JD contre 192,7 en 2010) et 2012 (889,349 milliers de JD) ; l'intitulé regroupe denrées et carburants, il n'est pas comparable à jo-budget-subv-denrees."
     - "Le réalisé 2012 de « تعويض دعم المحروقات » (106,481 milliers) est imprimé sur une ligne distincte ; ne pas les additionner sans vérifier qu'il n'y a pas double compte."
 - id: jo-budget-compensation-carburants
   titre: Cash compensation for the removal of the fuel subsidy, تعويض دعم المحروقات (actual)
   unite: millions de JD courants
   sources: *lois
   caveats:
-    - "Réalisés 2012 (loi 2014) et 2014 (loi 2016) ; 2013 absent (loi 2015 en image) ; la ligne n'est pas imprimée dans la loi 2017 (réalisé 2015) ni ensuite."
+    - "Réalisés 2012-2014 (lois 2014-2016) ; la ligne n'est pas imprimée dans la loi 2017 (réalisé 2015) ni ensuite."
     - "Les estimations 2014-2016 de la loi 2016 sont à 0 : la compensation s'éteint ; seuls les réalisés non nuls sont écrits."
 - id: jo-budget-filet-social
   titre: Social safety net, شبكة الأمان الاجتماعي (actual)
   unite: millions de JD courants
   sources: *lois
   caveats:
-    - "Un seul point : réalisé 2007 (loi 2009), 71,050 milliers de JD."
+    - "Réalisés 2007 (loi 2009, 71,050 milliers de JD) et 2008 (loi 2010, 95,816 milliers de JD)."
     - "Rupture d'intitulé : devenu « شبكة الامان الاجتماعي/الدعم النقدي لمستحقيه » (2018) puis « الدعم بما فيه الدعم النقدي ودعم الاعلاف » (2019-2020) ; séries séparées, jamais raccordées."
 - id: jo-budget-filet-social-nominatif
   titre: Social safety net / cash support to eligible households, شبكة الامان الاجتماعي/الدعم النقدي لمستحقيه (actual)
@@ -152,7 +152,7 @@
   unite: millions de JD courants
   sources: *lois
   caveats:
-    - "Réalisés 2012, 2014-2024 ; 2013 absent (loi 2015 en image)."
+    - "Réalisés 2008-2024 (lois 2010-2026)."
     - "Rupture de périmètre 2018-2019 : 29 unités passées au budget général en 2019 (note de la loi 2020) ; le réalisé 2018 (122.5 M JD) est en ancien périmètre, 2019 (21.1 M JD) en nouveau : ne pas raccorder."
     - "Rupture 2014 : la note de la loi 2016 indique que la « معونة نقدية متكررة » était classée dans le soutien aux unités en 2014 (réalisé 2014 = 205.8 M JD, avec l'aide du Fonds, imprimée à 0 sous sa propre ligne) ; probablement aussi 2012 (non confirmé)."
 - id: jo-budget-naf-aide-recurrente
@@ -223,3 +223,233 @@
   caveats:
     - "2006-2020 : bulletin de la CBJ, bloc 2018 = 100 ; avant 2018, années rebasées par le bulletin (anciennes bases 2006 et 2010). 2021-2025 : annuaire 2025. Contrôle : inflations 2019-2021 du tableau 22.1.5 retrouvées."
     - "N'est pas utilisé pour les conversions en dinars constants (déflateur du PIB)."
+
+# Bulletin statistique annuel de la Banque centrale, tableau 17 (budget de l'administration centrale,
+# 1967-2020) : séries jo-cbj-*, écrites par scripts/series_cbj.py.
+
+- id: jo-cbj-recettes-interieures
+  titre: Domestic revenue of the central government
+  unite: millions de JD courants
+  perimetre: central government budget (final accounts)
+  sources:
+    - nom: Central Bank of Jordan, Annual Statistical Bulletin, table 17 « Summary of Central Government Budget » (sheet si_17; original source Ministry of Finance)
+      url: https://www.cbj.gov.jo/En/List/Annual_Statistical_Bulletin
+  caveats:
+    - "Années 1967-2020 (exercices civils présumés ; la feuille ne précise pas la date de clôture). Les trois premières lignes sont exclues : « 1965/64 » (sic, soit 1964/65) et « 1966/65 » (1965/66) sont des exercices à cheval sur deux années, « (1)1966 » est une période de neuf mois (note 1)."
+    - "Note (*) de la feuille : les chiffres représentent le compte final (Final Account) ; source d'origine : ministère des Finances."
+    - "Note (2) : à partir d'octobre 2004, recettes intérieures, dons extérieurs et dépenses courantes sont ajustés selon la nouvelle méthodologie du ministère des Finances (dons pétroliers réévalués aux prix internationaux du pétrole, nouvelle ligne de subventions pétrolières en dépenses courantes, excédent pétrolier ajusté dans les recettes non fiscales), appliquée rétroactivement aux données depuis 1993 : les années 1967-1992 ne sont pas sur cette base (rupture entre 1992 et 1993)."
+    - "Notes (4), (5), (6) : les années 2010, 2011 et 2012 incluent les budgets supplémentaires de ces années."
+    - "Valeurs lues dans le cache du classeur (arrondies à 0,1 ; aucune recomputation) ; totaux et soldes sont des formules du classeur, contrôlées (identités vérifiées à 0,1 × nombre de termes, aucun écart)."
+    - "Recoupement avec la série des lois de budget jo-budget-recettes-interieures (années 2007-2024 communes) : écarts ≤ 0,5 M JD (arrondi 0,1 du bulletin contre milliers de JD de la loi), maximum 0,499 en 2015 ; années 2018-2020 concordantes malgré la rupture des unités publiques (le bulletin suit le même périmètre que le réalisé de la loi)."
+- id: jo-cbj-dons
+  titre: Foreign grants of the central government
+  unite: millions de JD courants
+  perimetre: central government budget (final accounts)
+  sources:
+    - nom: Central Bank of Jordan, Annual Statistical Bulletin, table 17 « Summary of Central Government Budget » (sheet si_17; original source Ministry of Finance)
+      url: https://www.cbj.gov.jo/En/List/Annual_Statistical_Bulletin
+  caveats:
+    - "Années 1967-2020 (exercices civils présumés ; la feuille ne précise pas la date de clôture). Les trois premières lignes sont exclues : « 1965/64 » (sic, soit 1964/65) et « 1966/65 » (1965/66) sont des exercices à cheval sur deux années, « (1)1966 » est une période de neuf mois (note 1)."
+    - "Note (*) de la feuille : les chiffres représentent le compte final (Final Account) ; source d'origine : ministère des Finances."
+    - "Note (2) : à partir d'octobre 2004, recettes intérieures, dons extérieurs et dépenses courantes sont ajustés selon la nouvelle méthodologie du ministère des Finances (dons pétroliers réévalués aux prix internationaux du pétrole, nouvelle ligne de subventions pétrolières en dépenses courantes, excédent pétrolier ajusté dans les recettes non fiscales), appliquée rétroactivement aux données depuis 1993 : les années 1967-1992 ne sont pas sur cette base (rupture entre 1992 et 1993)."
+    - "Notes (4), (5), (6) : les années 2010, 2011 et 2012 incluent les budgets supplémentaires de ces années."
+    - "Valeurs lues dans le cache du classeur (arrondies à 0,1 ; aucune recomputation) ; totaux et soldes sont des formules du classeur, contrôlées (identités vérifiées à 0,1 × nombre de termes, aucun écart)."
+    - "Recoupement avec la série des lois de budget jo-budget-dons (années 2007-2024 communes) : écarts ≤ 0,1 M JD, concordant."
+- id: jo-cbj-depenses-courantes
+  titre: Current expenditure of the central government
+  unite: millions de JD courants
+  perimetre: central government budget (final accounts)
+  sources:
+    - nom: Central Bank of Jordan, Annual Statistical Bulletin, table 17 « Summary of Central Government Budget » (sheet si_17; original source Ministry of Finance)
+      url: https://www.cbj.gov.jo/En/List/Annual_Statistical_Bulletin
+  caveats:
+    - "Années 1967-2020 (exercices civils présumés ; la feuille ne précise pas la date de clôture). Les trois premières lignes sont exclues : « 1965/64 » (sic, soit 1964/65) et « 1966/65 » (1965/66) sont des exercices à cheval sur deux années, « (1)1966 » est une période de neuf mois (note 1)."
+    - "Note (*) de la feuille : les chiffres représentent le compte final (Final Account) ; source d'origine : ministère des Finances."
+    - "Note (2) : à partir d'octobre 2004, recettes intérieures, dons extérieurs et dépenses courantes sont ajustés selon la nouvelle méthodologie du ministère des Finances (dons pétroliers réévalués aux prix internationaux du pétrole, nouvelle ligne de subventions pétrolières en dépenses courantes, excédent pétrolier ajusté dans les recettes non fiscales), appliquée rétroactivement aux données depuis 1993 : les années 1967-1992 ne sont pas sur cette base (rupture entre 1992 et 1993)."
+    - "Notes (4), (5), (6) : les années 2010, 2011 et 2012 incluent les budgets supplémentaires de ces années."
+    - "Valeurs lues dans le cache du classeur (arrondies à 0,1 ; aucune recomputation) ; totaux et soldes sont des formules du classeur, contrôlées (identités vérifiées à 0,1 × nombre de termes, aucun écart)."
+    - "Recoupement avec la série des lois de budget jo-budget-depenses-courantes (années 2007-2024 communes) : écarts ≤ 0,25 M JD sauf 2007 : 3 697,7 (bulletin) contre 3 743,979 (loi), soit −46,3 M JD, non expliqué (révision ou périmètre ; non corrigé)."
+- id: jo-cbj-depenses-capital
+  titre: Capital expenditure of the central government
+  unite: millions de JD courants
+  perimetre: central government budget (final accounts)
+  sources:
+    - nom: Central Bank of Jordan, Annual Statistical Bulletin, table 17 « Summary of Central Government Budget » (sheet si_17; original source Ministry of Finance)
+      url: https://www.cbj.gov.jo/En/List/Annual_Statistical_Bulletin
+  caveats:
+    - "Années 1967-2020 (exercices civils présumés ; la feuille ne précise pas la date de clôture). Les trois premières lignes sont exclues : « 1965/64 » (sic, soit 1964/65) et « 1966/65 » (1965/66) sont des exercices à cheval sur deux années, « (1)1966 » est une période de neuf mois (note 1)."
+    - "Note (*) de la feuille : les chiffres représentent le compte final (Final Account) ; source d'origine : ministère des Finances."
+    - "Note (2) : à partir d'octobre 2004, recettes intérieures, dons extérieurs et dépenses courantes sont ajustés selon la nouvelle méthodologie du ministère des Finances (dons pétroliers réévalués aux prix internationaux du pétrole, nouvelle ligne de subventions pétrolières en dépenses courantes, excédent pétrolier ajusté dans les recettes non fiscales), appliquée rétroactivement aux données depuis 1993 : les années 1967-1992 ne sont pas sur cette base (rupture entre 1992 et 1993)."
+    - "Notes (4), (5), (6) : les années 2010, 2011 et 2012 incluent les budgets supplémentaires de ces années."
+    - "Valeurs lues dans le cache du classeur (arrondies à 0,1 ; aucune recomputation) ; totaux et soldes sont des formules du classeur, contrôlées (identités vérifiées à 0,1 × nombre de termes, aucun écart)."
+    - "Recoupement avec la série des lois de budget jo-budget-depenses-capital (années 2007-2024 communes) : écarts ≤ 0,2 M JD, concordant."
+- id: jo-cbj-depenses
+  titre: Total expenditure of the central government (current + capital)
+  unite: millions de JD courants
+  perimetre: central government budget (final accounts)
+  sources:
+    - nom: Central Bank of Jordan, Annual Statistical Bulletin, table 17 « Summary of Central Government Budget » (sheet si_17; original source Ministry of Finance)
+      url: https://www.cbj.gov.jo/En/List/Annual_Statistical_Bulletin
+  caveats:
+    - "Années 1967-2020 (exercices civils présumés ; la feuille ne précise pas la date de clôture). Les trois premières lignes sont exclues : « 1965/64 » (sic, soit 1964/65) et « 1966/65 » (1965/66) sont des exercices à cheval sur deux années, « (1)1966 » est une période de neuf mois (note 1)."
+    - "Note (*) de la feuille : les chiffres représentent le compte final (Final Account) ; source d'origine : ministère des Finances."
+    - "Note (2) : à partir d'octobre 2004, recettes intérieures, dons extérieurs et dépenses courantes sont ajustés selon la nouvelle méthodologie du ministère des Finances (dons pétroliers réévalués aux prix internationaux du pétrole, nouvelle ligne de subventions pétrolières en dépenses courantes, excédent pétrolier ajusté dans les recettes non fiscales), appliquée rétroactivement aux données depuis 1993 : les années 1967-1992 ne sont pas sur cette base (rupture entre 1992 et 1993)."
+    - "Notes (4), (5), (6) : les années 2010, 2011 et 2012 incluent les budgets supplémentaires de ces années."
+    - "Valeurs lues dans le cache du classeur (arrondies à 0,1 ; aucune recomputation) ; totaux et soldes sont des formules du classeur, contrôlées (identités vérifiées à 0,1 × nombre de termes, aucun écart)."
+    - "Recoupement avec la série des lois de budget jo-budget-depenses-publiques (années 2007-2024 communes) : écarts ≤ 0,42 M JD sauf 2007 : 4 540,3 contre 4 586,596, soit −46,3 M JD (même écart que les dépenses courantes, non expliqué ; non corrigé)."
+- id: jo-cbj-recettes-dons
+  titre: Total revenue and grants of the central government (domestic revenue + external grants)
+  unite: millions de JD courants
+  perimetre: central government budget (final accounts)
+  sources:
+    - nom: Central Bank of Jordan, Annual Statistical Bulletin, table 17 « Summary of Central Government Budget » (sheet si_17; original source Ministry of Finance)
+      url: https://www.cbj.gov.jo/En/List/Annual_Statistical_Bulletin
+  caveats:
+    - "Années 1967-2020 (exercices civils présumés ; la feuille ne précise pas la date de clôture). Les trois premières lignes sont exclues : « 1965/64 » (sic, soit 1964/65) et « 1966/65 » (1965/66) sont des exercices à cheval sur deux années, « (1)1966 » est une période de neuf mois (note 1)."
+    - "Note (*) de la feuille : les chiffres représentent le compte final (Final Account) ; source d'origine : ministère des Finances."
+    - "Note (2) : à partir d'octobre 2004, recettes intérieures, dons extérieurs et dépenses courantes sont ajustés selon la nouvelle méthodologie du ministère des Finances (dons pétroliers réévalués aux prix internationaux du pétrole, nouvelle ligne de subventions pétrolières en dépenses courantes, excédent pétrolier ajusté dans les recettes non fiscales), appliquée rétroactivement aux données depuis 1993 : les années 1967-1992 ne sont pas sur cette base (rupture entre 1992 et 1993)."
+    - "Notes (4), (5), (6) : les années 2010, 2011 et 2012 incluent les budgets supplémentaires de ces années."
+    - "Valeurs lues dans le cache du classeur (arrondies à 0,1 ; aucune recomputation) ; totaux et soldes sont des formules du classeur, contrôlées (identités vérifiées à 0,1 × nombre de termes, aucun écart)."
+- id: jo-cbj-solde-hors-dons
+  titre: Overall balance of the central government, excluding grants (deficit −)
+  unite: millions de JD courants
+  perimetre: central government budget (final accounts)
+  sources:
+    - nom: Central Bank of Jordan, Annual Statistical Bulletin, table 17 « Summary of Central Government Budget » (sheet si_17; original source Ministry of Finance)
+      url: https://www.cbj.gov.jo/En/List/Annual_Statistical_Bulletin
+  caveats:
+    - "Années 1967-2020 (exercices civils présumés ; la feuille ne précise pas la date de clôture). Les trois premières lignes sont exclues : « 1965/64 » (sic, soit 1964/65) et « 1966/65 » (1965/66) sont des exercices à cheval sur deux années, « (1)1966 » est une période de neuf mois (note 1)."
+    - "Note (*) de la feuille : les chiffres représentent le compte final (Final Account) ; source d'origine : ministère des Finances."
+    - "Note (2) : à partir d'octobre 2004, recettes intérieures, dons extérieurs et dépenses courantes sont ajustés selon la nouvelle méthodologie du ministère des Finances (dons pétroliers réévalués aux prix internationaux du pétrole, nouvelle ligne de subventions pétrolières en dépenses courantes, excédent pétrolier ajusté dans les recettes non fiscales), appliquée rétroactivement aux données depuis 1993 : les années 1967-1992 ne sont pas sur cette base (rupture entre 1992 et 1993)."
+    - "Notes (4), (5), (6) : les années 2010, 2011 et 2012 incluent les budgets supplémentaires de ces années."
+    - "Valeurs lues dans le cache du classeur (arrondies à 0,1 ; aucune recomputation) ; totaux et soldes sont des formules du classeur, contrôlées (identités vérifiées à 0,1 × nombre de termes, aucun écart)."
+    - "Solde = recettes intérieures − total des dépenses (formule du classeur, valeur en cache publiée)."
+- id: jo-cbj-solde
+  titre: Overall balance of the central government, including grants (deficit −)
+  unite: millions de JD courants
+  perimetre: central government budget (final accounts)
+  sources:
+    - nom: Central Bank of Jordan, Annual Statistical Bulletin, table 17 « Summary of Central Government Budget » (sheet si_17; original source Ministry of Finance)
+      url: https://www.cbj.gov.jo/En/List/Annual_Statistical_Bulletin
+  caveats:
+    - "Années 1967-2020 (exercices civils présumés ; la feuille ne précise pas la date de clôture). Les trois premières lignes sont exclues : « 1965/64 » (sic, soit 1964/65) et « 1966/65 » (1965/66) sont des exercices à cheval sur deux années, « (1)1966 » est une période de neuf mois (note 1)."
+    - "Note (*) de la feuille : les chiffres représentent le compte final (Final Account) ; source d'origine : ministère des Finances."
+    - "Note (2) : à partir d'octobre 2004, recettes intérieures, dons extérieurs et dépenses courantes sont ajustés selon la nouvelle méthodologie du ministère des Finances (dons pétroliers réévalués aux prix internationaux du pétrole, nouvelle ligne de subventions pétrolières en dépenses courantes, excédent pétrolier ajusté dans les recettes non fiscales), appliquée rétroactivement aux données depuis 1993 : les années 1967-1992 ne sont pas sur cette base (rupture entre 1992 et 1993)."
+    - "Notes (4), (5), (6) : les années 2010, 2011 et 2012 incluent les budgets supplémentaires de ces années."
+    - "Valeurs lues dans le cache du classeur (arrondies à 0,1 ; aucune recomputation) ; totaux et soldes sont des formules du classeur, contrôlées (identités vérifiées à 0,1 × nombre de termes, aucun écart)."
+    - "2008 : la cellule est un texte « (3)-338,2 » ; la note (3) indique que les recettes comprennent 354,5 M JD non récurrents (vente d'un terrain à Aqaba) : solde 2008 hors cet apport ≈ −692,7, non publié comme tel."
+    - "Solde = total recettes et dons − total des dépenses (formule du classeur)."
+
+# Base statistique de la Banque centrale, nœud 103 (recettes domestiques de l'administration
+# centrale, mensuel 2009-2026) : séries annuelles jo-cbjdb-*, écrites par scripts/series_cbj.py.
+
+- id: jo-cbjdb-recettes-interieures
+  titre: Domestic revenue of the central government
+  unite: millions de JD courants
+  perimetre: central government (domestic revenue, monthly cash data summed by calendar year)
+  sources:
+    - nom: Central Bank of Jordan, statistical database, node 103 « Domestic revenues of the central government », variable « الايرادات المحلية (103_1) » (monthly, million JD)
+      url: https://statisticaldb.cbj.gov.jo/Browser/index
+  caveats:
+    - "Années civiles complètes 2009-2025 : somme des douze valeurs mensuelles publiées (arrondies à 0,1 M JD ; tolérance des contrôles 0,05 × 12 par terme). 2026 (huit mois à la capture du 2026-12-08) exclu. Base mise à jour le 23/11/2026 selon le site."
+    - "Source distincte des lois de budget : jamais raccordée aux séries jo-budget-* ni au bulletin annuel (jo-cbj-*). 2025 n'a pas encore de colonne « réalisé » dans une loi de budget : chiffre de la base, susceptible de révision."
+    - "Recoupement : somme annuelle = jo-budget-recettes-interieures (réalisé des lois) à 0,7 M JD près sur 2009-2024."
+- id: jo-cbjdb-recettes-fiscales
+  titre: Tax revenue of the central government
+  unite: millions de JD courants
+  perimetre: central government (domestic revenue, monthly cash data summed by calendar year)
+  sources:
+    - nom: Central Bank of Jordan, statistical database, node 103 « Domestic revenues of the central government », variable « الايرادات الضريبية (103_2) » (monthly, million JD)
+      url: https://statisticaldb.cbj.gov.jo/Browser/index
+  caveats:
+    - "Années civiles complètes 2009-2025 : somme des douze valeurs mensuelles publiées (arrondies à 0,1 M JD ; tolérance des contrôles 0,05 × 12 par terme). 2026 (huit mois à la capture du 2026-12-08) exclu. Base mise à jour le 23/11/2026 selon le site."
+    - "Source distincte des lois de budget : jamais raccordée aux séries jo-budget-* ni au bulletin annuel (jo-cbj-*). 2025 n'a pas encore de colonne « réalisé » dans une loi de budget : chiffre de la base, susceptible de révision."
+    - "Recoupement : = jo-budget-recettes-fiscales à 0,7 M JD près sur 2009-2024. Identité impôts sur le revenu + ventes d'immeubles + biens et services + commerce international : résidu de 60,6 (2009), 10,5 (2010) et 20,0 (2025) M JD, non expliqué (aucune variable « autres impôts » dans le nœud) ; nul à l'arrondi sur 2011-2024 (data/diagnostics/cbj-statisticaldb-identites.csv)."
+- id: jo-cbjdb-impots-revenu
+  titre: Taxes on income and profits
+  unite: millions de JD courants
+  perimetre: central government (domestic revenue, monthly cash data summed by calendar year)
+  sources:
+    - nom: Central Bank of Jordan, statistical database, node 103 « Domestic revenues of the central government », variable « الضرائب على الدخل والارباح (103_3) » (monthly, million JD)
+      url: https://statisticaldb.cbj.gov.jo/Browser/index
+  caveats:
+    - "Années civiles complètes 2009-2025 : somme des douze valeurs mensuelles publiées (arrondies à 0,1 M JD ; tolérance des contrôles 0,05 × 12 par terme). 2026 (huit mois à la capture du 2026-12-08) exclu. Base mise à jour le 23/11/2026 selon le site."
+    - "Source distincte des lois de budget : jamais raccordée aux séries jo-budget-* ni au bulletin annuel (jo-cbj-*). 2025 n'a pas encore de colonne « réalisé » dans une loi de budget : chiffre de la base, susceptible de révision."
+    - "Recoupement : = jo-budget-impots-revenu (chapitre 111) à 0,7 M JD près sur 2009-2024. Égal à la somme personnes + sociétés + contribution nationale à l'arrondi, toutes années."
+- id: jo-cbjdb-ir-personnes
+  titre: Income tax on individuals
+  unite: millions de JD courants
+  perimetre: central government (domestic revenue, monthly cash data summed by calendar year)
+  sources:
+    - nom: Central Bank of Jordan, statistical database, node 103 « Domestic revenues of the central government », variable « ضرائب الدخل من الافراد (103_4) » (monthly, million JD)
+      url: https://statisticaldb.cbj.gov.jo/Browser/index
+  caveats:
+    - "Années civiles complètes 2009-2025 : somme des douze valeurs mensuelles publiées (arrondies à 0,1 M JD ; tolérance des contrôles 0,05 × 12 par terme). 2026 (huit mois à la capture du 2026-12-08) exclu. Base mise à jour le 23/11/2026 selon le site."
+    - "Source distincte des lois de budget : jamais raccordée aux séries jo-budget-* ni au bulletin annuel (jo-cbj-*). 2025 n'a pas encore de colonne « réalisé » dans une loi de budget : chiffre de la base, susceptible de révision."
+    - "Recoupement : = jo-budget-ir-personnes (article 1111) à 0,7 M JD près sur 2009-2024. Sur 2009-2011 la ligne dépasse la somme de ses deux composantes (particuliers, salariés) de 15,2, 13,8 et 4,7 M JD : ordre de grandeur de la taxe de services sociaux (sous-ligne 003 de l'article 1111 des lois de budget), rapprochement non vérifié ligne à ligne."
+- id: jo-cbjdb-ir-societes
+  titre: Income tax on companies and other enterprises
+  unite: millions de JD courants
+  perimetre: central government (domestic revenue, monthly cash data summed by calendar year)
+  sources:
+    - nom: Central Bank of Jordan, statistical database, node 103 « Domestic revenues of the central government », variable « ضرائب الدخل من الشركات و مشروعات اخرى (103_7) » (monthly, million JD)
+      url: https://statisticaldb.cbj.gov.jo/Browser/index
+  caveats:
+    - "Années civiles complètes 2009-2025 : somme des douze valeurs mensuelles publiées (arrondies à 0,1 M JD ; tolérance des contrôles 0,05 × 12 par terme). 2026 (huit mois à la capture du 2026-12-08) exclu. Base mise à jour le 23/11/2026 selon le site."
+    - "Source distincte des lois de budget : jamais raccordée aux séries jo-budget-* ni au bulletin annuel (jo-cbj-*). 2025 n'a pas encore de colonne « réalisé » dans une loi de budget : chiffre de la base, susceptible de révision."
+    - "Aucun recoupement avec les lois de budget (série non extraite des lois)."
+- id: jo-cbjdb-contribution-nationale
+  titre: National contribution account (income tax)
+  unite: millions de JD courants
+  perimetre: central government (domestic revenue, monthly cash data summed by calendar year)
+  sources:
+    - nom: Central Bank of Jordan, statistical database, node 103 « Domestic revenues of the central government », variable « حساب المساهمة الوطنية (103_23) » (monthly, million JD)
+      url: https://statisticaldb.cbj.gov.jo/Browser/index
+  caveats:
+    - "Années civiles complètes 2009-2025 : somme des douze valeurs mensuelles publiées (arrondies à 0,1 M JD ; tolérance des contrôles 0,05 × 12 par terme). 2026 (huit mois à la capture du 2026-12-08) exclu. Base mise à jour le 23/11/2026 selon le site."
+    - "Source distincte des lois de budget : jamais raccordée aux séries jo-budget-* ni au bulletin annuel (jo-cbj-*). 2025 n'a pas encore de colonne « réalisé » dans une loi de budget : chiffre de la base, susceptible de révision."
+    - "Composante des impôts sur le revenu. La base imprime 0,0 pour 2009-2019 : la série commence à la première année non nulle (2020). Aucun recoupement avec les lois de budget."
+- id: jo-cbjdb-ventes-immeubles
+  titre: Taxes on financial transactions (real estate sales tax)
+  unite: millions de JD courants
+  perimetre: central government (domestic revenue, monthly cash data summed by calendar year)
+  sources:
+    - nom: Central Bank of Jordan, statistical database, node 103 « Domestic revenues of the central government », variable « الضرائب على المعاملات المالية (ضريبة بيع العقار) (103_8) » (monthly, million JD)
+      url: https://statisticaldb.cbj.gov.jo/Browser/index
+  caveats:
+    - "Années civiles complètes 2009-2025 : somme des douze valeurs mensuelles publiées (arrondies à 0,1 M JD ; tolérance des contrôles 0,05 × 12 par terme). 2026 (huit mois à la capture du 2026-12-08) exclu. Base mise à jour le 23/11/2026 selon le site."
+    - "Source distincte des lois de budget : jamais raccordée aux séries jo-budget-* ni au bulletin annuel (jo-cbj-*). 2025 n'a pas encore de colonne « réalisé » dans une loi de budget : chiffre de la base, susceptible de révision."
+    - "Aucun recoupement avec les lois de budget."
+- id: jo-cbjdb-biens-services
+  titre: Taxes on goods and services
+  unite: millions de JD courants
+  perimetre: central government (domestic revenue, monthly cash data summed by calendar year)
+  sources:
+    - nom: Central Bank of Jordan, statistical database, node 103 « Domestic revenues of the central government », variable « الضرائب على السلع والخدمات (103_9) » (monthly, million JD)
+      url: https://statisticaldb.cbj.gov.jo/Browser/index
+  caveats:
+    - "Années civiles complètes 2009-2025 : somme des douze valeurs mensuelles publiées (arrondies à 0,1 M JD ; tolérance des contrôles 0,05 × 12 par terme). 2026 (huit mois à la capture du 2026-12-08) exclu. Base mise à jour le 23/11/2026 selon le site."
+    - "Source distincte des lois de budget : jamais raccordée aux séries jo-budget-* ni au bulletin annuel (jo-cbj-*). 2025 n'a pas encore de colonne « réalisé » dans une loi de budget : chiffre de la base, susceptible de révision."
+    - "Recoupement : = jo-budget-taxe-ventes (article 1141) à 0,7 M JD près sur 2009-2024, sauf 2011 (2 033,2 contre 2 026,5) où la base reprend le total du chapitre 114 ; la série est donc le chapitre « biens et services », non la seule taxe générale sur les ventes."
+- id: jo-cbjdb-commerce-international
+  titre: Taxes on international trade and transactions
+  unite: millions de JD courants
+  perimetre: central government (domestic revenue, monthly cash data summed by calendar year)
+  sources:
+    - nom: Central Bank of Jordan, statistical database, node 103 « Domestic revenues of the central government », variable « الضرائب على التجارة والمعاملات الدولية (103_11) » (monthly, million JD)
+      url: https://statisticaldb.cbj.gov.jo/Browser/index
+  caveats:
+    - "Années civiles complètes 2009-2025 : somme des douze valeurs mensuelles publiées (arrondies à 0,1 M JD ; tolérance des contrôles 0,05 × 12 par terme). 2026 (huit mois à la capture du 2026-12-08) exclu. Base mise à jour le 23/11/2026 selon le site."
+    - "Source distincte des lois de budget : jamais raccordée aux séries jo-budget-* ni au bulletin annuel (jo-cbj-*). 2025 n'a pas encore de colonne « réalisé » dans une loi de budget : chiffre de la base, susceptible de révision."
+    - "Comprend les droits et amendes de douane (jo-cbjdb-douanes) ; l'écart (0 à 31 M JD) n'est pas détaillé dans la base. Aucun recoupement avec les lois de budget."
+- id: jo-cbjdb-douanes
+  titre: Customs duties and fines
+  unite: millions de JD courants
+  perimetre: central government (domestic revenue, monthly cash data summed by calendar year)
+  sources:
+    - nom: Central Bank of Jordan, statistical database, node 103 « Domestic revenues of the central government », variable « الرسوم والغرامات الجمركية (103_12) » (monthly, million JD)
+      url: https://statisticaldb.cbj.gov.jo/Browser/index
+  caveats:
+    - "Années civiles complètes 2009-2025 : somme des douze valeurs mensuelles publiées (arrondies à 0,1 M JD ; tolérance des contrôles 0,05 × 12 par terme). 2026 (huit mois à la capture du 2026-12-08) exclu. Base mise à jour le 23/11/2026 selon le site."
+    - "Source distincte des lois de budget : jamais raccordée aux séries jo-budget-* ni au bulletin annuel (jo-cbj-*). 2025 n'a pas encore de colonne « réalisé » dans une loi de budget : chiffre de la base, susceptible de révision."
+    - "Composante des impôts sur le commerce international. Aucun recoupement avec les lois de budget."

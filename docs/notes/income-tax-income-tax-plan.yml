@@ -215,9 +215,9 @@ sections:
     prose:
       - >-
         Article 1111 of the revenue tables of the budget laws (actual column: individuals 001
-        and employees 002; in 2007 also the social services tax 003): 99 million JD in 2007,
-        396 million in 2024; budget figures, actual only. Gaps (2008-2011, 2013) and the
-        2018-2019 break said in words. Companies (article 1112) and the national contribution
+        and employees 002; in 2007-2011 also the social services tax 003): 99 million JD in 2007,
+        396 million in 2024; budget figures, actual only. The
+        2018-2019 break is said in words. Companies (article 1112) and the national contribution
         account (1113) are outside the series.
       - >-
         In 2025 dinars: 222 million in 2017, 405 in 2024. About 4.5 % of tax revenue in 2017,
@@ -228,6 +228,4 @@ sections:
         ref: income-tax
         label: tbl-it-yield
         legende: Receipts of the personal income tax, article 1111 of the budget laws, 2007-2024
-    todo:
-      - "(donnees) rendement 2008-2011 et 2013 : lois de budget 2010-2013 et 2015 en images (OCR à prévoir)"
 base_legislative: false

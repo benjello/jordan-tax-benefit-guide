@@ -60,7 +60,15 @@ from pathlib import Path
 RACINE = Path(__file__).resolve().parent.parent
 CORPUS = RACINE.parent / "sources-mena" / "corpus" / "jordanie"
 SORTIE = RACINE / "data" / "seriescache"
-LOIS = {2009, 2014, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026}
+LOIS = set(range(2009, 2027))
+# Main tables of the law: 2.pdf on the GBD site, except 2010-2013 and 2015 where 2.pdf holds the
+# budget assumptions and the tables are 3.pdf (captured as « tableaux-principaux »).
+TABLEAUX_3 = {2010, 2011, 2012, 2013, 2015}
+
+
+def pdf_tableaux(corpus: Path, annee: int) -> Path:
+    suffixe = "tableaux-principaux" if annee in TABLEAUX_3 else "tableaux"
+    return corpus / f"gbd-loi-budget-{annee}-{suffixe}-ar.pdf"
 
 # Lines of table 6, by their label (compared after `cle`); series id.
 TABLEAU_6 = {
@@ -329,7 +337,7 @@ def main(argv: list[str] | None = None) -> int:
     erreurs: list[str] = []
     infos: list[str] = []
     for annee in sorted(LOIS):
-        loi = Loi(annee, a.corpus / f"gbd-loi-budget-{annee}-tableaux-ar.pdf")
+        loi = Loi(annee, pdf_tableaux(a.corpus, annee))
         v = {sid: loi.ligne_t6(lib) for sid, lib in TABLEAU_6.items()}
         manque = [s for s, x in v.items() if x is None]
         if manque:

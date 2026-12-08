@@ -5,7 +5,12 @@ Engendré par socle-engendrer depuis le cache des séries : ne pas éditer.
 | Year | Yield, current prices (million JD) | Yield, 2025 prices (million JD) | % of tax revenue | % of general revenue | % of GDP |
 |---|---:|---:|---:|---:|---:|
 | 2007 | 98.6 |  | 4.0 | 2.5 |  |
+| 2008 | 121.3 | 189.3 | 4.4 | 2.4 | 0.7 |
+| 2009 | 179.5 | 275.0 | 6.2 | 4.0 | 0.9 |
+| 2010 | 152.3 | 217.8 | 5.1 | 3.3 | 0.7 |
+| 2011 | 147.9 | 201.3 | 4.8 | 2.7 | 0.6 |
 | 2012 | 131.8 | 172.1 | 3.9 | 2.6 | 0.5 |
+| 2013 | 131.9 | 162.7 | 3.6 | 2.3 | 0.5 |
 | 2014 | 154.1 | 183.5 | 3.8 | 2.1 | 0.5 |
 | 2015 | 206.9 | 241.7 | 5.1 | 3.0 | 0.7 |
 | 2016 | 193.9 | 224.4 | 4.6 | 2.7 | 0.6 |
@@ -26,8 +31,8 @@ Reading note: amounts at constant prices, shares and ratios to GDP are calculate
 
 Sources:
 
-- Budget law …, table 8, article 1111, sum of its sub-lines, column “actual” (…) (years 2007, 2012, 2014-2024)
-- Budget law …, table 6, column “actual” (…) (years 2007, 2012, 2014-2024)
-- DoS national accounts databank (PX-Web), annual table 1 (base 2023) (years 2012, 2014-2024)
-- DoS national accounts databank (PX-Web), annual table 13 (base 2023) (years 2012, 2014-2024)
+- Budget law …, table 8, article 1111, sum of its sub-lines, column “actual” (…) (years 2007-2024)
+- Budget law …, table 6, column “actual” (…) (years 2007-2024)
+- DoS national accounts databank (PX-Web), annual table 1 (base 2023) (years 2008-2024)
+- DoS national accounts databank (PX-Web), annual table 13 (base 2023) (years 2008-2024)
 

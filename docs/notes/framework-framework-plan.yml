@@ -133,8 +133,76 @@ sections:
         taxes on financial transactions. Source: Ministry of Finance, monthly bulletin of October
         2026, table 28. The period is partial (nine months), so the figures are not annual
         revenue and are not comparable with annual series. Budget family of figures.
+      - >-
+        Annual series 2007-2024 from tables 6 and 7 of the budget laws (actual column): tax
+        revenue, income taxes (chapter 111), taxes on goods and services (chapter 114), non-tax
+        revenue, grants, general revenue. Longer series 1967-2020 from the annual statistical
+        bulletin of the Central Bank (table 17, final accounts, source Ministry of Finance):
+        domestic revenue, grants, current and capital expenditure, overall balance; no split
+        between tax and non-tax revenue. Break 1992-1993 (new methodology applied from 1993);
+        2010-2012 include the supplementary budgets. The two sources agree to the rounding in
+        2008-2024; in 2007 current expenditure differs by 46 million JD (unexplained).
+      - >-
+        Annual series 2009-2025 from the statistical database of the Central Bank (node 103,
+        monthly domestic revenue of the central government, summed over complete calendar
+        years): tax revenue, income taxes split between individuals, companies and the national
+        contribution account, real estate sales tax, goods and services, international trade.
+        Same totals as the budget laws in 2009-2024 (to the rounding); adds 2025 and the split of
+        income taxes. Kept as a separate source, never spliced with the budget-law series.
+    blocs:
+      - type: tableau_series
+        id: budget-revenue
+        label: tbl-fw-budget-revenue
+        legende: General budget revenue, budget laws, actual, 2007-2024
+        unite: million JD
+        series:
+          - {serie: jo-budget-recettes-fiscales, libelle: Tax revenue}
+          - {serie: jo-budget-impots-revenu, libelle: Taxes on income and profits}
+          - {serie: jo-budget-impots-biens-services, libelle: Taxes on goods and services}
+          - {serie: jo-budget-recettes-non-fiscales, libelle: Non-tax revenue}
+          - {serie: jo-budget-dons, libelle: Foreign grants}
+          - {serie: jo-budget-recettes-publiques, libelle: General revenue}
+        note: >-
+          Actual column of the budget law of year N + 2 (tables 6 and 7). From 2019 the general
+          budget includes 29 public units that the actual of 2018 leaves out.
+      - type: tableau_series
+        id: cbjdb-revenue
+        label: tbl-fw-cbjdb-revenue
+        legende: Tax revenue by tax, Central Bank statistical database, 2009-2025
+        unite: million JD
+        series:
+          - {serie: jo-cbjdb-recettes-fiscales, libelle: Tax revenue}
+          - {serie: jo-cbjdb-ir-personnes, libelle: Income tax on individuals}
+          - {serie: jo-cbjdb-ir-societes, libelle: Income tax on companies}
+          - {serie: jo-cbjdb-contribution-nationale, libelle: National contribution account}
+          - {serie: jo-cbjdb-ventes-immeubles, libelle: Real estate sales tax}
+          - {serie: jo-cbjdb-biens-services, libelle: Taxes on goods and services}
+          - {serie: jo-cbjdb-commerce-international, libelle: Taxes on international trade}
+        note: >-
+          Central Bank of Jordan, statistical database, node 103 (domestic revenue of the
+          central government): sum of the twelve monthly values of each year. 2025 is not yet in
+          the actual column of a budget law and may be revised. In 2009, 2010 and 2025 the taxes
+          shown add up to 60.6, 10.5 and 20.0 million JD less than tax revenue; the database does
+          not say what the remainder is.
+      - type: tableau_series
+        id: cbj-budget
+        label: tbl-fw-cbj-budget
+        legende: Central government budget, final accounts, 1967-2020
+        unite: million JD
+        series:
+          - {serie: jo-cbj-recettes-interieures, libelle: Domestic revenue}
+          - {serie: jo-cbj-dons, libelle: Foreign grants}
+          - {serie: jo-cbj-depenses-courantes, libelle: Current expenditure}
+          - {serie: jo-cbj-depenses-capital, libelle: Capital expenditure}
+          - {serie: jo-cbj-solde, libelle: Overall balance (grants included)}
+        note: >-
+          Central Bank of Jordan, annual statistical bulletin, table 17 (final accounts; original
+          source Ministry of Finance). From 1993 the figures follow a later methodology (oil
+          grants at international prices, oil subsidies in current expenditure), not applied to
+          1967-1992. 2010-2012 include the supplementary budgets; 2008 revenue includes 354.5
+          million JD of non-recurrent receipts (sale of land in Aqaba).
     todo:
-      - "(donnees) séries annuelles longues de recettes fiscales : à constituer"
+      - "(donnees) détail des impôts avant 2007 (série longue par catégorie) : base CBJ nœud 103 dès 2009 seulement ; 2000-2008 : archive du bulletin mensuel CBJ (CAPTCHA, à ouvrir à la main)"
       - "(donnees) salaire minimum : 290 JD au 1er janvier 2025 annoncé par la presse ; décision officielle à trouver ; non repris dans le texte"
   - id: subsidies
     type: autre
@@ -174,8 +242,7 @@ sections:
           - {serie: jo-budget-subv-produits, libelle: Goods}
         note: >-
           Each column is one heading of table 6, as printed; headings are not linked or summed.
-          An empty cell means that the heading is not printed, or printed as zero, in the law for that year. The years
-          2008-2011 and 2013 are missing (budget laws in image form).
+          An empty cell means that the heading is not printed, or printed as zero, in the law for that year.
       - type: tableau_series
         label: tbl-fw-subsidies-support
         legende: Safety net and support lines, table 6 of the budget laws, actual
@@ -195,7 +262,6 @@ sections:
     todo:
       - "(donnees) relire à l'image : denrées 2007, 2014, 2016, 2017 ; soutien aux unités 2012 ; valeurs 2018-2021"
       - "(donnees) « دعم السلع » (2023) et « دعم السلع الغذائية الاستراتيجية » (imprimé 0) : rapprochement non confirmé ; tableau 8 à explorer"
-      - "(donnees) années 2008-2011 et 2013 : lois de budget en images (OCR)"
   - id: reading-other-volumes
     type: autre
     titre: How to read the other volumes
