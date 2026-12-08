@@ -156,6 +156,6 @@ The budget laws record the income tax paid by natural persons under article 1111
 
 {{< include _gen/it-yield-rendement.md >}}
 
-In dinars of 2025, receipts rise from 222 million JD in 2017 to 405 million JD in 2024. Their share of tax revenue goes from 4.5 % to 6.2 %, and from 0.6 % to 1.0 % of GDP. The rise is steady from 2019, the first year of the schedule of Law No. 38 of 2018.
+In dinars of 2025 (GDP deflator), receipts rise from 222 million JD in 2017 to 405 million JD in 2024; in the earlier years shown they range from 172 million JD (2012) to 242 million JD (2015). Their share of tax revenue goes from 4.5 % to 6.2 %, and from 0.6 % to 1.0 % of GDP. The rise is steady from 2019, the first year of the schedule of Law No. 38 of 2018.
 
 <!-- TODO (donnees) rendement 2008-2011 et 2013 : lois de budget 2010-2013 et 2015 en images (OCR à prévoir) -->

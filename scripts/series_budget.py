@@ -3,8 +3,8 @@
 Writes the snapshots ``data/seriescache/<id>.csv`` (columns periode, valeur, base, source) that
 the volumes read through ``socle.plan`` (yield of a scheme). Values are read, never computed,
 except: the unit (thousands of JD, then JD, are written in millions of JD; see catalog.yml),
-the GDP deflator (current over constant GDP) and articles 1111 and 1141 (sums of their sub-lines),
-the last two stated in the source column. 2024 and 2025 GDP are provisional (catalog.yml).
+the GDP deflator of 2025 (current over constant GDP) and articles 1111 and 1141 (sums of their sub-lines),
+stated in the source column. 2024 and 2025 GDP are provisional (catalog.yml).
 
 Sources (corpus of sources-mena, ``corpus/jordanie``, not versioned):
 
@@ -13,8 +13,18 @@ Sources (corpus of sources-mena, ``corpus/jordanie``, not versioned):
   is the outturn of year N-2. Only actual figures are kept (no estimate, no projection).
   Thousands of JD up to the law of 2019, JD from the law of 2020. Laws 2010-2013 and 2015 are
   scans (no text layer): years 2008-2011 and 2013 are missing.
+- DoS national accounts databank (PX-Web, base 2023, ISIC 4), annual tables 1 (GDP and net taxes
+  on products at current prices), 6 (GDP at constant 2023 prices) and 13 (implicit GDP deflator, 2023 = 100), 2008-2024 (2024
+  provisional): CSV captured by sources-mena (``dos-pxweb-cn-tableau-<n>-en.csv``).
 - Statistical Yearbook of Jordan 2025, table 23.1 (GDP at current prices, p. 284 of the PDF)
   and table 23.4 (constant prices, 2023 = 100, p. 287): GDP and net taxes on products, 2017-2025.
+  One source per year: the databank for 2008-2024, the Yearbook for 2025 only (the deflator of
+  2025 is computed: current over constant GDP). Over 2017-2024 both sources must agree to the
+  rounding of the Yearbook (control).
+- Consumer price index, all items, 2018 = 100: Central Bank of Jordan, annual statistical bulletin,
+  table 45 (last block, 2006-2020, source DoS; years before 2018 rebased by the bulletin) and
+  Statistical Yearbook of Jordan 2025, table 22.1.4 (p. 267), 2021-2025. Control: the yearly
+  inflation rates of table 22.1.5 (p. 268) for 2019-2021 agree with both (one decimal).
 
 Controls (tolerance: the rounding of the publication, one unit per term): domestic revenue =
 tax + non-tax; general revenue = domestic + grants; expenditure = current + capital; sum of the
@@ -32,6 +42,7 @@ Usage: ``uv run python scripts/series_budget.py [--corpus ../sources-mena/corpus
 from __future__ import annotations
 
 import argparse
+import csv
 import re
 import subprocess
 import sys
@@ -212,6 +223,53 @@ def annuaire(corpus: Path) -> dict[str, dict[int, int]]:
     return out
 
 
+def pxweb(corpus: Path) -> dict[str, dict[int, float]]:
+    """GDP and net taxes on products (table 1), GDP at constant 2023 prices (table 6) and GDP
+    deflator (table 13) of the DoS databank."""
+    out: dict[str, dict[int, float]] = {}
+    for n, cles in ((1, {"Gross Domestic Product": "courant",
+                         "Net Taxes on Products": "impots_produits"}),
+                    (6, {"Gross Domestic Product": "constant"}),
+                    (13, {"Gross Domestic Product": "deflateur"})):
+        with open(corpus / f"dos-pxweb-cn-tableau-{n}-en.csv", encoding="utf-8-sig") as f:
+            lignes = list(csv.reader(f))
+        annees = [int(c.lstrip("*")) for c in lignes[0][1:]]
+        for ln in lignes[1:]:
+            nom = cles.get(ln[0].strip())
+            if nom:
+                out[nom] = {y: float(v) for y, v in zip(annees, ln[1:])}
+        if set(cles.values()) - set(out):
+            raise ValueError(f"PX-Web tableau {n} : lignes absentes {set(cles.values()) - set(out)}")
+    return out
+
+
+def ipc(corpus: Path) -> tuple[dict[int, float], dict[int, float], dict[int, float]]:
+    """CPI 2018 = 100: CBJ bulletin table 45 (block 2018 = 100), Yearbook 2025 table 22.1.4,
+    and the yearly inflation rates of table 22.1.5 (for the control)."""
+    import openpyxl
+    wb = openpyxl.load_workbook(corpus / "cbj-bulletin-statistique-annuel-en-ar.xlsx",
+                                read_only=True, data_only=True)
+    lignes = list(wb["si_45"].iter_rows(values_only=True))
+    debut = max(i for i, r in enumerate(lignes) if any("2018=100" in str(x) for x in r if x))
+    entete = next(r for r in lignes[debut:] if any(str(x).strip() == "Consumer" for x in r if x))
+    col = next(j for j, x in enumerate(entete) if str(x or "").strip() == "Consumer")
+    cbj = {}
+    for r in lignes[debut:]:
+        if r[1] is not None and re.fullmatch(r"(19|20)\d\d", str(r[1]).strip()):
+            cbj[int(str(r[1]).strip())] = float(r[col])
+    pdf = corpus / "dos-annuaire-statistique-2025-en.pdf"
+    def ligne(page: int, titre: str) -> tuple[list[int], list[float]]:
+        ls = texte(pdf, page)
+        assert any(titre in ln for ln in ls), f"annuaire p. {page} : {titre} absent"
+        tout = next(ln for ln in ls if ln.strip().startswith("All Items"))
+        return [], [float(x) for x in re.findall(r"-?\d+\.\d+", tout)]
+    _, v4 = ligne(267, "Table 22.1. 4")
+    annuaire_ = dict(zip(range(2025, 2020, -1), v4))   # columns printed 2025 ... 2021
+    _, v5 = ligne(268, "Table 22.1. 5")
+    inflation = dict(zip(range(2025, 2017, -1), v5))    # 2025 ... 2018 (2018: weight 100.0)
+    return cbj, annuaire_, inflation
+
+
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     p.add_argument("--corpus", type=Path, default=CORPUS)
@@ -288,18 +346,47 @@ def main(argv: list[str] | None = None) -> int:
                      "source": source_loi(loi, f"table 7, chapter {code}")})
 
     an = annuaire(a.corpus)
+    px = pxweb(a.corpus)
     src = "Statistical Yearbook of Jordan 2025, table 23.1 (p. 284)"
-    series["jo-pib-courant"] = [{"periode": y, "valeur": v, "base": "2023", "source": src}
-                                for y, v in an["courant"].items()]
-    series["jo-impots-nets-produits"] = [{"periode": y, "valeur": v, "base": "2023",
-                                          "source": src}
-                                         for y, v in an["impots_produits"].items()]
-    series["jo-deflateur-pib"] = [
-        {"periode": y, "valeur": round(100 * an["courant"][y] / an["constant"][y], 4),
-         "base": "2023",
-         "source": ("calculated from the Statistical Yearbook of Jordan 2025, tables 23.1 and "
-                    "23.4 (GDP at current over constant 2023 prices)")}
-        for y in sorted(an["courant"]) if y in an["constant"]]
+    src_px = "DoS national accounts databank (PX-Web), annual table {} (base 2023)"
+    for nom in ("courant", "impots_produits", "constant"):
+        for y in sorted(set(an[nom]) & set(px[nom])):
+            controle(f"PIB {nom} {y} : base de données = annuaire", an[nom][y],
+                     [round(px[nom][y])], erreurs)
+    src_const = "Statistical Yearbook of Jordan 2025, table 23.4 (p. 287)"
+    for sid, nom, t, sa in (("jo-pib-courant", "courant", 1, src),
+                            ("jo-impots-nets-produits", "impots_produits", 1, src),
+                            ("jo-pib-constant", "constant", 6, src_const)):
+        series[sid] = ([{"periode": y, "valeur": v, "base": "2023", "source": src_px.format(t)}
+                        for y, v in px[nom].items()]
+                       + [{"periode": y, "valeur": v, "base": "2023", "source": sa}
+                          for y, v in an[nom].items() if y not in px[nom]])
+    calcule = {y: round(100 * an["courant"][y] / an["constant"][y], 4)
+               for y in an["courant"] if y in an["constant"]}
+    for y in sorted(set(calcule) & set(px["deflateur"])):
+        if abs(calcule[y] - px["deflateur"][y]) > 0.05:
+            erreurs.append(f"déflateur {y} : base de données {px['deflateur'][y]}, "
+                           f"annuaire {calcule[y]}")
+    series["jo-deflateur-pib"] = (
+        [{"periode": y, "valeur": v, "base": "2023", "source": src_px.format(13)}
+         for y, v in px["deflateur"].items()]
+        + [{"periode": y, "valeur": v, "base": "2023",
+            "source": ("calculated from the Statistical Yearbook of Jordan 2025, tables 23.1 and "
+                       "23.4 (GDP at current over constant 2023 prices)")}
+           for y, v in calcule.items() if y not in px["deflateur"]])
+    cbj, an_ipc, inflation = ipc(a.corpus)
+    tous = {**cbj, **an_ipc}
+    for y in (2019, 2020, 2021):
+        taux = round(100 * (tous[y] / tous[y - 1] - 1), 1)
+        if abs(taux - inflation[y]) > 0.1:
+            erreurs.append(f"IPC {y} : inflation {taux} (séries) contre {inflation[y]} (22.1.5)")
+    series["jo-ipc"] = (
+        [{"periode": y, "valeur": round(v, 2), "base": "2018",
+          "source": "Central Bank of Jordan, annual statistical bulletin, table 45 (2018 = 100)"}
+         for y, v in sorted(cbj.items()) if y not in an_ipc]
+        + [{"periode": y, "valeur": v, "base": "2018",
+            "source": "Statistical Yearbook of Jordan 2025, table 22.1.4 (p. 267)"}
+           for y, v in sorted(an_ipc.items())])
     if erreurs:
         print("[series_budget] ÉCHEC des contrôles :")
         for e in erreurs:

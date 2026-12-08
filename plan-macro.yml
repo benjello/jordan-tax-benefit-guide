@@ -1,14 +1,14 @@
 # Plan « comptabilité nationale » de la Jordanie (socle.plan) : rattache chaque dispositif
 # (même id que dispositifs/<id>.yml) au cadre macro et déclare les séries du rendement.
 # Séries : data/seriescache/, écrites par scripts/series_budget.py (lois de budget, colonne
-# « réalisé » ; annuaire statistique 2025, tableaux 23.1 et 23.4). Libellés en anglais : ils
+# « réalisé » ; base de données PX-Web du DoS 2008-2024, annuaire statistique 2025 pour 2025). Libellés en anglais : ils
 # s'affichent dans les tableaux de l'édition anglaise.
 
 titre: National accounts plan — Jordan
 pays: JO
-serie_pib: jo-pib-courant          # base 2023 (colonne base du cache), 2017-2025
+serie_pib: jo-pib-courant          # base 2023 (colonne base du cache), 2008-2025
 unite: million JD
-serie_prix: jo-deflateur-pib       # déflateur implicite du PIB, 2023 = 100 (calculé)
+serie_prix: jo-deflateur-pib       # déflateur implicite du PIB, 2023 = 100 (lu 2008-2024, calculé 2025)
 annee_prix: 2025                   # comme scripts/constant_dinars.py (ANNEE_BASE)
 denominateurs:
   recettes_fiscales: {serie: jo-budget-recettes-fiscales, libelle: tax revenue}

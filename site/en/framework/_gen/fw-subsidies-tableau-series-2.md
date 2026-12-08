@@ -4,7 +4,7 @@ Engendré par socle-engendrer depuis le cache des séries : ne pas éditer.
 
 | Year | Social safety net | Safety net, cash support | Support incl. cash and fodder | National Aid Fund recurrent aid | Government institutions | Government units |
 |---|---:|---:|---:|---:|---:|---:|
-| 2007 | 71.0 |  |  |  | 434.9 |  |
+| 2007 | 71.1 |  |  |  | 434.9 |  |
 | 2012 |  |  |  |  |  | 183.4 |
 | 2014 |  |  |  |  |  | 205.8 |
 | 2015 |  |  |  | 89.5 |  | 117.2 |

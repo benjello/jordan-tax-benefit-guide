@@ -168,18 +168,44 @@
   base: "2023"
   famille: pib_nominal
   sources: &annuaire
+    - nom: Department of Statistics, national accounts databank (PX-Web), annual tables 1 and 13, base 2023
+      url: https://jorinfo.dos.gov.jo/Databank/pxweb/en/NationalAccount/
     - nom: Department of Statistics, Statistical Yearbook of Jordan 2025, tables 23.1 and 23.4
       url: https://dosweb.dos.gov.jo
-  caveats: ["2024 : estimation annuelle provisoire ; 2025 : estimation trimestrielle provisoire."]
+  caveats:
+    - "2008-2024 : base de données PX-Web du DoS (2024 provisoire) ; 2025 : annuaire 2025 (estimation trimestrielle provisoire). Les deux sources concordent à l'arrondi sur 2017-2024 (contrôle de scripts/series_budget.py)."
+    - "Ancienne base 1994 (1976-2009, CITI 3) non raccordée : rupture de base en 2008."
 - id: jo-impots-nets-produits
   titre: Net taxes on products (national accounts)
   unite: millions de JD courants
   base: "2023"
   sources: *annuaire
   caveats: ["Impôts sur les produits nets des subventions : comparateur, pas la recette d'un impôt."]
+- id: jo-pib-constant
+  titre: Gross domestic product at constant 2023 prices
+  unite: millions de JD de 2023
+  base: "2023"
+  sources: *annuaire
+  caveats: ["2008-2024 : PX-Web, tableau 6 (2024 provisoire) ; 2025 : annuaire 2025, tableau 23.4 (provisoire)."]
 - id: jo-deflateur-pib
   titre: Implicit GDP deflator (2023 = 100)
+  # Prix de toute la production intérieure (PIB courant / PIB constant) : ce n'est pas l'indice
+  # des prix à la consommation (IPC, base 2018, panier des ménages), série distincte.
   unite: indice 2023 = 100
   base: "2023"
   sources: *annuaire
-  caveats: ["Calculé : PIB courant (tableau 23.1) sur PIB à prix constants de 2023 (tableau 23.4)."]
+  caveats: ["2008-2024 : lu (PX-Web, tableau 13, deux décimales) ; 2025 seul calculé : PIB courant (annuaire, tableau 23.1) sur PIB à prix constants de 2023 (tableau 23.4)."]
+- id: jo-ipc
+  titre: Consumer price index, all items (2018 = 100)
+  unite: indice 2018 = 100
+  base: "2018"
+  # Prix d'un panier de consommation des ménages (importations comprises) : ce n'est pas le
+  # déflateur du PIB (jo-deflateur-pib), seul indice des conversions en dinars constants.
+  sources:
+    - nom: Central Bank of Jordan, Annual Statistical Bulletin, table 45 (source DoS)
+      url: https://www.cbj.gov.jo/En/List/Annual_Statistical_Bulletin
+    - nom: Department of Statistics, Statistical Yearbook of Jordan 2025, tables 22.1.4 and 22.1.5
+      url: https://dosweb.dos.gov.jo
+  caveats:
+    - "2006-2020 : bulletin de la CBJ, bloc 2018 = 100 ; avant 2018, années rebasées par le bulletin (anciennes bases 2006 et 2010). 2021-2025 : annuaire 2025. Contrôle : inflations 2019-2021 du tableau 22.1.5 retrouvées."
+    - "N'est pas utilisé pour les conversions en dinars constants (déflateur du PIB)."

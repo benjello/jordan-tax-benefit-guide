@@ -17,7 +17,7 @@ The tax is levied on the supply and import of goods and services in the tax zone
 
 - **The general rate is 16 %**: the consolidated law gives it (art. 6 a), and the IMF dates the increase from 13 % to April 2003.
 - **Departures from the general rate go by schedule**: a special tax on Schedule 1, a zero rate on Schedule 2 and exports, an exemption for Schedule 3, rates of 2, 4, 5 and 10 % in other schedules.
-- **In dinars of 2025, receipts are lower in 2024 than in 2022**: 4.33 billion JD against 4.41 billion (@tbl-gst-yield).
+- **In dinars of 2025 (GDP deflator), receipts are lower in 2024 than in 2022**: 4.33 billion JD against 4.41 billion (@tbl-gst-yield).
 
 The tax yielded 4.24 billion JD in 2024, the actual figure of line 1141 of the revenue tables of the budget law, or about 10.2 % of GDP (calculated on the provisional GDP of 41,619 million JD; @tbl-gst-yield).
 
@@ -82,7 +82,7 @@ The budget laws record the receipts of the general sales tax under article 1141 
 
 {{< include _gen/gst-yield-rendement.md >}}
 
-In dinars of 2025, receipts rise from 3.41 billion JD in 2017 to 4.41 billion JD in 2022, then fall slightly, to 4.33 billion JD in 2024. The tax brings in about two thirds of tax revenue in every year shown. It rises from 9.3 % of GDP in 2017 to 11.2 % in 2021, then falls to 10.2 % in 2024. Net taxes on products, in the national accounts, are close in amount but are a different aggregate: they also include customs duties and excises, and deduct subsidies on products.
+In dinars of 2025 (GDP deflator), receipts rise from 2.97 billion JD in 2012 and 3.41 billion JD in 2017 to 4.41 billion JD in 2022, then fall slightly, to 4.33 billion JD in 2024. The tax brings in about two thirds of tax revenue in every year shown. It stays between 9.2 % and 9.8 % of GDP from 2012 to 2017, rises to 11.2 % in 2021, then falls to 10.2 % in 2024. Net taxes on products, in the national accounts, are close in amount but are a different aggregate: they also include customs duties and excises, and deduct subsidies on products.
 
 <!-- TODO (donnees) rendement 2008-2011 et 2013 : lois de budget 2010-2013 et 2015 en images (OCR à prévoir) -->
 

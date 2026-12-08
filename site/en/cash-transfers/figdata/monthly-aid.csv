@@ -1,11 +1,11 @@
 # Monthly financial aid of the National Aid Fund, paid in December, JD a month.
-# Constant dinars: current amounts multiplied by the ratio of the implicit GDP deflator of 2025 to that of the year (deflator calculated as GDP at current over GDP at constant 2023 prices, Department of Statistics, Statistical Yearbook of Jordan 2025, table 23.1 (p. 284) and table 23.4 (p. 287); 2024, 2025 provisional); no conversion before 2017. Calculated values, not observed.
+# Constant dinars: current amounts multiplied by the ratio of the implicit GDP deflator of 2025 to that of the year (2023 = 100; Department of Statistics, national accounts databank, table 13, 2008-2024; 2025 calculated from the Statistical Yearbook of Jordan 2025, tables 23.1 and 23.4; 2024, 2025 provisional). The GDP deflator is not the consumer price index. No conversion before 2008. Calculated values, not observed.
 year,households,jd_current,jd_2025,source
-2015,88879.0,7026927.0,,"National Aid Fund, annual report 2015, p. 15 and 21"
-2016,89651.0,6999181.0,,"National Aid Fund, annual report 2016, p. 9 and 15"
-2017,92377.0,7938485.0,9034458.0,"National Aid Fund, annual report 2017, p. 17 and 19"
-2018,99278.0,8347794.0,9288749.0,"National Aid Fund, annual report 2018, p. 13 and 16"
+2015,88879.0,7026927.0,8206070.0,"National Aid Fund, annual report 2015, p. 15 and 21"
+2016,89651.0,6999181.0,8099163.0,"National Aid Fund, annual report 2016, p. 9 and 15"
+2017,92377.0,7938485.0,9034442.0,"National Aid Fund, annual report 2017, p. 17 and 19"
+2018,99278.0,8347794.0,9289029.0,"National Aid Fund, annual report 2018, p. 13 and 16"
 2019,,,,no annual report for 2019
-2020,105642.0,8680022.0,9623557.0,"National Aid Fund, annual report 2020, p. 15"
-2021,108443.0,8465944.0,9206282.0,"National Aid Fund, annual report 2021, p. 14"
-2022,99049.0,7867394.0,8328171.0,"National Aid Fund, annual report 2022, p. 17 and 22"
+2020,105642.0,8680022.0,9623740.0,"National Aid Fund, annual report 2020, p. 15"
+2021,108443.0,8465944.0,9205973.0,"National Aid Fund, annual report 2021, p. 14"
+2022,99049.0,7867394.0,8328045.0,"National Aid Fund, annual report 2022, p. 17 and 22"

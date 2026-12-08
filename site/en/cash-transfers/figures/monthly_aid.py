@@ -7,8 +7,8 @@ National Aid Fund, the same figures as table tbl-ct-series-monthly of the chapte
 page images, 2026-12-07). Up to 2018 the reports split the aid into recurring and temporary aid:
 the figure adds the two. From 2020 the reports give one total. No report for 2019.
 
-Constant dinars: `scripts/constant_dinars.py` (implicit GDP deflator, reference year of the
-guide); no conversion before 2017.
+Constant dinars: `scripts/constant_dinars.py` (implicit GDP deflator, not the consumer price
+index; reference year of the guide); the deflator starts in 2008.
 
     from figures import monthly_aid
     monthly_aid.figure()        # matplotlib figure; writes figdata/monthly-aid.csv

@@ -7,7 +7,7 @@ Jordan had a population of 11,937,000 at the end of 2025. Gross domestic product
 Three points frame the chapter.
 
 - Consumer prices rose by about 10 % between 2021 and 2025.
-- The implicit GDP deflator is calculated in this chapter as the ratio of current to constant GDP; the yearbook does not publish it.
+- The implicit GDP deflator, published by the Department of Statistics for 2008-2024, converts amounts into constant dinars; it is not the consumer price index.
 - Tax revenue is given for January to September only, and is not annual revenue.
 
 ## Population {#sec-fw-population}
@@ -34,39 +34,21 @@ Three points frame the chapter.
 
 ## National accounts {#sec-fw-national-accounts}
 
-@tbl-fw-gdp gives GDP at current prices (table 23.1 of the *Statistical Yearbook of Jordan 2025*) and at constant prices with 2023 as the base year (table 23.4), in millions of JD. The figures for 2024 and 2025 are provisional. The implicit deflator is calculated here as GDP at current prices divided by GDP at constant prices, with 2023 = 100; it is not published in the yearbook. Growth in 2025 was 5.1 % in value and 2.8 % in volume.
+@tbl-fw-gdp gives GDP at current prices and at constant prices with 2023 as the base year, in millions of JD, and the implicit GDP deflator. For 2008-2024 the three series come from the national accounts databank of the Department of Statistics (base 2023), which publishes the deflator; for 2025 they come from the *Statistical Yearbook of Jordan 2025* (tables 23.1 and 23.4), and the deflator of 2025 is calculated as GDP at current prices divided by GDP at constant prices. The two sources give the same figures, to the rounding, for 2017-2024. The figures for 2024 and 2025 are provisional. Growth in 2025 was 5.1 % in value and 2.8 % in volume. An older series, in base 1994, covers 1976-2009; it is not linked to the base 2023 series.
 
-| Year | GDP at current prices | GDP at constant 2023 prices | Implicit deflator (calculated, 2023 = 100) |
-|---|---|---|---|
-| 2017 | 32,330 | 35,345 | 91.5 |
-| 2018 | 33,679 | 36,000 | 93.6 |
-| 2019 | 34,535 | 36,668 | 94.2 |
-| 2020 | 34,032 | 36,246 | 93.9 |
-| 2021 | 35,999 | 37,606 | 95.7 |
-| 2022 | 37,997 | 38,639 | 98.3 |
-| 2023 | 39,848 | 39,848 | 100.0 |
-| 2024 | 41,619 | 40,866 | 101.8 |
-| 2025 | 43,743 | 42,021 | 104.1 |
+The implicit GDP deflator is the ratio of GDP at current prices to GDP at constant prices: it measures the prices of everything produced in Jordan, whether consumed by households, invested, exported or used by government. It is not the consumer price index (@sec-fw-prices).
 
-: GDP at current and constant prices and implicit deflator, 2017-2025, millions of JD {#tbl-fw-gdp}
+{{< include _gen/fw-national-accounts-tableau-series.md >}}
 
-<!-- TODO (donnees) déflateur avant 2017 : à constituer -->
+<!-- TODO (donnees) ancienne base 1994 (1976-2009) : série séparée, non raccordée -->
 
 ## Consumer prices {#sec-fw-prices}
 
-@tbl-fw-cpi gives the consumer price index, all items, with 2018 = 100 (table 22.1.4 of the *Statistical Yearbook of Jordan 2025*). The index rose from 102.46 in 2021 to 112.67 in 2025, an increase of about 10 % (calculated). Its base year, 2018, differs from that of the GDP deflator, 2023.
+@tbl-fw-cpi gives the consumer price index, all items, with 2018 = 100. For 2006-2020 it comes from the annual statistical bulletin of the Central Bank of Jordan (table 45, source Department of Statistics), which rebases the years before 2018 to 2018 = 100; for 2021-2025 from the *Statistical Yearbook of Jordan 2025* (table 22.1.4). The yearly inflation rates printed in the yearbook for 2019-2021 (table 22.1.5) agree with the series. The index rose from 102.5 in 2021 to 112.7 in 2025, an increase of about 10 % (calculated).
 
-| Year | Index (2018 = 100) |
-|---|---|
-| 2021 | 102.46 |
-| 2022 | 106.79 |
-| 2023 | 109.02 |
-| 2024 | 110.71 |
-| 2025 | 112.67 |
+{{< include _gen/fw-prices-tableau-series.md >}}
 
-: Consumer price index, all items, 2021-2025 {#tbl-fw-cpi}
-
-<!-- TODO (donnees) IPC avant 2021 : à constituer -->
+The consumer price index and the GDP deflator measure different prices. Their base years differ (2018 and 2023), and so does their scope: the consumer price index follows a basket of household consumption, imported goods included; the GDP deflator follows the prices of domestic production, imports excluded and exports included. They can move apart, for instance when the price of imported energy changes. Between 2008 and 2025 the GDP deflator rose by 56 % and the consumer price index by 46 %; between 2017 and 2025 the deflator rose by 14 % and the consumer price index by 18 % (calculated from @tbl-fw-gdp and @tbl-fw-cpi). The choice of index therefore changes a comparison in constant dinars.
 
 ## Public revenue {#sec-fw-public-revenue}
 
@@ -104,8 +86,10 @@ Table 6 of the budget laws gives subsidies and transfers under headings that cha
 
 ## How to read the other volumes {#sec-fw-reading-other-volumes}
 
-The volumes on the general sales tax and on cash transfers express amounts in current dinars and, where a series is followed over time, in dinars of 2025, the last year whose deflator can be computed from published accounts. The conversion uses the implicit deflator $P_t$ of @tbl-fw-gdp (2023 = 100):
+The volumes on the general sales tax and on cash transfers express amounts in current dinars and, where a series is followed over time, in dinars of 2025, the last year of the deflator. The conversion uses the implicit GDP deflator $P_t$ of @tbl-fw-gdp (2023 = 100):
 
 $$X_t^{2025} = X_t \times \frac{P_{2025}}{P_t}$$
 
-where $X_t$ is the amount in current dinars of year $t$. For 2021, $P_{2021} = 95.7$ and $P_{2025} = 104.1$, so 100 JD of 2021 equal $100 \times 104.1 / 95.7 \approx 108.7$ JD of 2025. The deflator covers 2017 to 2025, and the accounts of 2024 and 2025 are provisional; amounts for earlier years are not converted. Constant amounts are calculated values, not observed.
+where $X_t$ is the amount in current dinars of year $t$. For 2021, $P_{2021} = 95.7$ and $P_{2025} = 104.1$, so 100 JD of 2021 equal $100 \times 104.1 / 95.7 \approx 108.7$ JD of 2025. The deflator covers 2008 to 2025; the value of 2025 is calculated and the accounts of 2024 and 2025 are provisional; amounts for earlier years are not converted. Constant amounts are calculated values, not observed.
+
+The same index, the GDP deflator, is used for every amount in constant dinars in the guide. It measures the general level of prices of domestic production, not the purchasing power of households. When a volume speaks of purchasing power (a benefit, a wage), it says that the conversion uses the GDP deflator, or it quotes the consumer price index of @tbl-fw-cpi; the consumer price index is not used for conversions.

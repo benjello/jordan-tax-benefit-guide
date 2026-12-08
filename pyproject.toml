@@ -6,7 +6,10 @@ readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
 authors = [{ name = "Mahdi Ben Jelloul" }]
-dependencies = ["socle-socio-fiscal"]
+dependencies = [
+    "openpyxl>=3.1.5",
+    "socle-socio-fiscal",
+]
 
 [project.optional-dependencies]
 dev = ["pytest>=8.0", "ruff>=0.5"]

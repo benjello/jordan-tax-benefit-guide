@@ -19,7 +19,7 @@ sections:
         prices in 2025 (provisional); growth of 5.1 % in value and 2.8 % in volume in 2025.
       - >-
         Two to four points: the four families of figures (population, national accounts, prices,
-        public revenue); the implicit deflator is calculated, not published; tax revenue is given
+        public revenue); the GDP deflator (published 2008-2024) is not the consumer price index; tax revenue is given
         for January to September only.
   - id: population
     type: autre
@@ -44,16 +44,37 @@ sections:
       - '"الناتج المحلي الإجمالي"'
       - '"constant prices"'
       - 'deflator'
-    etablit: GDP at current and constant prices, 2017-2025, and the implicit deflator.
+    etablit: GDP at current and constant prices, 2008-2025, and the implicit GDP deflator.
     prose:
       - >-
-        Table: year, GDP at current prices, GDP at constant 2023 prices (millions of JD), implicit
-        deflator (2023 = 100). Current prices: table 23.1; constant prices: table 23.4 of the
-        yearbook. 2024 and 2025 are provisional. The deflator is calculated here as current over
-        constant, not published in the yearbook. Growth in 2025: 5.1 % in value, 2.8 % in volume.
+        Table (engendered from the series cache): year, GDP at current prices, GDP at constant
+        2023 prices (millions of JD), implicit GDP deflator (2023 = 100). 2008-2024: national
+        accounts databank of the Department of Statistics (PX-Web, base 2023, tables 1, 6 and 13;
+        the deflator is published there); 2025: yearbook 2025, tables 23.1 and 23.4, the deflator
+        of 2025 calculated as current over constant. 2024 and 2025 are provisional. The two
+        sources agree to the rounding over 2017-2024. The base 1994 series (1976-2009) is not
+        linked: break of base. Growth in 2025: 5.1 % in value, 2.8 % in volume.
         National-accounts family of figures only; do not mix with budget figures.
+      - >-
+        Say what the deflator measures: the prices of all domestic production (consumption,
+        investment, exports, government), as the ratio of current to constant GDP. It is not the
+        consumer price index (next section).
+    blocs:
+      - type: tableau_series
+        label: tbl-fw-gdp
+        legende: GDP at current and constant prices and implicit GDP deflator, 2008-2025
+        unite: million JD; deflator 2023 = 100
+        series:
+          - {serie: jo-pib-courant, libelle: GDP at current prices}
+          - {serie: jo-pib-constant, libelle: GDP at constant 2023 prices}
+          - {serie: jo-deflateur-pib, libelle: Implicit GDP deflator (2023 = 100)}
+        note: >-
+          2008-2024: Department of Statistics, national accounts databank (PX-Web), tables 1, 6
+          and 13 (deflator published). 2025: Statistical Yearbook of Jordan 2025, tables 23.1 and
+          23.4; the deflator of 2025 is calculated as current over constant GDP. 2024 and 2025
+          are provisional.
     todo:
-      - "(donnees) déflateur avant 2017 : à constituer"
+      - "(donnees) ancienne base 1994 (1976-2009) : série séparée, non raccordée"
   - id: prices
     type: autre
     titre: Consumer prices
@@ -61,15 +82,32 @@ sections:
       - '"الرقم القياسي"'
       - '"consumer price index"'
       - '"التضخم"'
-    etablit: Consumer price index, all items, 2021-2025.
+    etablit: Consumer price index, all items, 2006-2025, and how it differs from the GDP deflator.
     prose:
       - >-
-        Table: year, index (2018 = 100, all items), 2021 to 2025 (table 22.1.4 of the yearbook).
-        One sentence on the change between 2021 and 2025 only if it follows from the figures; no
-        interpretation. State that the CPI base (2018) differs from that of the GDP deflator
-        (2023).
-    todo:
-      - "(donnees) IPC avant 2021 : à constituer"
+        Table (engendered from the series cache): year, index (2018 = 100, all items). 2006-2020:
+        Central Bank of Jordan, annual statistical bulletin, table 45 (source DoS; years before
+        2018 rebased to 2018 = 100 by the bulletin); 2021-2025: yearbook 2025, table 22.1.4. The
+        yearly inflation rates of table 22.1.5 for 2019-2021 agree with the series. One
+        sentence on the change between 2021 and 2025 (about 10 %, calculated).
+      - >-
+        CPI and GDP deflator: the CPI base (2018) differs from that of the deflator (2023), and
+        the scope differs: the CPI follows a basket of household consumption, imports included;
+        the deflator follows domestic production, imports excluded, exports included. Figures
+        (calculated from the two tables): from 2008 to 2025 the deflator rises by 56 % and the
+        CPI by 46 %; from 2017 to 2025 the deflator rises by 14 % and the CPI by 18 %. So the
+        choice of index changes a constant-dinar comparison; no interpretation of the causes.
+    blocs:
+      - type: tableau_series
+        label: tbl-fw-cpi
+        legende: Consumer price index, all items, 2006-2025
+        unite: 2018 = 100
+        series:
+          - {serie: jo-ipc, libelle: Consumer price index (2018 = 100)}
+        note: >-
+          2006-2020: Central Bank of Jordan, annual statistical bulletin, table 45 (source:
+          Department of Statistics; years before 2018 rebased to 2018 = 100 by the bulletin).
+          2021-2025: Statistical Yearbook of Jordan 2025, table 22.1.4.
   - id: public-revenue
     type: autre
     titre: Public revenue
@@ -151,12 +189,17 @@ sections:
   - id: reading-other-volumes
     type: autre
     titre: How to read the other volumes
-    etablit: The conversion of current dinars to constant 2023 dinars.
+    etablit: The conversion of current dinars to constant dinars of 2025 with the GDP deflator.
     prose:
       - >-
-        Amounts in current dinars are converted to constant 2023 dinars by dividing by the
-        implicit deflator of the national accounts table (2023 = 100) and multiplying by 100,
-        in the volumes on the general sales tax and on cash transfers. Give the formula in
-        symbols and one dated worked example from the table (e.g. 2021: deflator 95.7). The
-        deflator is calculated, and covers 2017-2025 only; earlier years are not converted.
+        Amounts in current dinars are converted to dinars of 2025 (last year of the deflator)
+        with the implicit GDP deflator of the national accounts table (2023 = 100), in the
+        volumes on the general sales tax and on cash transfers. Give the formula in symbols and
+        one dated worked example from the table (2021: deflator 95.73). The deflator covers
+        2008-2025 (2025 calculated, 2024-2025 provisional); earlier years are not converted.
+      - >-
+        Deflator or CPI: the guide uses the GDP deflator for every constant amount (one index for
+        all volumes). It measures the general level of prices of domestic production, not the
+        purchasing power of households: a statement on purchasing power (a benefit, a wage) must
+        say that the deflator is used, or quote the CPI. The CPI is not used for conversions.
 base_legislative: false
