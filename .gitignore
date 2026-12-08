@@ -59,3 +59,7 @@ site/*/index_files/
 # cache d'exécution Quarto et images des figures (régénérés au rendu ; figdata/ est versionné, comme en Tunisie)
 **/_freeze/
 **/_fig/
+
+# Diagnostics et état local (non versionnés)
+data/diagnostics/
+.pi/ghost-autocomplete/

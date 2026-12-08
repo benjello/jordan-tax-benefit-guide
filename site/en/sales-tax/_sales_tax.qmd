@@ -80,6 +80,8 @@ The law in force is that of the consolidated texts, published in Arabic in 2022 
 
 The budget laws record the receipts of the general sales tax under article 1141 of their revenue tables, as the sum of four sub-lines (imported goods, local goods, services, commercial sector); the special sales tax is included. Only actual receipts are kept here: 1.46 billion JD in 2007 and 4.24 billion JD in 2024, in current dinars (@tbl-gst-yield). Between 2018 and 2019 the series breaks: from 2019 the general budget includes 29 public units that the actual of 2018 leaves out.
 
+The Central Bank's statistical database (monthly cash data, summed here by calendar year) gives the taxes on goods and services, a heading that matches article 1141 within 0.7 million JD from 2009 to 2024, except in 2011 (2,033.2 against 2,026.5 million JD, the database then giving the whole chapter 114). It records 4,238.2 million JD in 2024 and 4,657.2 million JD in 2025, a year that no budget law yet reports as actual: the 2025 figure is that of the database and may be revised (Table 2.7 of the [Framework volume](../framework/_framework.html#tbl-fw-cbjdb-revenue)).
+
 {{< include _gen/gst-yield-rendement.md >}}
 
 In dinars of 2025 (GDP deflator), receipts rise from 2.61 billion JD in 2008 and 3.41 billion JD in 2017 to 4.41 billion JD in 2022, then fall slightly, to 4.33 billion JD in 2024. The tax brings in between 58 % (2009) and 72 % (2021) of tax revenue, about two thirds from 2010. It stays between 8.6 % and 9.8 % of GDP from 2008 to 2017, rises to 11.2 % in 2021, then falls to 10.2 % in 2024. Net taxes on products, in the national accounts, are close in amount but are a different aggregate: they also include customs duties and excises, and deduct subsidies on products.
