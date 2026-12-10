@@ -68,10 +68,10 @@ The annual reports of the Fund give, each year, the households, persons and mont
 
 ```{python}
 #| label: fig-ct-monthly-aid
-#| fig-cap: "Monthly financial aid of the National Aid Fund, paid in December, 2015-2022, million JD a month (current and of 2025)"
+#| output: asis
 import sys; sys.path.insert(0, ".")
 from figures import monthly_aid
-monthly_aid.figure();
+monthly_aid.onglets()
 ```
 
 Reading note: the amount is the monthly financial aid paid in December of each year, as given by the annual reports of the Fund (@tbl-ct-series-monthly); up to 2018 it is the sum of the recurring and the temporary aid, from 2020 the one total of the reports. It excludes Takaful-1, the Unified Cash Transfer, the emergency transfers and the winter aid. The report for 2019 is not available, hence the gap. Constant dinars: current amounts multiplied by the ratio of the implicit GDP deflator of 2025 to that of the year (2023 = 100; Department of Statistics, national accounts databank, 2008-2024, and *Statistical Yearbook of Jordan 2025* for 2025; 2024 and 2025 provisional; see the framework volume). The GDP deflator is not the consumer price index: it measures the prices of all domestic production, not those of household consumption. Calculated values, not observed. The dotted vertical lines mark the creation of Takaful-1 (2019) and its change into the monthly Unified Cash Transfer (2022). The vertical axis starts at zero.
@@ -209,7 +209,7 @@ Source: National Aid Fund, instructions on the monthly cash aid to households an
 
 ## What the Fund costs {#sec-ct-cost}
 
-**The recurrent cash aid of the Fund almost trebles between 2015 and 2024, from 89.5 to 255.6 million JD.** Table 6 of the budget laws gives it on its own line from 2015, in actual figures (@tbl-ct-yield); before 2015 it is counted with the support to government units, and is not shown here. In dinars of 2025 it rises from 103.8 million JD in 2017 to 261.2 million JD in 2024. Its share of general expenditure goes from 1.2 % in 2015 to 2.2 % in 2024, and its share of GDP from 0.3 % in 2017 to 0.6 % from 2022. The largest yearly rise, 56.6 million JD, is in 2022; whether the line includes the Unified Cash Transfer is not stated in the budget laws.
+**The recurrent cash aid of the Fund almost trebles between 2015 and 2024, from 89.5 to 255.6 million JD.** Table 6 of the budget laws gives it on its own line from 2015, in actual figures (@tbl-ct-yield); before 2015 it is counted with the support to government units, and is not shown here. Its share of general expenditure goes from 1.2 % in 2015 to 2.2 % in 2024, and its share of GDP from 0.3 % in 2017 to 0.6 % from 2022. The largest yearly rise, 56.6 million JD, is in 2022; whether the line includes the Unified Cash Transfer is not stated in the budget laws.
 
 {{< include _gen/ct-cost-rendement.md >}}
 

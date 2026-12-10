@@ -158,4 +158,4 @@ The Central Bank's statistical database, which gives tax revenue by tax from 200
 
 {{< include _gen/it-yield-rendement.md >}}
 
-In dinars of 2025 (GDP deflator), receipts rise from 222 million JD in 2017 to 405 million JD in 2024. Before 2017 they move between 163 million JD (2013) and 275 million JD (2009), a peak that includes the social services tax. Their share of tax revenue goes from 4.5 % in 2017 to 6.2 % in 2024, after a low of 3.6 % in 2013, and from 0.6 % to 1.0 % of GDP. The rise is steady from 2019, the first year of the schedule of Law No. 38 of 2018.
+In current dinars, receipts double from 195 million JD in 2017 to 396 million JD in 2024. Before 2017 they move between 132 million JD (2012 and 2013) and 207 million JD (2015); the 180 million JD of 2009 include the social services tax. Their share of tax revenue goes from 4.5 % in 2017 to 6.2 % in 2024, after a low of 3.6 % in 2013, and from 0.6 % to 1.0 % of GDP. The rise is steady from 2019, the first year of the schedule of Law No. 38 of 2018.

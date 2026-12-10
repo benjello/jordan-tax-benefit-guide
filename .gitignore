@@ -30,7 +30,7 @@ site/.figcache/
 # artefacts à la racine de site/ (régénérés ; les volumes ont les leurs)
 /site/_glossaire.qmd
 /site/_glossaire.infobulles.html
-/site/precis.csl
+/site/precis*.csl
 
 # configuration pi générée par socle-agents (propre à la machine)
 .pi/settings.json

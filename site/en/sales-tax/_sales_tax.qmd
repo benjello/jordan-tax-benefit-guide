@@ -17,7 +17,7 @@ The tax is levied on the supply and import of goods and services in the tax zone
 
 - **The general rate is 16 %**: the consolidated law gives it (art. 6 a), and the IMF dates the increase from 13 % to April 2003.
 - **Departures from the general rate go by schedule**: a special tax on Schedule 1, a zero rate on Schedule 2 and exports, an exemption for Schedule 3, rates of 2, 4, 5 and 10 % in other schedules.
-- **In dinars of 2025 (GDP deflator), receipts are lower in 2024 than in 2022**: 4.33 billion JD against 4.41 billion (@tbl-gst-yield).
+- **Receipts grow more slowly than GDP after 2021**: 4.04 billion JD in 2021 and 4.24 billion in 2024, while their share of GDP falls from 11.2 % to 10.2 % (@tbl-gst-yield).
 
 The tax yielded 4.24 billion JD in 2024, the actual figure of line 1141 of the revenue tables of the budget law, or about 10.2 % of GDP (calculated on the provisional GDP of 41,619 million JD; @tbl-gst-yield).
 
@@ -84,6 +84,6 @@ The Central Bank's statistical database (monthly cash data, summed here by calen
 
 {{< include _gen/gst-yield-rendement.md >}}
 
-In dinars of 2025 (GDP deflator), receipts rise from 2.61 billion JD in 2008 and 3.41 billion JD in 2017 to 4.41 billion JD in 2022, then fall slightly, to 4.33 billion JD in 2024. The tax brings in between 58 % (2009) and 72 % (2021) of tax revenue, about two thirds from 2010. It stays between 8.6 % and 9.8 % of GDP from 2008 to 2017, rises to 11.2 % in 2021, then falls to 10.2 % in 2024. Net taxes on products, in the national accounts, are close in amount but are a different aggregate: they also include customs duties and excises, and deduct subsidies on products.
+In current dinars, receipts rise from 1.67 billion JD in 2008 and 2.99 billion JD in 2017 to 4.17 billion JD in 2022, dip to 4.08 billion JD in 2023 and reach 4.24 billion JD in 2024. The tax brings in between 58 % (2009) and 72 % (2021) of tax revenue, about two thirds from 2010. It stays between 8.6 % and 9.8 % of GDP from 2008 to 2017, rises to 11.2 % in 2021, then falls to 10.2 % in 2024. Net taxes on products, in the national accounts, are close in amount but are a different aggregate: they also include customs duties and excises, and deduct subsidies on products.
 
 <!-- TODO (donnees) dépenses fiscales 2019-2020 (rapport du ministère des Finances, 2022) : GST intérieure 1 104,6 et 1 060,7 ; importation 461,9 et 495,6 ; unité non écrite (millions de JD vraisemblable) ; à confirmer avant toute présentation -->

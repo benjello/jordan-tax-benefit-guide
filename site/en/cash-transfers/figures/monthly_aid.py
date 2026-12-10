@@ -11,6 +11,7 @@ Constant dinars: `scripts/constant_dinars.py` (implicit GDP deflator, not the co
 index; reference year of the guide); the deflator starts in 2008.
 
     from figures import monthly_aid
+    monthly_aid.onglets()       # rich component (Chart / Data / Sources), chunk `output: asis`
     monthly_aid.figure()        # matplotlib figure; writes figdata/monthly-aid.csv
     monthly_aid.series()        # DataFrame of the figure
 """
@@ -78,6 +79,74 @@ def ecrire_figdata(df: pd.DataFrame) -> Path:
 def figure():
     df = series()
     ecrire_figdata(df)
+    return _tracer(df)
+
+
+SERIE = "naf-monthly-aid"
+RAPPORTS_SOURCES = [
+    f"National Aid Fund, {src}" + (" of the PDF file" if annee == 2018 else "")
+    for annee, (*_, src) in RAPPORTS.items()
+]
+
+
+def onglets(fig_id: str | None = None) -> None:
+    """Rich component (rule: every published figure has its Data and Sources tabs).
+
+    Provenance declared here (`register_provenance`), not in catalog.yml. To be called in a
+    chunk `#| output: asis` labelled `fig-ct-monthly-aid`; the figdata keeps its file
+    `figdata/monthly-aid.csv` (slug)."""
+    from socle import figtools_riche as fr
+
+    _lire_references_liste(fr)
+    fr.set_lang_resolver(lambda: "en")
+    fr.set_entete_figdata("Figure data, generated on {stamp}", label_series="series")
+    fr.register_provenance(
+        SERIE,
+        titre="Monthly financial aid of the National Aid Fund, paid in December, 2015-2022",
+        source_ligne=("National Aid Fund, annual reports 2015-2018 and 2020-2022 (no report "
+                      "for 2019)."),
+        caveats=cd.note_methode(),
+        sources_detail=[{"nom": n} for n in RAPPORTS_SOURCES],
+        unite="JD a month, current and of " + str(cd.ANNEE_BASE),
+        perimetre=("Recurring plus temporary monthly aid up to 2018, one total from 2020; "
+                   "excludes Takaful-1, the Unified Cash Transfer, the emergency transfers and "
+                   "the winter aid."))
+    df = series()
+    fig = _tracer(df)
+    col = f"jd_{cd.ANNEE_BASE}"
+    fr.figure_tabs(
+        fig, df, SERIE, slug="monthly-aid", nominal=False, fig_id=fig_id,
+        caption=("Monthly financial aid of the National Aid Fund, paid in December, "
+                 "2015-2022, million JD a month (current and of 2025)"),
+        colonnes_table={"year": "Year", "households": "Households paid",
+                        "jd_current": "JD a month, current", col: f"JD a month, of {cd.ANNEE_BASE}"},
+        generated="{{< meta date >}}")
+
+
+def _lire_references_liste(fr) -> None:
+    """Workaround until the socle after 656fe41 (fix of `_ref_index`, socle backlog
+    2026-12-10): the socle up to 656fe41 expects references.json as {"items": [...]}, the guide
+    has a bare CSL-JSON list. Remove when uv.lock moves past the fix."""
+    import functools
+    import json
+
+    try:
+        fr._ref_index()
+    except AttributeError:
+        @functools.lru_cache(maxsize=1)
+        def _index():
+            idx = {}
+            for base in (Path.cwd(), *Path.cwd().parents):
+                rj = base / "references.json"
+                if rj.exists():
+                    items = json.loads(rj.read_text(encoding="utf-8"))
+                    for e in items if isinstance(items, list) else items.get("items", []):
+                        idx.setdefault(e.get("id"), e)
+            return idx
+        fr._ref_index = _index
+
+
+def _tracer(df: pd.DataFrame):
     m = 1e6
     fig, ax = plt.subplots(figsize=(7.5, 4.2))
     ax.plot(df["year"], df["jd_current"] / m, marker="o", color="#1f4e79",

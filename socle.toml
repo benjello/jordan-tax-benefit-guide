@@ -12,8 +12,17 @@ relais = "docs/notes/backlog-*.md"
 nb_relais = 3
 nb_fichiers = 10
 
+# Langue de l'édition principale (lue par `socle-rendre`) : guide anglophone.
+[rendu]
+langue = "en"
+
 # Index du corpus (sources-mena) pour `socle-besoins` et le contrôle « besoins » de
 # socle-verifier-tout (non bloquant ; sauté si l'index est absent).
 [besoins]
 index = "../sources-mena/corpus/index.db"
 pays = "jordanie"
+
+# Contrôles éditoriaux bloquants depuis le 2026-12-10 (0 écart : références, jargon, modèle,
+# figures riches, backlog, manifestes, numérotation).
+[verifier]
+editorial_bloquant = true

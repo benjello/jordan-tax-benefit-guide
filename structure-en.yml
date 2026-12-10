@@ -11,7 +11,7 @@ site:
   langues:
   - en
   langue_defaut: en
-  csl: precis-en.csl  # copie locale de precis.csl en locale en-GB, à remonter au socle
+  csl: precis-en.csl  # style anglais du socle (assets/csl/precis-en.csl), copié dans chaque volume
   theme:
   - cosmo
   crossref:
