@@ -37,7 +37,7 @@ etapes:
         article: art. 6 a
         jo: Official Gazette No. 4457, p. 3942 and 3945, 1 October 2000
 
-  - periode: 2002-2003
+  - periode: 2002-2004
     nature: >
       Temporary Law No. 25 of 2002, made permanent by Law No. 32 of 2008, reduces exemptions and
       extends the tax to essential consumer goods at a lower rate of 2 per cent.
@@ -53,37 +53,48 @@ etapes:
       - titre: Law No. 32 of 2008 (makes Temporary Law No. 25 of 2002 permanent)
         jo: Official Gazette No. 4910
 
-  # Taux de 16 % : la chronologie du FMI (IEO 2005, annexe 9, encadré A9.1, vérifiée le 2026-12-07,
-  # corpus/jordanie/fmi-ieo-2005-jordanie-annexe-9-en.pdf p. 2) le date d'avril 2003 ; la seule loi
-  # modificative de cette date dans la consolidation est la loi temporaire 23/2003 (JO 4592,
-  # 16/4/2003), qui modifie l'art. 6 (note 6 de la consolidation arabe). Texte de la loi non lu.
-  # Écart à trancher : le FMI date le passage à 13 % de juin 1999 (loi 24/1999 ?), le texte de la
-  # loi 36/2000 le fixe au 1er janvier 2001.
-  - id: loi-temporaire-2003
-    periode: 2003-2012
-    date_effet: "2003-04-16"
+  # Taux de 16 % : le FMI (IEO 2005, annexe 9, encadré A9.1) le date d'avril 2003, mais la base du
+  # Bureau de législation (LOB, instantanés Wayback de mai 2007, corpus/jordanie/lob-wayback-2007-*,
+  # registre sources-mena « lois modificatives de la GST », capturés le 2026-12-10) attribue le
+  # remplacement de « 13 % » par « 16 % » à l'art. 2 de la loi 5/2004 ; la loi temporaire 23/2003
+  # (art. 2-8) étend la taxe spéciale aux services sans toucher au taux général. Statut annonce :
+  # texte saisi, pas d'image du JO (pm.gov.jo injoignable d'ici le 2026-12-10). Taux réduit 2 -> 4 % :
+  # base légale non identifiée (FMI seulement).
+  # 13 % : la même base attribue le taux de 13 % à l'art. 2 de la loi 24/1999 (JO 4364, juillet 1999
+  # selon sarhint), ce qui concorde avec le FMI (juin 1999) ; la loi 36/2000 réécrit l'art. 6.
+  - id: loi-5-2004
+    periode: 2004-2012
+    date_effet: "2004-04-01"
     nature: >
-      Temporary Law No. 23 of 2003 raises the general rate from 13 to 16 per cent and the lower
-      rate from 2 to 4 per cent. Law No. 25 of 2009 makes it permanent. Laws No. 5 and No. 32 of
-      2004 also amend art. 6. Temporary Law No. 29 of 2009 (in force 1 January 2010) amends the
-      definition of residence and leaves the rates unchanged. Law No. 26 of 2012 is the last
-      amendment listed in the consolidated text, whose general rate is 16 per cent.
+      Law No. 5 of 2004 raises the general rate from 13 to 16 per cent (art. 2, amending art. 6 a),
+      from its publication. Temporary Law No. 23 of 2003 extends the special tax to services and
+      adds mobile telephone and radio subscriptions to Schedule 1; Law No. 25 of 2009 replaces it.
+      Law No. 32 of 2004 renames the department the Income and Sales Tax Department. Temporary Law
+      No. 29 of 2009 (in force 1 January 2010) amends the definition of residence and leaves the
+      rates unchanged. Law No. 26 of 2012 is the last amendment listed in the consolidated text,
+      whose general rate is 16 per cent.
     portee: etape
     statut: annonce
-    avant: General rate 13 %, lower rate 2 %
-    apres: General rate 16 %, lower rate 4 %
+    avant: General rate 13 %
+    apres: General rate 16 %
     contexte: >
-      IMF Independent Evaluation Office (2005), annex 9, box A9.1 ("April 2003. GST basic rate
-      increased to 16 percent, and lower rate increased to 4 percent"); the law is the only
-      amendment of that date listed in the consolidated text, which gives 16 per cent (art. 6 a).
+      Amendments of art. 6 and of the law as recorded in the legislation database of the
+      Legislation and Opinion Bureau (copy of May 2007); the Official Gazette has not been read.
+      The IMF Independent Evaluation Office (2005, annex 9, box A9.1) dates the increase to 16 per
+      cent, and that of the lower rate from 2 to 4 per cent, to April 2003; the legal basis of the
+      4 per cent rate has not been identified.
     textes:
+      - titre: Law No. 5 of 2004 amending the General Sales Tax Law
+        article: art. 2
+        jo: Official Gazette No. 4651, 1 April 2004
       - titre: Temporary Law No. 23 of 2003 amending the General Sales Tax Law
-        article: art. 6
+        article: art. 2-8
         jo: Official Gazette No. 4592, 16 April 2003
       - titre: Law No. 25 of 2009 (replaces Temporary Law No. 23 of 2003)
         jo: Official Gazette No. 4990, 15 October 2009
-      - titre: Laws No. 5 of 2004 and No. 32 of 2004
-        jo: Official Gazette No. 4651 and 4672
+      - titre: Law No. 32 of 2004
+        article: art. 2
+        jo: Official Gazette No. 4672
       - titre: Temporary Law No. 29 of 2009
         article: art. 2
         jo: Official Gazette No. 5005, 30 December 2009
