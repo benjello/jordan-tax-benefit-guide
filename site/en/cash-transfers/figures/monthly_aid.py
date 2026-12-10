@@ -97,7 +97,6 @@ def onglets(fig_id: str | None = None) -> None:
     `figdata/monthly-aid.csv` (slug)."""
     from socle import figtools_riche as fr
 
-    _lire_references_liste(fr)
     fr.set_lang_resolver(lambda: "en")
     fr.set_entete_figdata("Figure data, generated on {stamp}", label_series="series")
     fr.register_provenance(
@@ -121,29 +120,6 @@ def onglets(fig_id: str | None = None) -> None:
         colonnes_table={"year": "Year", "households": "Households paid",
                         "jd_current": "JD a month, current", col: f"JD a month, of {cd.ANNEE_BASE}"},
         generated="{{< meta date >}}")
-
-
-def _lire_references_liste(fr) -> None:
-    """Workaround until the socle after 656fe41 (fix of `_ref_index`, socle backlog
-    2026-12-10): the socle up to 656fe41 expects references.json as {"items": [...]}, the guide
-    has a bare CSL-JSON list. Remove when uv.lock moves past the fix."""
-    import functools
-    import json
-
-    try:
-        fr._ref_index()
-    except AttributeError:
-        @functools.lru_cache(maxsize=1)
-        def _index():
-            idx = {}
-            for base in (Path.cwd(), *Path.cwd().parents):
-                rj = base / "references.json"
-                if rj.exists():
-                    items = json.loads(rj.read_text(encoding="utf-8"))
-                    for e in items if isinstance(items, list) else items.get("items", []):
-                        idx.setdefault(e.get("id"), e)
-            return idx
-        fr._ref_index = _index
 
 
 def _tracer(df: pd.DataFrame):
