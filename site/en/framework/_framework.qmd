@@ -96,7 +96,7 @@ From 2009 to 2012 the laws print one heading for foodstuffs and fuels together: 
 
 ## How to read the other volumes {#sec-fw-reading-other-volumes}
 
-The volumes on the general sales tax and on cash transfers express amounts in current dinars and, where a series is followed over time, in dinars of 2025, the last year of the deflator. The conversion uses the implicit GDP deflator $P_t$ of @tbl-fw-gdp (2023 = 100):
+The volumes express amounts in current dinars. The volume on cash transfers also gives some amounts in dinars of 2025, the last year of the deflator: the monthly financial aid followed over time and the budget of the Fund. The conversion uses the implicit GDP deflator $P_t$ of @tbl-fw-gdp (2023 = 100):
 
 $$X_t^{2025} = X_t \times \frac{P_{2025}}{P_t}$$
 

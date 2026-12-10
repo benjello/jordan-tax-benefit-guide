@@ -19,6 +19,15 @@ Contournements utilisés : Wayback (anciennes pages `lob.gov.jo/ui/laws/*.jsp`, 
 4632 et 4635 ont des PDF archivés sous `pm.gov.jo/aljareedah/<n°>/<page>.PDF`), copies retapées du
 MOLEG coréen, consolidations sarhint et Adaleh.
 
+Le 2026-12-11 (même constat : JO, DocuWare, ISTD, NAF injoignables ; Wayback partiellement hors
+service ; DuckDuckGo en mode anti-robot) : l'ancienne page de sommaire
+`pm.gov.jo/newspaperSubjects/<n°>/<n°>.html` n'est archivée que pour 4644, 4646, 4649, 4656, 4669
+(pas 4651, 4592, 4364) ; elle renvoie chaque texte à DocuWare par un numéro `did` croissant
+(4646 : 35844-35867 ; 4649 : 35869-35895 ; 4656 : 35934-35967 — ceux de 4651 sont donc entre
+35896 et 35933). Aucune page DocuWare n'est archivée. Depuis la Jordanie, essayer
+`doc.pm.gov.jo/DocuWare/PlatformRO/WebClient/1/Integration?…&did=<n>` (paramètres complets dans
+la capture Wayback de 4649 du 2016-08-21).
+
 ## Lu sur copie non officielle (avec mention dans la page, statut `annonce`)
 
 | Texte | Ce qu'on a | Ce qui manque |
