@@ -54,7 +54,7 @@ The IMF evaluation then describes two steps that restrained the system without r
 A subsidy on goods, in this chapter, is an expenditure of the general budget that allows a product to be sold below its cost; the Treasury pays the difference. Its path through the budget can be followed in three steps.
 
 1. **The budget law appropriates article 253.** In the economic classification of current expenditure, group 25, « الإعانات » (subsidies), contains article 253, « إعانات لدعم السلع » (subsidies in support of goods). Table 6 of each budget law, which summarises expenditure, prints the same money under headings that change: « دعم المواد التموينية » (the [staple foodstuffs subsidy](#g-staple-foodstuffs-subsidy)) until 2008 and again from 2013 to 2017; « دعم المواد التموينية والمحروقات » (foodstuffs and fuels) from 2009 to 2012; « دعم القمح والأعلاف » (wheat and fodder) in the laws for 2021 to 2023; « دعم السلع الغذائية الاستراتيجية » (strategic food goods) in the law for 2024; « دعم السلع » (goods) in the laws for 2025 and 2026. The last three headings are one and the same article 253 of the economic classification (budget laws for 2021 to 2026, economic classification by article). What the article pays for under each heading, product by product, is not recorded.
-2. **The subsidy has two components, foodstuffs and oil.** The bulletin of the Ministry of Finance of December 2008 (table 4, p. 18) prints “Goods Subsidies” (« اعانات دعم السلع », the article 253 of the laws) as the sum of “Foods Subsidies” (« دعم المواد التموينية ») and “Oil Subsidies” (« دعم المحروقات »). The bulletin does not list the products of each component; the later headings name wheat and fodder. The budget law for 2014 notes that the combined heading no longer includes a fuel subsidy from 2013.
+2. **The subsidy has two components, foodstuffs and oil.** The bulletin of the Ministry of Finance of December 2008 (table 4, p. 16) prints “Goods Subsidies” (« اعانات دعم السلع », the article 253 of the laws) as the sum of “Foods Subsidies” (« دعم المواد التموينية ») and “Oil Subsidies” (« دعم المحروقات »). The bulletin does not list the products of each component; the later headings name wheat and fodder. The budget law for 2014 notes that the combined heading no longer includes a fuel subsidy from 2013.
 3. **The body that receives the payment is not documented.** Neither the budget laws nor the bulletins name the public company or the importer to which article 253 is paid.
 
 <!-- TODO (documentaliste) organisme bénéficiaire du versement de l'article 253 (société des silos, ministère de l'Industrie et du Commerce) et sous-lignes par produit (tableau 8, budgets détaillés du ministère) -->
@@ -161,9 +161,24 @@ The IMF judged the targeting of the transfer, the selection of the families enti
 
 The cash support to households that followed the cut of 2018 appears first in the economic classification of the budget laws. Article 255, « شبكة الأمان الاجتماعي / الدعم النقدي لمستحقيه » (social safety net / cash support to those entitled to it), receives 171 million JD estimated for 2018, and 161.1 million JD are paid that year (budget law for 2020, p. 25). From 2019 the money moves to article 256, « شبكة الأمان الاجتماعي ودعم السلع » (social safety net and subsidy on goods): 160.0 million JD paid in 2019 and 113.1 million JD in 2020 (budget laws for 2021, p. 27, and 2022, p. 28). The [social safety net](#g-social-safety-net) is the budget programme that pays cash support to eligible households; its name already appeared, together with the subsidy on goods, in a programme of the budget law for 2009 (art. 12).
 
-The annual report of the National Aid Fund for 2020 describes the third phase of the programme, which the government decided to run through the Fund (pp. 38-39 of the printed report). Registration opened “with the start of 2020” to all families, except the families of the armed forces and the security services, which their own institutions paid; households already receiving the monthly aid or the complementary support of the Fund were eligible without applying. More than one and a half million families applied. The Fund selected those entitled with its targeting system, which uses 57 indicators of living standards, after checking them against the unified national registry. In total the programme reached 1,096,821 households and 4,369,469 persons, and paid 102,213,072 JD; the report does not state the period of payment that this amount covers. It is therefore not compared with the 113.1 million JD of the budget for 2020, nor divided into an amount per person. The report also breaks these totals down by seven groups of beneficiaries, from retired persons to irregular workers of the private sector.
+The annual report of the National Aid Fund for 2020 describes the third phase of the programme, which the government decided to run through the Fund (pp. 38-39 of the printed report). Registration opened “with the start of 2020” to all families, except the families of the armed forces and the security services, which their own institutions paid; households already receiving the monthly aid or the complementary support of the Fund were eligible without applying. More than one and a half million families applied. The Fund selected those entitled with its targeting system, which uses 57 indicators of living standards, after checking them against the unified national registry. In total the programme reached 1,096,821 households and 4,369,469 persons, and paid 102,213,072 JD; the report does not state the period of payment that this amount covers. It is therefore not compared with the 113.1 million JD of the budget for 2020, nor divided into an amount per person. The report also breaks these totals down by seven groups of beneficiaries (@tbl-sub-bread-groups). Workers of the private sector without regular employment are the largest group, with 333,601 households and 31.5 million JD; the families of the armed forces and the security services, paid through their own institutions, come second, with 280,000 households.
 
-<!-- TODO (documentaliste) relire à l'image NAF 2020, p. 40-41 (appariement des lignes, graphiques sexe et mode de paiement) ; période couverte par les 102,2 M JD ; tableau des sept groupes à publier après relecture -->
+| Group of beneficiaries | Households | Persons | Amount paid<br>(JD) |
+|---|---:|---:|---:|
+| Military and civil retirees and retirees of social security | 175,071 | 768,397 | 16,996,581 |
+| Regular workers of the private sector and their families | 92,486 | 403,307 | 8,920,962 |
+| Members of the armed forces and security services and their families | 280,000 | 806,409 | 21,773,043 |
+| Beneficiaries of the monthly aid of the National Aid Fund | 105,000 | 333,333 | 9,000,000 |
+| Public sector employees and their families | 71,710 | 348,150 | 7,700,913 |
+| Irregular workers of the private sector and their families | 333,601 | 1,425,865 | 31,539,456 |
+| Beneficiaries of the complementary support of the National Aid Fund | 38,953 | 284,008 | 6,282,117 |
+| Total | 1,096,821 | 4,369,469 | 102,213,072 |
+
+: Beneficiaries of the bread support programme by group, 2020 {#tbl-sub-bread-groups}
+
+Source: National Aid Fund, annual report 2020, table « توزيع المستفيدين من دعم الخبز حسب الشرائح », p. 38 of the printed report (p. 40 of the PDF file); group names are our translation. Values transcribed from the report for this table; the groups add up to the printed total. The amount column is headed « المبلغ المصروف/د » (amount paid, JD); the period it covers is not stated.
+
+<!-- TODO (documentaliste) période couverte par les 102,2 M JD ; graphiques sexe et mode de paiement (NAF 2020, p. 41 du PDF : 85 / 15 %, banque 56 % / portefeuille 44 % selon docs/notes/subsidies-pistes-corpus-2026-12-11.md, non relus) -->
 
 <!-- TODO (documentaliste) discordance 2019 (MOP) / début 2020 (NAF) ; phases 1 et 2 -->
 
@@ -173,9 +188,9 @@ The subsidy on electricity does not appear in the budget of the central governme
 
 The regulator of the sector appears in the budget laws of government units. The Electricity Sector Regulatory Commission (« هيئة تنظيم قطاع الكهرباء », chapter 8132) is listed from 2009 to 2014; from 2015 it gives way to the Energy and Minerals Regulatory Commission (« هيئة تنظيم قطاع الطاقة والمعادن », chapter 8180), whose remit also covers minerals ([2015](#r-electricity-2015)). The text that creates the new commission is not seen. In November 2016, at the first review of the Extended Fund Facility approved by the IMF on 24 August 2016 (press release No. 16/381), the IMF's end-of-mission statement records the adoption of an “electricity tariff adjustment mechanism”, to be applied independently by the Energy and Minerals Regulatory Commission, together with a study of cross-subsidies in electricity and lower tariffs for large consumers ([November 2016](#r-electricity-2016)). The tariff decision itself is not seen.
 
-The public accounts show the weight of the two utilities. The medium-term fiscal framework of the Ministry of Finance for 2023 publishes a primary deficit “including NEPCO and water” beside that of the central government (pp. 7 and 11). The combined debt of NEPCO and the Water Authority of Jordan stood at about 6.7 billion JD in mid-2017 (Ministry of Finance, half-year report 2017, p. 14).
+The public accounts show the weight of the two utilities. The medium-term fiscal framework of the Ministry of Finance for 2023 publishes a primary deficit “including NEPCO and water” beside that of the central government (pp. 7 and 11). The combined debt of NEPCO and the Water Authority of Jordan stood at about 6.7 billion JD in mid-2017 and 7.3 billion JD in mid-2018; it reached 7.9 billion JD in mid-2021, 8.4 billion JD in mid-2023 and 9.6 billion JD in mid-2026 (Ministry of Finance, half-year reports, section “external and domestic debt”: 2017, p. 14; 2018, p. 12; 2021, p. 12; 2023, p. 12; 2026, p. 12). The reports for 2017 and 2018 attribute the rise of net public debt to the financing of the budget deficit and to the loans guaranteed to the two utilities. The budget of NEPCO, which the bulletin of the Ministry of Finance summarises, shows a deficit after grants of 249.4 million JD in 2022 and 470.1 million JD in 2025, 1.07 % of GDP; in 2025 it is financed by 1,367.4 million JD of domestic loans, and interest payments take 254.9 million JD of the company's 344.9 million JD of expenditure (October 2026, tables 53 and 55).
 
-<!-- TODO (documentaliste) recettes totales négatives de NEPCO, tableau 54 du bulletin MoF d'octobre 2026 (−101,5 en 2022 … −125,2 en 2025) : à publier seulement si la lecture « résultat net » est confirmée -->
+<!-- TODO (documentaliste) recettes totales négatives de NEPCO, tableau 53 du bulletin MoF d'octobre 2026 (−101,5 en 2022 … −125,2 en 2025 ; « autres recettes » −126,3) : à publier seulement si la lecture « résultat net » est confirmée -->
 
 Water is subsidised through the budget in another way: the budget finances projects of the Water Authority of Jordan as capital expenditure. No tariff of water, and no implicit subsidy on its price, is documented in the sources of this chapter.
 
@@ -183,7 +198,7 @@ Water is subsidised through the budget in another way: the budget finances proje
 
 <!-- TODO (documentaliste) tarifs, décisions de l'EMRC, réforme tarifaire, subvention de l'électricité après 2013 ; tableaux 53-58 du bulletin MoF 2026 -->
 
-<!-- TODO (donnees) dette NEPCO + WAJ mi-2018 : 7,3 Md JD (note documentaire) contre ~3 Md JD (note juridique), même source p. 12 : relire à l'image -->
+<!-- Fait 2026-12-11 : dette NEPCO + WAJ mi-2018 = 7,3 Md JD, relue à l'image (rapport semestriel 2018, p. 12 du PDF) ; série 2017-2026 dans docs/notes/subsidies-pistes-corpus-2026-12-11.md -->
 
 <!-- TODO (documentaliste) eau : tarifs et subvention implicite -->
 
@@ -203,20 +218,20 @@ The cost of the subsidies is given family of sources by family: first the budget
 
 ### Foodstuffs and oil in the Ministry of Finance bulletin, 2003-2008 {#sec-sub-cost-mof-2003-2008}
 
-**Before 2009 the bulletin of the Ministry of Finance is the only source that splits the subsidy on goods into foodstuffs and oil.** Its table 4 gives the actual expenditure of 2003 to 2007 and the budget of 2008 (@tbl-sub-mof-2003-2008). Goods subsidies rise from 88.7 million JD in 2003 to 600.1 million JD in 2005, of which 530.8 million JD for oil, fall to 292.1 million JD in 2006 and reach 506.4 million JD in 2007. Oil is the whole of the subsidy in 2003 and 2004 and the larger part until 2007; foodstuffs grow from 69.3 million JD in 2005 to 200.4 million JD in 2007. The bulletin records expenditure on a cash basis, the budget laws on a commitment basis (see the [Framework volume](../framework/_framework.html#sec-fw-public-revenue)); for 2007 the foodstuffs figure is nevertheless the same in both, 200.4 million JD in the bulletin and 200.357 million JD in the budget law (@tbl-sub-goods).
+**Before 2009 the bulletin of the Ministry of Finance is the only source that splits the subsidy on goods into foodstuffs and oil.** Its table 4 gives the actual expenditure of 2003, 2006 and 2007, the preliminary actual of 2004 and 2005 and the budget of 2008 (@tbl-sub-mof-2003-2008). Goods subsidies rise from 88.7 million JD in 2003 to 600.1 million JD in 2005, of which 530.8 million JD for oil, fall to 292.1 million JD in 2006 and reach 506.4 million JD in 2007. Oil is the whole of the subsidy in 2003 and 2004 and the larger part until 2007; foodstuffs grow from 69.3 million JD in 2005 to 200.4 million JD in 2007. Table 4 details expenditure on a commitment basis, the basis of the budget laws, and gives a cash-basis figure only for total expenditure (see the [Framework volume](../framework/_framework.html#sec-fw-public-revenue)); for 2007 the foodstuffs figure is the same in both sources, 200.4 million JD in the bulletin and 200.357 million JD in the budget law (@tbl-sub-goods).
 
 | Year | Status of the figure | Goods subsidies<br>(million JD) | of which foodstuffs<br>(million JD) | of which oil<br>(million JD) |
 |---|---|---:|---:|---:|
 | 2003 | Actual | 88.7 | 0.0 | 88.7 |
-| 2004 | Actual | 262.4 | 0.0 | 262.4 |
-| 2005 | Actual | 600.1 | 69.3 | 530.8 |
+| 2004 | Preliminary actual | 262.4 | 0.0 | 262.4 |
+| 2005 | Preliminary actual | 600.1 | 69.3 | 530.8 |
 | 2006 | Actual | 292.1 | 78.1 | 214.0 |
 | 2007 | Actual | 506.4 | 200.4 | 306.0 |
 | 2008 | Budget | 535.0 | 375.0 | 160.0 |
 
 : Goods subsidies, foodstuffs and oil, central government, 2003-2008 (million JD) {#tbl-sub-mof-2003-2008}
 
-Source: Ministry of Finance, *General Government Finance Bulletin*, December 2008, table 4, “Budgetary central government expenditures (Cont.)”, p. 18, lines “Goods Subsidies” (« اعانات دعم السلع »), “Foods Subsidies” (« دعم المواد التموينية ») and “Oil Subsidies” (« دعم المحروقات »). Values transcribed from the bulletin for this table. The headers of the columns carry asterisks whose notes are not explained. From January to November 2008 the bulletin records 360.0 million JD of goods subsidies, of which 240.0 for foodstuffs and 120.0 for oil.
+Source: Ministry of Finance, *General Government Finance Bulletin*, December 2008, table 4, “Budgetary central government expenditures”, p. 16 of the printed bulletin (p. 18 of the PDF file), lines “Goods Subsidies” (« اعانات دعم السلع »), “Foods Subsidies” (« دعم المواد التموينية ») and “Oil Subsidies” (« دعم المحروقات »). Values transcribed from the bulletin for this table. According to the notes of the table, the figures for 2004 and 2005 include supplementary budgets not yet approved by Parliament, the figure for 2007 includes the first and second supplementary budgets, and the budget for 2008 includes the supplementary budgets of 31 July and 16 September 2008. From January to November 2008 the bulletin records 360.0 million JD of goods subsidies, of which 240.0 for foodstuffs and 120.0 for oil.
 
 <!-- TODO (donnees) nouvelle série relevée jo-mof-subv-denrees-2003-2008 / jo-mof-subv-petrole-2003-2008 (catalog.yml, data/releves/) ; relire les en-têtes de colonnes à l'image -->
 
@@ -228,7 +243,7 @@ Source: Ministry of Finance, *General Government Finance Bulletin*, December 200
 |---|---:|---:|---|
 | 2018 (p. 18) | 20.0 | 131.3 | 2016 |
 | 2020 (p. 25) | 0.0 | 55.7 | 2018 |
-| 2021 (p. 27) | 55.0 | | 2019 |
+| 2021 (p. 27) | 55.0 | 0.0 | 2019 |
 | 2022 (p. 28) | 60.0 | 0.0 | 2020 |
 | 2023 (p. 28) | 277.0 | 55.0 | 2021 |
 | 2024 (p. 28) | 288.5 | 60.0 | 2022 |
@@ -237,15 +252,15 @@ Source: Ministry of Finance, *General Government Finance Bulletin*, December 200
 
 : Article 253, subsidies in support of goods, in the economic classification of the budget laws for 2018 to 2026 (million JD) {#tbl-sub-article-253}
 
-Source: general budget laws for 2018 to 2026, economic classification of current expenditure, group 25, article 253 « إعانات لدعم السلع », at the pages given; values transcribed from the laws for this table. The actual of 2019 for article 253 is not recorded. In the law for 2018, the budget for 2017 is 177.5 million JD and its re-estimate 135.0 million JD. The actual of 2018, 55.7 million JD, equals the fodder heading of table 6 for that year. The estimates for 2018 to 2020 do not include the cash support of articles 255 and 256 (@sec-sub-bread-programme).
+Source: general budget laws for 2018 to 2026, economic classification of current expenditure, group 25, article 253 « إعانات لدعم السلع », at the pages given; values transcribed from the laws for this table. For 2019 the law for 2021 prints an actual of zero for article 253; the cash support of that year is paid under article 256 (@sec-sub-bread-programme). In the law for 2018, the budget for 2017 is 177.5 million JD and its re-estimate 135.0 million JD. The actual of 2018, 55.7 million JD, equals the fodder heading of table 6 for that year. The estimates for 2018 to 2020 do not include the cash support of articles 255 and 256 (@sec-sub-bread-programme).
 
 <!-- TODO (donnees) nouvelle série jo-budget-art-253 (réalisé de la classification économique, colonne N−2) ; numéro du tableau à confirmer ; mettre à jour la caveat de jo-budget-subv-produits dans catalog.yml -->
 
 ### Monthly payments in the Ministry of Finance bulletin, 2025-2026 {#sec-sub-cost-monthly-2026}
 
-**The subsidy on goods is paid in lumps.** The bulletin of the Ministry of Finance for October 2026 records, under “Goods Subsidies, of which: Strategic food Subsidies”, 99.9 million JD paid from January to September 2026, against 79.0 million JD in the same months of 2025 (table 29, p. 41). The bulletin does not name the body to which the subsidy is paid.
+**The subsidy on goods is paid in lumps.** The bulletin of the Ministry of Finance for October 2026 records, under “Goods Subsidies, of which: Strategic food Subsidies”, 99.9 million JD paid from January to September 2026, against 79.0 million JD in the same months of 2025 (table 29, p. 41). The 2026 amount came in four payments: 10.0 million JD in April, 10.0 in May, 50.0 in June and 29.9 in September, with nothing in the other months. In 2025 the last quarter added 70.0 million JD in November and 93.0 in December, for 242.0 million JD in the year; the budget for 2026 is 251.0 million JD. The bulletin does not name the body to which the subsidy is paid.
 
-<!-- TODO (donnees) nouvelle série mensuelle mof-subv-produits-mensuel (bulletin, tableau 29) ; relire la ligne mensuelle : 10,0 + 50,0 + 29,9 ≠ 99,9, et colonnes nov.-déc. 2025 à situer -->
+<!-- TODO (donnees) nouvelle série mensuelle mof-subv-produits-mensuel (bulletin, tableau 29 ; ligne relue à l'image le 2026-12-11) -->
 
 ### The IMF fiscal tables, 2011-2016 {#sec-sub-cost-imf}
 
