@@ -42,6 +42,16 @@ chapter 114. A failed control is printed and the script exits with code 1.
 Subsidy and transfer lines of table 6 (SUBVENTIONS): one series per printed label, non-zero
 actuals only, never linked across a change of label (breaks in catalog.yml).
 
+Article 253 « إعانات لدعم السلع » (subsidies in support of goods, group 25 « الإعانات »): read in the
+table « خلاصة التصنيف الاقتصادي للنفقات الجارية » (summary of the economic classification of current
+expenditure, table 15 or so; found by its title, never by its number or page) of the laws 2018-2026,
+column « فعلي » (actual, year N-2), printed zeros kept (2019-2020: the support was paid under
+article 256). Controls, all six columns: each group total « المجموع » = sum of its articles; grand
+total = sum of the group totals; actual of article 253 = the table-6 line of the same law that
+carries it (``CONTROLE_253``). The law of 2019 does not print the line 253 (nor 255) although its
+group-25 total includes them: no value for 2017; the residual is checked, column by column,
+against the table-6 lines listed in ``EXCEPTION_GROUPE_25``.
+
 Break: the actual of 2018 (law of 2020) excludes the 29 public units moved into the general
 budget in 2019 (note of the law of 2020): the series are not linked across 2018-2019.
 
@@ -98,12 +108,26 @@ SUBVENTIONS = {
     "jo-budget-soutien-unites": "دعم الوحدات الحكومية",
     "jo-budget-naf-aide-recurrente": "المعونة النقدية المتكررة",
 }
+# Article 253 of the economic classification of current expenditure (laws 2018-2026).
+ARTICLE_253 = "إعانات لدعم السلع"
+LOIS_253 = range(2018, 2027)
+# Cross-control: actual of article 253 (year) = this table-6 line of the same law.
+CONTROLE_253 = {2016: "دعم المواد التموينية", 2018: "دعم الأعلاف",
+                2021: "دعم القمح والأعلاف", 2022: "دعم القمح والأعلاف",
+                2023: "دعم السلع", 2024: "دعم السلع"}
+# Laws whose economic classification omits articles of group 25 while the group total includes
+# them: the residual (total - printed articles) must equal, in each column, the sum of these
+# table-6 lines (law 2019: articles 253 and 255 not printed; page checked on the image).
+EXCEPTION_GROUPE_25 = {2019: ("دعم المواد التموينية", "شبكة الامان الاجتماعي/الدعم النقدي لمستحقيه",
+                              "دعم الأعلاف")}
 # Chapters of table 7 kept as series (the others enter the control of the total only).
 CHAPITRES = {"111": "jo-budget-impots-revenu", "114": "jo-budget-impots-biens-services"}
 
 _NOMBRE = re.compile(r"(?<![\d,.])(\d{1,3}(?:,\d{3})+|\d+)(-?)(?![\d,]|[\u0600-\u06FF])")
 _CHAPITRE = re.compile(r"(?<!\d)(11\d)(?=\s*[\u0600-\u06FF])")
 _SOUS_LIGNE_1141 = re.compile(r"(?<!\d)00([1-4])\s*ضريبة المبيعات")
+_ARTICLE = re.compile(r"(?<![\d,])([23]\d\d)(?=\s*[\u0600-\u06FF])")
+_MILLIERS = re.compile(r"ا?ل?[اأ]?ل?ف\s*دينار|بالالف|بااللف|بالألف")
 
 
 def cle(s: str) -> str:
@@ -160,12 +184,17 @@ class Loi:
 
     def ligne_t6(self, libelle: str) -> int | None:
         """Actual value (last number, 6 numbers required) of the table-6 line with that label."""
+        ns = self.ligne_t6_colonnes(libelle)
+        return None if ns is None else ns[-1]
+
+    def ligne_t6_colonnes(self, libelle: str) -> list[int] | None:
+        """The 6 numbers (estimates ... actual) of the table-6 line with that label."""
         k = cle(libelle)
         for ln in self.t6:
             if cle(etiquette(ln)) == k:
                 ns = nombres(ln)
                 if len(ns) == 6:
-                    return ns[-1]
+                    return ns
                 raise ValueError(f"loi {self.annee}, tableau 6, « {libelle} » : "
                                  f"{len(ns)} nombres au lieu de 6")
         return None
@@ -207,6 +236,115 @@ class Loi:
                 if len(ns) == 6:
                     out[m.group(1)] = ns[-1]
         return out
+
+
+def pages(pdf: Path) -> list[list[str]]:
+    """The lines of each page (pdftotext -layout, page breaks kept)."""
+    t = subprocess.run(["pdftotext", "-layout", str(pdf), "-"], capture_output=True, text=True,
+                       check=True).stdout
+    t = re.sub("[\u200e\u200f\u202a-\u202e]", "", unicodedata.normalize("NFKC", t))
+    return [p.translate(str.maketrans("یکھ", "يكه")).splitlines() for p in t.split("\f")]
+
+
+class ClassificationEconomique:
+    """Table « خلاصة التصنيف الاقتصادي للنفقات الجارية » of one law: articles, group totals and
+    grand total (6 columns each: 3 estimates, re-estimate N-1, budget N-1, actual N-2)."""
+
+    TITRE = "خلاصة التصنيف الاقتصادي للنفقات الجارية"
+
+    def __init__(self, annee: int, pdf: Path):
+        self.annee = annee
+        toutes = pages(pdf)
+        k = cle(self.TITRE + " للسنوات")    # not « ... للوحدات الحكومية » (government units)
+        trouvees = [i for i, p in enumerate(toutes) if k in cle(" ".join(p[:8]))]
+        if len(trouvees) != 1:
+            raise ValueError(f"loi {annee} : classification économique, pages {trouvees}")
+        self.page_pdf = trouvees[0] + 1
+        lignes = toutes[trouvees[0]]
+        tete = " ".join(lignes[:8])
+        self.milliers = bool(_MILLIERS.search(tete))
+        m = re.search(r"جدول رقم\D*(\d+)", tete)
+        self.tableau = m.group(1) if m else "?"
+        bas = [ln.strip() for ln in lignes if ln.strip()]
+        self.page_imprimee = int(bas[-1]) if bas and bas[-1].isdigit() else None
+        self.articles: dict[str, list[int]] = {}
+        self.groupes: dict[str, list[int]] = {}
+        self.total: list[int] | None = None
+        groupe = None
+        for i, ln in enumerate(lignes):
+            m = _ARTICLE.search(ln)    # codes (article, group) follow the numbers in the line
+            ns = nombres(ln[:m.start()] if m else ln)
+            if len(ns) != 6:
+                continue
+            lib = cle(etiquette(ln))
+            if m:
+                self.articles[m.group(1)] = ns
+                groupe = m.group(1)[:2]
+            elif lib == cle("المجموع") and groupe:
+                self.groupes[groupe] = ns
+            else:
+                suivante = next((cle(x) for x in lignes[i + 1:] if x.strip()), "")
+                if cle("المجموع الكلي") in (lib or suivante):
+                    self.total = ns
+
+    def controles(self, erreurs: list[str], residus: dict[str, list[int]]) -> None:
+        """Group totals and grand total, all columns; residuals of the groups kept in `residus`."""
+        n = f"loi {self.annee}, classification économique"
+        for g, tot in self.groupes.items():
+            membres = [v for a, v in self.articles.items() if a[:2] == g]
+            residus[g] = [t - sum(c) for t, c in zip(tot, zip(*membres))] + [len(membres) + 1]
+        if self.total is None:
+            erreurs.append(f"{n} : total général introuvable")
+        else:
+            for j, t in enumerate(self.total):
+                controle(f"{n} : total général = groupes (colonne {j + 1})", t,
+                         [v[j] for v in self.groupes.values()], erreurs)
+        orphelins = {a[:2] for a in self.articles} - set(self.groupes)
+        if orphelins:
+            erreurs.append(f"{n} : groupes sans ligne « المجموع » : {sorted(orphelins)}")
+
+
+def article_253(lois: dict[int, Loi], corpus: Path, erreurs: list[str],
+                infos: list[str]) -> list[dict]:
+    lignes = []
+    for annee in LOIS_253:
+        loi = lois[annee]
+        ce = ClassificationEconomique(annee, pdf_tableaux(corpus, annee))
+        n = f"loi {annee}, classification économique (p. {ce.page_imprimee})"
+        if ce.milliers != loi.milliers:
+            erreurs.append(f"{n} : unité différente de celle du tableau 6")
+        residus: dict[str, list[int]] = {}
+        ce.controles(erreurs, residus)
+        for g, r in residus.items():
+            r, tol = r[:-1], r[-1]
+            if g == "25" and annee in EXCEPTION_GROUPE_25:
+                attendu = [sum(c) for c in zip(*(loi.ligne_t6_colonnes(lib) or [0] * 6
+                                                for lib in EXCEPTION_GROUPE_25[annee]))]
+                if any(abs(x - y) > tol + 3 for x, y in zip(r, attendu)):
+                    erreurs.append(f"{n} : résidu du groupe 25 {r}, tableau 6 {attendu}")
+                else:
+                    infos.append(f"{n} : articles 253/255 non imprimés ; résidu du groupe 25 "
+                                 f"{r} = tableau 6 (exception expliquée)")
+            elif any(abs(x) > tol for x in r):
+                erreurs.append(f"{n} : groupe {g}, total - articles = {r}")
+        v = ce.articles.get("253")
+        if v is None:
+            if annee not in EXCEPTION_GROUPE_25:
+                erreurs.append(f"{n} : article 253 introuvable")
+            continue
+        reel = v[-1]
+        if annee - 2 in CONTROLE_253:
+            lib = CONTROLE_253[annee - 2]
+            t6 = loi.ligne_t6(lib)
+            if t6 is None or abs(t6 - reel) > 1:
+                erreurs.append(f"{n} : article 253 = {reel}, tableau 6 « {lib} » = {t6}")
+        page = (f"p. {ce.page_imprimee} (PDF p. {ce.page_pdf})" if ce.page_imprimee
+                else f"PDF p. {ce.page_pdf} (no printed page number in the text layer)")
+        lignes.append({"periode": annee - 2, "valeur": round(loi.en_millions(reel), 6),
+                       "source": (f"Budget law {annee}, table {ce.tableau} « {ce.TITRE} », "
+                                  f"{page}, article 253 "
+                                  f"« {ARTICLE_253} », column “actual” ({annee - 2})")})
+    return lignes
 
 
 def source_loi(loi: Loi, tableau: str) -> str:
@@ -336,8 +474,9 @@ def main(argv: list[str] | None = None) -> int:
     series: dict[str, list[dict]] = {}
     erreurs: list[str] = []
     infos: list[str] = []
+    lois: dict[int, Loi] = {}
     for annee in sorted(LOIS):
-        loi = Loi(annee, pdf_tableaux(a.corpus, annee))
+        loi = lois[annee] = Loi(annee, pdf_tableaux(a.corpus, annee))
         v = {sid: loi.ligne_t6(lib) for sid, lib in TABLEAU_6.items()}
         manque = [s for s, x in v.items() if x is None]
         if manque:
@@ -401,6 +540,7 @@ def main(argv: list[str] | None = None) -> int:
                     {"periode": annee - 2, "valeur": round(loi.en_millions(ch[code]), 6),
                      "source": source_loi(loi, f"table 7, chapter {code}")})
 
+    series["jo-budget-art-253"] = article_253(lois, a.corpus, erreurs, infos)
     an = annuaire(a.corpus)
     px = pxweb(a.corpus)
     src = "Statistical Yearbook of Jordan 2025, table 23.1 (p. 284)"
