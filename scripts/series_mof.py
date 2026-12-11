@@ -156,8 +156,8 @@ def main(argv: list[str] | None = None) -> int:
         return 1
     src = (f"Ministry of Finance, General Government Finance Bulletin, October 2026, table 29, "
            f"line « Goods Subsidies, of which: » (« اعانات دعم السلع »), PDF p. {page} "
-           f"(double printed page 36-37), column {{}}")
-    cache.ecrire(SERIE, [{"periode": c, "valeur": g[c], "source": src.format(c)} for c in mois],
+           f"(double printed page 36-37), monthly columns")
+    cache.ecrire(SERIE, [{"periode": c, "valeur": g[c], "source": src} for c in mois],
                  a.sortie)
     for i in infos:
         print(f"  ℹ {i}")

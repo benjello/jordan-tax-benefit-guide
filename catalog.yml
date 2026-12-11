@@ -178,6 +178,34 @@
     - "La sous-ligne « of which: Strategic food Subsidies » (« دعم السلع الغذائية الاستراتيجية ») égale la ligne sur les treize mois ; elle en diffère pour le réalisé 2022 (0,0 contre 60,0)."
     - "Contrôles (scripts/series_mof.py) : janv.-sept. 2026 = somme des mois (99,9) ; janv.-sept. 2025 + oct.-déc. 2025 = réalisé 2025 (242,0) ; « Subsidies » = ses quatre sous-lignes ; réalisés annuels 2022-2024 = jo-budget-art-253 (60,0 ; 157,0 ; 217,6)."
     - "Paiements de trésorerie mensuels, non comparables terme à terme aux réalisés des lois de budget avant clôture de l'exercice ; seul le bulletin d'octobre 2026 est au corpus."
+- id: mof-subv-produits-2003-2007
+  titre: "Goods subsidies, Goods Subsidies (اعانات دعم السلع), Ministry of Finance bulletin, 2003-2007"
+  unite: millions de JD courants
+  frequence: A
+  sources:
+    - nom: "Ministry of Finance, General Government Finance Bulletin, December 2008, table 4 « Budgetary central government expenditures », line « Goods Subsidies »"
+      url: https://www.mof.gov.jo
+  caveats:
+    - "Réalisés 2003, 2006, 2007 ; réalisés préliminaires 2004-2005 (avec lois de finances rectificatives non encore approuvées) ; 2007 avec les deux rectificatives. Budget 2008 (535,0) non écrit : ce n'est pas un réalisé. Base des engagements (lois de budget)."
+    - "Contrôle (scripts/series_mof_2008.py) : denrées + pétrole = produits, 2003-2008. Seul le bulletin de décembre 2008 est au corpus ; les bulletins de décembre antérieurs permettraient de remonter avant 2003."
+- id: mof-subv-denrees-2003-2007
+  titre: "Foodstuffs subsidies, Foods Subsidies (دعم المواد التموينية), Ministry of Finance bulletin, 2003-2007"
+  unite: millions de JD courants
+  frequence: A
+  sources:
+    - nom: "Ministry of Finance, General Government Finance Bulletin, December 2008, table 4, line « Foods Subsidies »"
+      url: https://www.mof.gov.jo
+  caveats:
+    - "Sous-ligne de mof-subv-produits-2003-2007 ; zéros imprimés 2003-2004 conservés ; 2007 (200,4) = jo-budget denrées 2007 (200,357) à l'arrondi. Budget 2008 imprimé « 375 » sans décimale, non écrit."
+- id: mof-subv-petrole-2003-2007
+  titre: "Oil subsidies, Oil Subsidies (دعم المحروقات), Ministry of Finance bulletin, 2003-2007"
+  unite: millions de JD courants
+  frequence: A
+  sources:
+    - nom: "Ministry of Finance, General Government Finance Bulletin, December 2008, table 4, line « Oil Subsidies »"
+      url: https://www.mof.gov.jo
+  caveats:
+    - "Sous-ligne de mof-subv-produits-2003-2007 (toute la subvention en 2003-2004). Budget 2008 (160,0) non écrit."
 - id: jo-budget-soutien-institutions
   titre: Support to government institutions, دعم المؤسسات الحكومية (actual)
   unite: millions de JD courants

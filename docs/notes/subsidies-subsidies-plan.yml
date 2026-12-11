@@ -74,7 +74,6 @@ sections:
         the chapter with its @sec- references.
     todo:
       - "(donnees) part de l'article 253 dans les dépenses générales 2024 (217,6 / 11 537,5 M JD) et en % du PIB base 2023 : calcul par le module du dépôt, à écrire après relecture"
-      - "(figures) frise des cinq tournants (1988-89, 1996, 2008, 2012, 2018) et des intitulés budgétaires, 1988-2026"
       - "(socle) liens des dates vers les lignes du registre (#r-<id>, r. 18a) : socle-engendrer n'écrit pas encore les ancres"
 
   - id: open-food-subsidies
@@ -450,8 +449,7 @@ sections:
               summed. The fuel compensation of 2012 is printed apart from the combined heading
               of foodstuffs and fuels; whether they overlap is not established. From 2019 the
               general budget includes 29 public units that the actual of 2018 leaves out.
-        todo:
-          - "(donnees) montants en JD de 2025 et parts (dépenses générales, PIB base 2023) des intitulés, 2008-2024 : tableau ou figure à faire (module scripts/constant_dinars.py) ; figure multi-séries sans raccord non prise en charge par le bloc serie"
+        # figure fig-sub-goods-headings : site/en/subsidies/figures/goods_headings.py (cellule Python du chapitre)
       - id: cost-mof-2003-2008
         titre: "Foodstuffs and oil in the Ministry of Finance bulletin, 2003-2008"
         etablit: >-
@@ -462,8 +460,25 @@ sections:
             Table from the bulletin of December 2008, table 4 (cash basis of the bulletin, said),
             2003-2007 actual and 2008 budget; the 2007 food figure matches the budget-law series
             (200.4 / 200.357). Column headers carry unexplained asterisks: TODO until re-read.
-        todo:
-          - "(donnees) nouvelle série relevée jo-mof-subv-denrees-2003-2008 / jo-mof-subv-petrole-2003-2008 (catalog.yml, data/releves/) ; relire les en-têtes de colonnes à l'image"
+        blocs:
+          - type: tableau_series
+            label: tbl-sub-mof-2003-2008
+            legende: >-
+              Goods subsidies, foodstuffs and oil, central government, 2003-2007
+            unite: million JD
+            series:
+              - {serie: mof-subv-produits-2003-2007, libelle: Goods subsidies}
+              - {serie: mof-subv-denrees-2003-2007, libelle: of which foodstuffs}
+              - {serie: mof-subv-petrole-2003-2007, libelle: of which oil}
+            note: >-
+              Actual for 2003, 2006 and 2007; preliminary actual for 2004 and 2005. According to
+              the notes of table 4, the figures for 2004 and 2005 include supplementary budgets not
+              yet approved by Parliament, and the figure for 2007 includes the first and second
+              supplementary budgets. The budget for 2008, not an outcome, is not in the table: 535.0
+              million JD of goods subsidies, of which 375 for foodstuffs and 160.0 for oil,
+              including the supplementary budgets of 31 July and 16 September 2008. From January
+              to November 2008 the bulletin records 360.0 million JD of goods subsidies, of which
+              240.0 for foodstuffs and 120.0 for oil.
       - id: cost-article-253
         titre: "Article 253 in the economic classification of the budget laws, 2015-2026"
         etablit: >-
@@ -498,10 +513,22 @@ sections:
           79.0 in the same months of 2025; payments by lumps.
         prose:
           - >-
-            Totals only until the monthly row is re-read (the months printed do not add up to
-            the January-September total in the note); the payee is not named.
-        todo:
-          - "(donnees) nouvelle série mensuelle mof-subv-produits-mensuel (bulletin, tableau 29) ; relire la ligne mensuelle : 10,0 + 50,0 + 29,9 ≠ 99,9, et colonnes nov.-déc. 2025 à situer"
+            Monthly row re-read at the image (2026-12-11): 10.0 + 10.0 + 50.0 + 29.9 = 99.9 for
+            January-September 2026; November and December 2025 = 70.0 and 93.0. The payee is not
+            named.
+        blocs:
+          - type: tableau_series
+            label: tbl-sub-monthly-2026
+            legende: >-
+              Goods subsidies, of which strategic food subsidies, paid by month, September 2025 to
+              September 2026
+            unite: million JD
+            series:
+              - {serie: mof-subv-produits-mensuel, libelle: Goods subsidies paid}
+            note: >-
+              Monthly columns of table 29 of the bulletin for October 2026 (thirteen months, from
+              September 2025). Cash payments recorded by the Ministry of Finance, not the
+              budget appropriation.
       - id: cost-imf
         titre: "The IMF fiscal tables, 2011-2016"
         etablit: >-

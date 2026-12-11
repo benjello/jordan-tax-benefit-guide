@@ -160,7 +160,8 @@
   },
   "container-title": "الجريدة الرسمية",
   "page": "6530-",
-  "note": "numéro et date du JO non lus sur la page ; fichier gbd-loi-budget-2009-articles-ar.pdf ; statut annonce"
+  "note": "numéro et date du JO non lus sur la page ; fichier gbd-loi-budget-2009-articles-ar.pdf ; statut annonce",
+  "title-short": "General Budget Law 2009"
  },
  {
   "id": "jo-budget-speech-2013",
@@ -253,5 +254,349 @@
    ]
   },
   "note": "mop-ect-rsa-additional-financing-ar-2021.pdf p. 28"
+ },
+ {
+  "id": "jo-budget-law-2014",
+  "type": "legislation",
+  "title": "قانون رقم (5) لسنة 2014 — قانون الموازنة العامة للسنة المالية 2014",
+  "authority": "المملكة الأردنية الهاشمية",
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "container-title": "الجريدة الرسمية",
+  "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2014/ar/1.pdf",
+  "note": "numéro de la loi lu sur la 1re page du fichier gbd-loi-budget-2014-articles-ar.pdf (image, 2026-12-11) ; numéro, date et page du JO non lus : statut annonce ; tableaux (pages citées) : gbd-loi-budget-2014-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2014/ar/2.pdf",
+  "title-short": "General Budget Law 2014"
+ },
+ {
+  "id": "jo-budget-law-2017",
+  "type": "legislation",
+  "title": "قانون رقم (2) لسنة 2017 — قانون الموازنة العامة للسنة المالية 2017",
+  "authority": "المملكة الأردنية الهاشمية",
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "container-title": "الجريدة الرسمية",
+  "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2017/ar/1.pdf",
+  "note": "numéro de la loi lu sur la 1re page du fichier gbd-loi-budget-2017-articles-ar.pdf (image, 2026-12-11) ; numéro, date et page du JO non lus : statut annonce ; tableaux (pages citées) : gbd-loi-budget-2017-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2017/ar/2.pdf",
+  "title-short": "General Budget Law 2017"
+ },
+ {
+  "id": "jo-budget-law-2018",
+  "type": "legislation",
+  "title": "قانون رقم (1) لسنة 2018 — قانون الموازنة العامة للسنة المالية 2018",
+  "authority": "المملكة الأردنية الهاشمية",
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "container-title": "الجريدة الرسمية",
+  "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2018/ar/1.pdf",
+  "note": "numéro de la loi lu sur la 1re page du fichier gbd-loi-budget-2018-articles-ar.pdf (image, 2026-12-11) ; numéro, date et page du JO non lus : statut annonce ; tableaux (pages citées) : gbd-loi-budget-2018-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2018/ar/2.pdf",
+  "title-short": "General Budget Law 2018"
+ },
+ {
+  "id": "jo-budget-law-2020",
+  "type": "legislation",
+  "title": "قانون رقم (4) لسنة 2020 — قانون الموازنة العامة للسنة المالية 2020",
+  "authority": "المملكة الأردنية الهاشمية",
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "الجريدة الرسمية",
+  "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2020/ar/1.pdf",
+  "note": "numéro de la loi lu sur la 1re page du fichier gbd-loi-budget-2020-articles-ar.pdf (image, 2026-12-11) ; numéro, date et page du JO non lus : statut annonce ; tableaux (pages citées) : gbd-loi-budget-2020-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2020/ar/2.pdf",
+  "title-short": "General Budget Law 2020"
+ },
+ {
+  "id": "jo-budget-law-2021",
+  "type": "legislation",
+  "title": "قانون رقم (5) لسنة 2021 — قانون الموازنة العامة للسنة المالية 2021",
+  "authority": "المملكة الأردنية الهاشمية",
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "الجريدة الرسمية",
+  "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2021/ar/1.pdf",
+  "note": "numéro de la loi lu sur la 1re page du fichier gbd-loi-budget-2021-articles-ar.pdf (image, 2026-12-11) ; numéro, date et page du JO non lus : statut annonce ; tableaux (pages citées) : gbd-loi-budget-2021-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2021/ar/2.pdf",
+  "title-short": "General Budget Law 2021"
+ },
+ {
+  "id": "jo-budget-law-2022",
+  "type": "legislation",
+  "title": "قانون رقم (2) لسنة 2022 — قانون الموازنة العامة للسنة المالية 2022",
+  "authority": "المملكة الأردنية الهاشمية",
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "container-title": "الجريدة الرسمية",
+  "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2022/ar/1.pdf",
+  "note": "numéro de la loi lu sur la 1re page du fichier gbd-loi-budget-2022-articles-ar.pdf (couche texte) ; numéro, date et page du JO non lus : statut annonce ; tableaux (pages citées) : gbd-loi-budget-2022-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2022/ar/2.pdf",
+  "title-short": "General Budget Law 2022"
+ },
+ {
+  "id": "jo-budget-law-2023",
+  "type": "legislation",
+  "title": "قانون رقم (3) لسنة 2023 — قانون الموازنة العامة للسنة المالية 2023",
+  "authority": "المملكة الأردنية الهاشمية",
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "الجريدة الرسمية",
+  "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2023/ar/1.pdf",
+  "note": "numéro de la loi lu sur la 1re page du fichier gbd-loi-budget-2023-articles-ar.pdf (image, 2026-12-11) ; numéro, date et page du JO non lus : statut annonce ; tableaux (pages citées) : gbd-loi-budget-2023-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2023/ar/2.pdf",
+  "title-short": "General Budget Law 2023"
+ },
+ {
+  "id": "jo-budget-law-2024",
+  "type": "legislation",
+  "title": "قانون رقم (1) لسنة 2024 — قانون الموازنة العامة للسنة المالية 2024",
+  "authority": "المملكة الأردنية الهاشمية",
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": "الجريدة الرسمية",
+  "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2024/ar/1.pdf",
+  "note": "numéro de la loi lu sur la 1re page du fichier gbd-loi-budget-2024-articles-ar.pdf (image, 2026-12-11) ; numéro, date et page du JO non lus : statut annonce ; tableaux (pages citées) : gbd-loi-budget-2024-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2024/ar/2.pdf",
+  "title-short": "General Budget Law 2024"
+ },
+ {
+  "id": "jo-budget-law-2025",
+  "type": "legislation",
+  "title": "قانون رقم (1) لسنة 2025 — قانون الموازنة العامة للسنة المالية 2025",
+  "authority": "المملكة الأردنية الهاشمية",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "container-title": "الجريدة الرسمية",
+  "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2025/ar/1.pdf",
+  "note": "numéro de la loi lu sur la 1re page du fichier gbd-loi-budget-2025-articles-ar.pdf (image, 2026-12-11) ; numéro, date et page du JO non lus : statut annonce ; tableaux (pages citées) : gbd-loi-budget-2025-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2025/ar/2.pdf",
+  "title-short": "General Budget Law 2025"
+ },
+ {
+  "id": "jo-budget-law-2026",
+  "type": "legislation",
+  "title": "قانون رقم (16) لسنة 2025 — قانون الموازنة العامة للسنة المالية 2026",
+  "authority": "المملكة الأردنية الهاشمية",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "container-title": "الجريدة الرسمية",
+  "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2026/ar/1.pdf",
+  "note": "numéro de la loi lu sur la 1re page du fichier gbd-loi-budget-2026-articles-ar.pdf (couche texte) ; numéro, date et page du JO non lus : statut annonce ; tableaux (pages citées) : gbd-loi-budget-2026-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2026/ar/2.pdf",
+  "title-short": "General Budget Law 2026"
+ },
+ {
+  "id": "jo-gst-law-6-1994",
+  "type": "legislation",
+  "title": "قانون الضريبة العامة على المبيعات رقم (6) لسنة 1994",
+  "title-short": "General Sales Tax Law 6/1994",
+  "authority": "المملكة الأردنية الهاشمية",
+  "issued": {
+   "date-parts": [
+    [
+     1994,
+     5,
+     31
+    ]
+   ]
+  },
+  "container-title": "الجريدة الرسمية",
+  "number": "3970",
+  "page": "1037",
+  "note": "JO n° 3970, p. 1037, 31 mai 1994 (dispositifs/sales-tax.yml, étape loi-1994, statut verifie) ; traduction anglaise non officielle de l'ISTD : istd-gst-loi-6-1994-en.pdf ; tableaux modifiés : istd-gst-tableaux-modifies-ar.pdf"
+ },
+ {
+  "id": "jo-naf-law-36-1986",
+  "type": "legislation",
+  "title": "قانون صندوق المعونة الوطنية رقم (36) لسنة 1986",
+  "title-short": "National Aid Fund Law 36/1986",
+  "authority": "المملكة الأردنية الهاشمية",
+  "issued": {
+   "date-parts": [
+    [
+     1986
+    ]
+   ]
+  },
+  "container-title": "الجريدة الرسمية",
+  "note": "numéro, date et page du JO non lus : statut annonce ; copie FAOLEX (source secondaire) : faolex-loi-36-1986-nationale-aide-ar-en.pdf"
+ },
+ {
+  "id": "mof-mtff-2023",
+  "type": "report",
+  "title": "ملخص تقرير الإطار المالي متوسط المدى",
+  "title-short": "Medium-term fiscal framework 2023",
+  "author": [
+   {
+    "literal": "وزارة المالية، وحدة الاقتصاد والمالية الكلية"
+   }
+  ],
+  "publisher": "وزارة المالية",
+  "publisher-place": "عمّان",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     11
+    ]
+   ]
+  },
+  "URL": "https://www.mof.gov.jo/AR/List/تقرير_الإطار_المالي_متوسط_المدى",
+  "note": "novembre 2023 (page de titre ; fichier créé le 18 décembre 2023), 13 p. ; mof-cadre-budgetaire-moyen-terme-2023-ar.pdf"
+ },
+ {
+  "id": "mof-half-year-report-2017",
+  "type": "report",
+  "title": "موازنة الحكومة المركزية: التقرير النصف سنوي (2017)",
+  "title-short": "Half-year report 2017",
+  "author": [
+   {
+    "literal": "وزارة المالية"
+   }
+  ],
+  "publisher": "وزارة المالية",
+  "publisher-place": "عمّان",
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     9
+    ]
+   ]
+  },
+  "URL": "https://www.mof.gov.jo/Ar/List/التقرير_النصف_سنوي",
+  "note": "septembre 2017 (page de titre ; fichier créé le 31 octobre 2017), 18 p. ; mof-rapport-semestriel-2017-ar.pdf"
+ },
+ {
+  "id": "mof-half-year-report-2018",
+  "type": "report",
+  "title": "موازنة الحكومة المركزية: التقرير النصف سنوي (2018)",
+  "title-short": "Half-year report 2018",
+  "author": [
+   {
+    "literal": "وزارة المالية"
+   }
+  ],
+  "publisher": "وزارة المالية",
+  "publisher-place": "عمّان",
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     8
+    ]
+   ]
+  },
+  "URL": "https://www.mof.gov.jo/Ar/List/التقرير_النصف_سنوي",
+  "note": "page de titre non datée ; fichier créé le 22 août 2019, 27 p. ; mof-rapport-semestriel-2018-ar.pdf"
+ },
+ {
+  "id": "mof-half-year-report-2021",
+  "type": "report",
+  "title": "موازنة الحكومة المركزية: التقرير النصف سنوي (2021)",
+  "title-short": "Half-year report 2021",
+  "author": [
+   {
+    "literal": "وزارة المالية"
+   }
+  ],
+  "publisher": "وزارة المالية",
+  "publisher-place": "عمّان",
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     9
+    ]
+   ]
+  },
+  "URL": "https://www.mof.gov.jo/Ar/List/التقرير_النصف_سنوي",
+  "note": "page de titre non datée ; fichier créé le 23 septembre 2021, 30 p. ; mof-rapport-semestriel-2021-ar.pdf"
+ },
+ {
+  "id": "mof-half-year-report-2023",
+  "type": "report",
+  "title": "موازنة الحكومة المركزية: التقرير النصف سنوي (2023)",
+  "title-short": "Half-year report 2023",
+  "author": [
+   {
+    "literal": "وزارة المالية"
+   }
+  ],
+  "publisher": "وزارة المالية",
+  "publisher-place": "عمّان",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     10
+    ]
+   ]
+  },
+  "URL": "https://www.mof.gov.jo/Ar/List/التقرير_النصف_سنوي",
+  "note": "page de titre non datée ; fichier créé le 12 octobre 2023, 44 p. ; mof-rapport-semestriel-a-dater-0-ar.pdf"
+ },
+ {
+  "id": "mof-half-year-report-2026",
+  "type": "report",
+  "title": "موازنة الحكومة المركزية: التقرير النصف سنوي (2026)",
+  "title-short": "Half-year report 2026",
+  "author": [
+   {
+    "literal": "وزارة المالية"
+   }
+  ],
+  "publisher": "وزارة المالية",
+  "publisher-place": "عمّان",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     8
+    ]
+   ]
+  },
+  "URL": "https://www.mof.gov.jo/Ar/List/التقرير_النصف_سنوي",
+  "note": "page de titre non datée ; fichier créé le 20 août 2026, 21 p. ; mof-rapport-semestriel-a-dater-1-ar.pdf"
  }
 ]
