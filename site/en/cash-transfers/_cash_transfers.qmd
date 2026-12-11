@@ -140,7 +140,7 @@ The annual reports give the same four aids for earlier years (@tbl-ct-targeted-s
 
 Source: National Aid Fund, annual reports (pages of the PDF file): 2015, p. 26, 27 and 29; 2016, p. 26, 27 and 29; 2017, p. 23, 24, 26 and 29; 2018, p. 20-24 and 27; 2020, p. 26-29; 2021, p. 18-19; 2022, p. 26-30. The report for 2019 is not available. The report for 2018 gives other figures for 2017 (emergency aid 4,343 households, immediate aid 5,180, physical rehabilitation 723 persons). In 2021 the governorates of the emergency aid table do not add up to the printed total (4,978 households and 1,048,075 JD against 5,056 and 1,047,875). In 2018 the ceiling of the quarterly additional aid rose to 110 JD a quarter.
 
-Each December the Fund pays a winter aid to all households of the monthly financial aid and of the Unified Cash Transfer, and in 2022 the government added a fuel support paid to the same households for six months, from July 2022 to January 2023; both depend on the size of the household (@tbl-ct-winter).
+Each December the Fund pays a winter aid to all households of the monthly financial aid and of the Unified Cash Transfer, and in 2022 the government added a fuel support paid to the same households for six months, from July 2022 to January 2023; both depend on the size of the household (@tbl-ct-winter). The cash compensations that replaced the subsidies on fuel in 2012 and on bread in 2018 are described in the volume on price subsidies ([cash compensation for the removal of subsidies](../subsidies/_subsidies.html#sec-sub-cash-compensation)).
 
 | Household | Households | Winter aid<br>(JD a household) | Winter aid paid<br>(JD) | Fuel support<br>(JD a household) | Fuel support paid<br>(JD) |
 |---|---:|---:|---:|---:|---:|

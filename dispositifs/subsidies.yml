@@ -1,0 +1,259 @@
+# Dispositif « subventions aux prix » (Jordanie), créé le 2026-12-11 d'après le projet de
+# l'architecte (docs/notes/subsidies-dispositif-draft.yml).
+# Ce fichier ne porte AUCUN fait absent des notes docs/notes/subsidies-research-note.md et
+# subsidies-legal-note.md ; il corrige la proposition de la note juridique (pas de mois 2018,
+# pas de lois citées de mémoire, pas de montant par personne calculé pour le pain).
+# Régimes (filtre des blocs) : food, fuel, electricity — composantes, non populations.
+# Ruptures : seules 2012 et 2018 reposent sur un texte officiel lu (loi de budget, rubrique et
+# exposé des motifs). 1988-89, 1996 et février 2008 sont des ruptures CANDIDATES (récit du FMI,
+# texte jordanien non vu) : portee laissée vide jusqu'à lecture du texte.
+# Validé : uv run python -c "from socle import dispositif as d; d.charger('…')".
+
+id: subsidies
+titre: Price subsidies (foodstuffs, fuels, electricity)
+etapes:
+  # --- Denrées -------------------------------------------------------------------------------
+  - id: food-1988
+    regime: food
+    periode: 1988-1989
+    date_effet: "1988"
+    # rupture candidate (naissance des subventions alimentaires ouvertes) : texte non vu
+    nature: >
+      After the large devaluations of 1988-89 the authorities leave unchanged the domestic sale
+      prices of a range of staples despite higher import costs: open-ended subsidies on wheat,
+      barley, sorghum, rice, sugar, fresh meat, frozen chicken, olive oil and lentils.
+    statut: annonce
+    contexte: IMF Independent Evaluation Office (2005), annex 9 (non-national source).
+    textes:
+      - titre: Government decision (text not seen; reference forthcoming)
+      - titre: IMF Independent Evaluation Office, Evaluation of the IMF's support to Jordan, annex 9
+        article: pp. 61-62
+
+  - id: food-1990
+    regime: food
+    periode: late 1990
+    date_effet: "1990"
+    portee: etape
+    nature: >
+      Rationing of sugar, rice and milk powder is introduced to contain the cost and regressivity
+      of the food subsidies.
+    statut: annonce
+    textes:
+      - titre: IMF Independent Evaluation Office, Evaluation of the IMF's support to Jordan, annex 9
+        article: pp. 61-62
+
+  - id: food-1994
+    regime: food
+    periode: "1994"
+    date_effet: "1994"
+    portee: etape
+    nature: Means tests are introduced for the food subsidies.
+    statut: annonce
+    textes:
+      - titre: IMF Independent Evaluation Office, Evaluation of the IMF's support to Jordan, annex 9
+        article: pp. 61-62
+
+  - id: food-1996
+    regime: food
+    periode: "1996"
+    date_effet: "1996"
+    # rupture candidate (nouvel instrument, nouveau financeur : le Fonds national d'aide) : texte non vu
+    nature: >
+      Prices are raised to their economic cost and compensatory cash payments are made to the poor
+      through the National Aid Fund.
+    statut: annonce
+    textes:
+      - titre: Government decision (text not seen; reference forthcoming)
+      - titre: IMF Independent Evaluation Office, Evaluation of the IMF's support to Jordan, annex 9
+        article: pp. 61-62
+
+  - id: food-2018
+    regime: food
+    periode: 2018 onwards
+    date_effet: "2018"
+    portee: rupture
+    nature: >
+      The general budget law for 2018 cuts article 253 (subsidies on goods) to 20 million JD a
+      year in its estimates, against 177.5 million JD in the 2017 budget, and creates article 255
+      (social safety net / cash support to the eligible), 171 million JD a year. The decision on
+      bread prices is not seen.
+    statut: annonce
+    ce_que_cherche:
+      citation: شبكة الأمان الاجتماعي / الدعم النقدي لمستحقيه
+      texte: General budget law for 2018, rubric of article 255
+    avant: "article 253: 177.5 million JD (2017 budget)"
+    apres: "article 253: 20 million JD; article 255: 171 million JD (2018 estimates)"
+    textes:
+      - titre: General budget law for 2018, economic classification of expenditure
+        article: art. 253 and 255
+      - titre: Government decision on bread (text not seen; reference forthcoming)
+
+  - id: food-2020
+    regime: food
+    periode: "2020"
+    date_effet: "2020"
+    portee: etape
+    rupture_de: food-2018
+    nature: >
+      The government decides the third phase of the bread support programme through the National
+      Aid Fund (registration opened at the start of 2020, targeting system of the Fund, unified
+      national registry): 1,096,821 households and 4,369,469 persons, 102,213,072 JD paid
+      (period of payment not stated). The Ministry of Planning dates the launch of the programme
+      on the Fund's platform to 2019.
+    statut: verifie
+    textes:
+      - titre: National Aid Fund, annual report 2020
+        article: pp. 38-41 (printed)
+      - titre: Ministry of Planning and International Cooperation, Rapid Social Assessment (2021)
+        article: p. 28
+
+  - id: food-2021
+    regime: food
+    periode: 2021-2023
+    date_effet: "2021"
+    portee: ajustement
+    nature: >
+      Article 253 is headed « دعم القمح والأعلاف » (wheat and fodder subsidy) in the budget laws
+      2021-2023: 55 million JD estimated for 2021, 60 million JD for 2022.
+    statut: verifie
+    textes:
+      - titre: General budget laws for 2021 to 2023, economic classification of expenditure
+        article: art. 253
+
+  - id: food-2024
+    regime: food
+    periode: 2024 onwards
+    date_effet: "2024"
+    portee: ajustement
+    nature: >
+      Article 253 is headed « دعم السلع الغذائية الاستراتيجية » (strategic food subsidy) in the
+      budget law 2024, then « دعم السلع » (subsidy on goods) in the laws 2025 and 2026: actual
+      157.0 million JD in 2023 and 217.6 million JD in 2024; 251 million JD estimated for 2026.
+      Content of the line not recorded.
+    statut: verifie
+    textes:
+      - titre: General budget laws for 2024 to 2026, economic classification of expenditure
+        article: art. 253
+
+  # --- Carburants ----------------------------------------------------------------------------
+  - id: fuel-2005
+    regime: fuel
+    periode: 2005-2008
+    date_effet: "2005"
+    portee: etape
+    nature: Gradual phasing out of fuel price subsidies by stepped price adjustments.
+    statut: annonce
+    textes:
+      - titre: Government decisions (texts not seen; reference forthcoming)
+      - titre: IMF, Country Report 12/119
+        article: note 5, p. 11
+
+  - id: fuel-2008
+    regime: fuel
+    periode: February 2008
+    date_effet: "2008-02"
+    # rupture candidate (nouvel objectif : prix intérieurs alignés sur les prix internationaux) : texte non vu
+    nature: >
+      All domestic fuel prices except liquefied petroleum gas follow international prices under an
+      automatic fuel pricing mechanism with full pass-through.
+    statut: annonce
+    textes:
+      - titre: Government decision (text not seen; reference forthcoming)
+      - titre: IMF, Country Report 12/119
+        article: note 5, p. 11
+
+  - id: fuel-2011
+    regime: fuel
+    periode: January 2011
+    date_effet: "2011-01"
+    portee: etape
+    nature: >
+      Pass-through ceases; domestic fuel prices stay at the level of an international oil price
+      of about 100 dollars a barrel.
+    statut: annonce
+    textes:
+      - titre: Government decision (text not seen; reference forthcoming)
+      - titre: IMF, Country Report 12/119
+        article: note 5, p. 11
+
+  - id: fuel-2012
+    regime: fuel
+    periode: November 2012
+    date_effet: "2012-11-14"
+    portee: rupture
+    nature: >
+      The general fuel subsidy is removed on 14 November 2012: all products return to cost
+      recovery except liquefied petroleum gas, which keeps a small subsidy; a cash transfer
+      compensates families with an annual income below 10,000 JD. The budget carries a fuel
+      compensation line from 2012.
+    statut: annonce
+    ce_que_cherche:
+      citation: تقديم الدعم لمستحقيه من المواطنين بدلاً من تقديم الدعم للسلع
+      texte: Budget speech for 2013, p. 11
+    contexte: >
+      Stand-By Arrangement with the IMF approved on 3 August 2012; failed attempt to raise fuel
+      prices in September 2012 (IMF).
+    avant: "fuel prices frozen since January 2011"
+    apres: "prices at cost recovery except LPG; cash transfer to families below 10,000 JD a year"
+    textes:
+      - titre: Government decision (text not seen; reference forthcoming)
+      - titre: General budget law for 2014, table 6
+        article: line « تعويض دعم المحروقات »
+      - titre: IMF, Country Report 13/130
+        article: Box 2; MEFP ¶ 8-9
+
+  - id: fuel-2013
+    regime: fuel
+    periode: January 2013
+    date_effet: "2013-01-01"
+    portee: etape
+    rupture_de: fuel-2012
+    nature: The monthly fuel price adjustment suspended in early 2011 resumes on 1 January 2013.
+    statut: annonce
+    textes:
+      - titre: Government decision (text not seen; reference forthcoming)
+      - titre: IMF, Country Report 13/130
+        article: ¶ 9
+
+  - id: fuel-2015
+    regime: fuel
+    periode: "2015"
+    date_effet: "2015"
+    portee: etape
+    rupture_de: fuel-2012
+    nature: >
+      The fuel compensation line of the budget is zero from 2015 (actual 176.6 million JD in
+      2014). The text ending the transfer is not seen.
+    statut: verifie
+    textes:
+      - titre: General budget law for 2016, table 6
+        article: line « تعويض دعم المحروقات »
+
+  # --- Électricité (hors budget général) -----------------------------------------------------
+  - id: electricity-2015
+    regime: electricity
+    periode: "2015"
+    date_effet: "2015"
+    portee: ajustement
+    nature: >
+      The regulator appears in the budget of government units as the Energy and Minerals
+      Regulatory Commission (chapter 8180), succeeding the Electricity Sector Regulatory
+      Commission (chapter 8132, 2009-2014). The text creating it is not seen.
+    statut: verifie
+    textes:
+      - titre: Budget laws of government units for 2014 and 2015
+        article: p. 8
+
+  - id: electricity-2016
+    regime: electricity
+    periode: November 2016
+    date_effet: "2016-11"
+    portee: etape
+    nature: >
+      An electricity tariff adjustment mechanism is adopted, to be applied independently by the
+      Energy and Minerals Regulatory Commission (IMF end-of-mission statement).
+    statut: annonce
+    textes:
+      - titre: Tariff decision (text not seen; reference forthcoming)
+      - titre: IMF, end-of-mission statement, first review of the Extended Fund Facility
+        article: 14 November 2016

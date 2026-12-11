@@ -53,3 +53,14 @@ la capture Wayback de 4649 du 2016-08-21).
   JO 6043 ; instructions DNU 2023 (scannées) ; rapports annuels 2019 et postérieurs à 2022.
 - **Cadre** : décision officielle du salaire minimum (290 JD au 1/1/2025, presse seulement) ;
   détail des impôts 2000-2008 (bulletin mensuel CBJ derrière CAPTCHA) ; notes 5 et 7 du tableau 2.1.
+- **Subventions** (fiches proposées par la note documentaire du 2026-12-11, ancres `RECHERCHE`
+  du chapitre `site/en/subsidies/_subsidies.qmd`) :
+  - `JO-SUBV-001` : décision de 2018 sur le pain (texte, date, JO, prix avant et après, montant par
+    personne, critères des phases 1 et 2) ; sort du programme du pain après 2020. Requêtes de
+    l'index : `دعم الخبز`, `بدل دعم الخبز` (0), `الخبز`, `القمح`, `الأعلاف`, `الدعم النقدي`,
+    `المواد التموينية`, `الطحين` ; pm.gov.jo, lob.gov.jo, Jordan Times, imf.org injoignables ou
+    en 403 (couverture : corpus au 2026-12-11).
+  - `JO-SUBV-002` : comité de tarification des dérivés pétroliers (acte instituant, composition,
+    formule), ajustement mensuel de 2013 et son maintien, prix de la bouteille de GPL. Requêtes :
+    `لجنة تسعير` (0), `التسعير` (0), `أسطوانة` (0), `الغاز` (0), `المشتقات النفطية` ; memr.gov.jo
+    injoignable (couverture : corpus au 2026-12-11 ; seul le FMI décrit le mécanisme).

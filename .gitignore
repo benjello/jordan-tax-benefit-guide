@@ -30,6 +30,9 @@ site/.figcache/
 # artefacts à la racine de site/ (régénérés ; les volumes ont les leurs)
 /site/_glossaire.qmd
 /site/_glossaire.infobulles.html
+# annexe glossaire par volume (glossaire_annexe: par_volume), régénérée
+/site/en/*/_glossaire.qmd
+/site/en/*/_glossaire.infobulles.html
 /site/precis*.csl
 
 # configuration pi générée par socle-agents (propre à la machine)

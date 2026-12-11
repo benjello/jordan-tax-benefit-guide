@@ -65,3 +65,17 @@ rattachements:
     volume: cash-transfers
     chapitre: _cash_transfers
     ancre: sec-ct-cost
+
+  - ref: subsidies
+    libelle: Subsidies on goods (article 253 and earlier headings of table 6)
+    operation: D.31
+    libelle_operation: subsidies on products
+    ligne_tofe: Current expenditure
+    # Pas de série continue : les intitulés du tableau 6 (denrées, denrées et carburants, blé et
+    # fourrage, biens alimentaires stratégiques, biens) ne sont pas raccordés (catalog.yml) ; la
+    # série jo-budget-art-253 (classification économique) reste à extraire. Compensations en
+    # espèces de 2012 et 2018 (articles 255-256) : rattachement D.62 non tranché (backlog).
+    serie_rendement:     # a_reconstituer : jo-budget-art-253
+    volume: subsidies
+    chapitre: _subsidies
+    ancre: sec-sub-cost

@@ -26,6 +26,9 @@ site:
   mention_autre_edition: ({langue})
   gabarit_parties: sequence-comptes
   comptes_vides: a_venir
+  # Annexe glossaire engendrée depuis glossaire.yml (socle.glossaire), notions ancrées par volume.
+  glossaire: ../glossaire.yml
+  glossaire_annexe: par_volume
   bibliography:
   - references.json
   objet: 'These benchmarks document Jordan''s taxes, social contributions and benefits, one
@@ -63,6 +66,16 @@ parties:
     chapitres:
     - index.qmd
     - _sales_tax.qmd
+  - slug: subsidies
+    titre: Price subsidies
+    resume: 'Subsidies on goods paid by the general budget (foodstuffs, wheat and fodder, petroleum
+      products), the cash compensations that replaced them in 2012 and 2018, and the electricity
+      subsidy carried outside the budget.'
+    chapitres:
+    - index.qmd
+    - _subsidies.qmd
+    annexes:
+    - _glossaire.qmd
 - titre: IV. Secondary distribution of income
   compte: distribution_secondaire
   resume: 'Current taxes on income and social contributions: what households and firms pay, and

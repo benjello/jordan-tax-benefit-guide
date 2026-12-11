@@ -1,0 +1,539 @@
+# Plan du chapitre « Price subsidies » (volume subsidies), édition anglaise.
+# Matériau : docs/notes/subsidies-research-note.md (statuts verifie/annonce/a_verifier) et
+# docs/notes/subsidies-legal-note.md (lignée juridique partielle : aucun texte fondateur lu) ;
+# section sec-fw-subsidies de site/en/framework/_framework.qmd ; séries jo-budget-subv-*,
+# jo-budget-compensation-carburants, jo-budget-filet-social-* (catalog.yml, data/seriescache/).
+# Fiche : docs/notes/subsidies-subsidies-plan.md.
+#
+# Dispositif : Créé : dispositifs/subsidies.yml.
+# Décommenter la ligne suivante quand dispositifs/subsidies.yml existe (sinon socle-engendrer,
+# lancé par socle-verifier-tout, chercherait un fichier absent) :
+dispositif: dispositifs/subsidies.yml
+chapitre:
+  titre: Price subsidies
+  ancre: sec-subsidies
+  prefixe: sub
+qmd: site/en/subsidies/_subsidies.qmd
+date_etat: "2026-01-01"
+sections:
+  - id: overview
+    type: en_bref
+    titre: Overview
+    recherche:            # socle-besoins : index du corpus sources-mena
+      - '"إعانات لدعم السلع"'
+      - '"دعم السلع"'
+      - '"دعم المواد التموينية"'
+      - '"دعم المحروقات"'
+    etablit: >-
+      The general budget pays subsidies on goods (article 253), foodstuffs and petroleum products;
+      three times (1996, 2012, 2018) a subsidy on a product gives way to a cash compensation paid
+      to households; electricity is subsidised outside the budget. The goods article costs 217.6
+      million JD in 2024 (actual).
+    prose:
+      - >-
+        Opening, under the level-1 title (class .domicile-unique, r. 16.0): the object (subsidies
+        that hold the sale price of a product below its cost: bread, flour, wheat and fodder;
+        fuels and liquefied petroleum gas; electricity and water) and the text on which the chapter
+        rests. No founding text has been read: say that the subsidy is carried by the budget, in
+        article 253 « إعانات لدعم السلع » of the economic classification (group 25, subsidies),
+        and that the decisions which fixed prices are not published in the sources used (decision
+        not seen, reference forthcoming). No law number, no Official Gazette number.
+      - >-
+        Box « How dates and amounts are read in this chapter »: an amount dated year t is the
+        actual printed in the budget law of t+2 (table 6 or economic classification); estimates
+        are said as such; headings change from law to law and are never linked; three families of
+        figures (budget laws and Ministry of Finance bulletin; IMF reports; National Aid Fund
+        report), never added together.
+      - >-
+        One paragraph (r. 16.1): what the subsidies do, for whom, financed by whom: the budget
+        pays (article 253) for foodstuffs and, until 2012, petroleum products; the households
+        receive the cash compensations; the National Electric Power Company (NEPCO) carries the
+        electricity subsidy outside the budget (IMF).
+      - >-
+        Breaks table tbl-sub-breaks, written in the prose (Date and text | What the text seeks, in
+        its own words | Before → after | What it creates), five rows: 1988-89, 1996, February
+        2008, 14 November 2012, 2018. Rows 1988-89, 1996 and 2008: text column « Text not seen »,
+        purpose « not recorded » (r. 15), before → after after the IMF; row 2012: budget speech
+        2013, p. 11, quoted in Arabic with our translation (the government's stated aim, not the
+        decision), fuel compensation created; row 2018: budget law 2018, rubric of article 255
+        « شبكة الأمان الاجتماعي / الدعم النقدي لمستحقيه », article 253 cut from 177.5 to 20
+        million JD, article 255 created (171 million JD). Table note: the decisions themselves
+        are not seen.
+      - >-
+        Three or four points in bold: (1) the goods subsidy has two components, foodstuffs and
+        oil (MoF bulletin, 2003-2008), oil the larger in 2004-2007 (530.8 million JD in 2005);
+        (2) the same move three times: a product subsidy replaced by a cash compensation (1996
+        through the National Aid Fund; November 2012 for fuels; 2018 for bread), two of them
+        known only from the IMF; (3) electricity is outside the budget: 1.1 billion JD in 2011
+        by the IMF estimate (external family, said as such); (4) the goods article rises again
+        from 55 million JD (2021) to 217.6 million JD (2024), 251 million JD estimated for
+        2026; content of the line not recorded.
+      - >-
+        Weight: 217.6 million JD in 2024 (actual, heading « دعم السلع ») and its share of general
+        expenditure (computed from jo-budget-depenses-publiques, see TODO). Then the plan of
+        the chapter with its @sec- references.
+    todo:
+      - "(donnees) part de l'article 253 dans les dépenses générales 2024 (217,6 / 11 537,5 M JD) et en % du PIB base 2023 : calcul par le module du dépôt, à écrire après relecture"
+      - "(figures) frise des cinq tournants (1988-89, 1996, 2008, 2012, 2018) et des intitulés budgétaires, 1988-2026"
+      - "(socle) liens des dates vers les lignes du registre (#r-<id>, r. 18a) : socle-engendrer n'écrit pas encore les ancres"
+
+  - id: open-food-subsidies
+    type: mise_en_place
+    titre: Open-ended food subsidies, 1988-1995
+    recherche:
+      - '"دعم المواد التموينية"'
+      - '"وزارة التموين"'
+      - '"تقنين"'
+    etablit: >-
+      How the food subsidies were born of the devaluations of 1988-89 (prices of staples held
+      despite import costs), and the rationing (1990) and means tests (1994) that followed; IMF
+      account only.
+    prose:
+      - >-
+        Antecedent: nothing is documented before 1988 (Emirate, Mandate, 1946-1988): one sentence
+        saying the chapter starts in 1988 because the sources start there, with a TODO; no
+        research narrative.
+      - >-
+        1988-89 (IEO 2005, annex 9, pp. 61-62, family « external report », statut annonce): the
+        authorities leave domestic sale prices of a range of staples unchanged despite higher
+        import costs after the devaluations, « to protect the poor »; the nine products listed in
+        note 1. Cost: 3 % of GDP in 1989 and 1990; do not give the « less than 0.5 % » starting
+        figure (sentence broken by columns in the source, a_verifier).
+      - >-
+        Late 1990: rationing of sugar, rice and milk powder; 1994: means tests. Both are steps of
+        the open-ended system, not new schemes. No text, no purpose: « not recorded ».
+      - >-
+        Do not mention the bread riots of 1989 and 1996 (no source retained).
+    todo:
+      - "(documentaliste) antécédent avant 1988 (ministère de l'Approvisionnement, prix administrés) et textes de 1988-1994 : rien au corpus"
+      - "(documentaliste) relire à l'image IEO 2005, annexe 9, p. 61 : coût 1989 (« less than 0.5 percent » / « 3 percent in 1989 and 1990 »)"
+
+  - id: how-it-works
+    type: calcul
+    titre: What the budget pays and how prices are set
+    recherche:
+      - '"إعانات لدعم السلع"'
+      - '"لجنة تسعير المشتقات النفطية"'
+      - '"أسطوانة الغاز"'
+      - '"الخبز"'
+    etablit: >-
+      Where the subsidy sits in the budget (group 25, article 253; table 6 headings), its two
+      components, how fuel prices are set (IMF account) and the taxes that also bear on these
+      prices.
+    prose:
+      - >-
+        Numbered chain, each step with its source: (1) the budget law appropriates article 253
+        « إعانات لدعم السلع » of group 25 « الإعانات »; table 6 prints headings that change
+        (« دعم المواد التموينية », « دعم المواد التموينية والمحروقات », « دعم القمح والأعلاف »,
+        « دعم السلع الغذائية الاستراتيجية », « دعم السلع »): the last three are the same article
+        253 (verifie for the article; content of the line a_verifier); (2) the Ministry of Finance
+        bulletin of 2008 splits « Goods Subsidies » into « Foods Subsidies » and « Oil Subsidies »;
+        (3) the body paid (silos company, importer) is not documented: TODO, no guess.
+      - >-
+        Fuel prices: stepped adjustments (2005-February 2008), automatic adjustment with full
+        pass-through (February 2008-December 2010), no pass-through (from January 2011), monthly
+        adjustment again from 1 January 2013 (IMF CR 12/120, figure 2; CR 13/130). LPG is the
+        exception throughout and keeps « a small subsidy » after November 2012. The pricing
+        committee, its composition and its formula are not documented: RECHERCHE anchor, no
+        description.
+      - >-
+        Taxes on the same products, one sentence each with a link to the volume on the general
+        sales tax: bread (heading 1905, except crisp bread) is zero-rated (Schedule 2 of law
+        6/1994); petroleum products are listed for the special tax (Schedule 1). No rate.
+      - >-
+        No formula: no text gives one. The IMF definition of the electricity subsidy belongs to
+        the electricity section.
+    todo:
+      - "(documentaliste) organisme bénéficiaire du versement de l'article 253 (société des silos, ministère de l'Industrie et du Commerce) et sous-lignes par produit (tableau 8, budgets détaillés du ministère)"
+      - "(documentaliste) comité de tarification des dérivés pétroliers : acte instituant, composition, formule (fiche JO-SUBV-002 proposée)"
+      - "(documentaliste) prix réglementé du pain, de la farine et de la bouteille de GPL, et leurs textes"
+
+  - id: reforms
+    type: reformes
+    titre: The major reforms
+    recherche:
+      - '"تعويض دعم المحروقات"'
+      - '"الدعم النقدي لمستحقيه"'
+      - '"دعم الخبز"'
+      - '"تحرير أسعار المشتقات النفطية"'
+    etablit: >-
+      Four reforms by date: 1996 (food prices at cost, compensation through the National Aid
+      Fund), 2005-2008 (fuel prices follow world prices), November 2012 (fuel subsidy removed,
+      cash transfer), 2018 (goods article cut, cash support created; bread programme). Only the
+      last two rest on an official text read (budget laws); the decisions are not seen.
+    prose:
+      - >-
+        Object: the reforms by date; each with what the text seeks (its own words, or « not
+        recorded »), its context, before → after. Every unseen decision is written « the
+        decision (not seen) » or « reference forthcoming », never with a number or a month the
+        notes do not give.
+    blocs:
+      - type: registre
+        titre: "Food subsidies, 1988-2026: decisions, budget articles and reports, date by date"
+        regime: food
+        ancres: true
+      - type: registre
+        titre: "Fuel subsidies and fuel prices, 2005-2015: decisions, budget lines and reports, date by date"
+        regime: fuel
+        ancres: true
+    todo:
+      - "(socle) bloc « reformes » non retenu : le dispositif ne porte que deux ruptures lues (2012, 2018) ; à ajouter si 1996 et 2008 reçoivent un texte lu"
+    sous_sections:
+      - id: reform-1996
+        titre: "1996: food prices at cost and cash compensation through the National Aid Fund"
+        etablit: >-
+          Prices raised to their economic cost and compensatory cash payments made to the poor
+          by the National Aid Fund, with IMF support (IEO 2005).
+        prose:
+          - >-
+            Before → after from the IEO only; purpose « not recorded »; context: IMF-supported
+            programme (IEO). One sentence and a link to the volume on cash transfers for the Fund
+            itself; do not narrate the 1998 extension of the Fund (cash-transfers domain).
+          - >-
+            « Between 1996 and 2005 », one sentence: the food line continues (Foods Subsidies 0.0
+            in 2003-2004, 69.3 million JD in 2005, MoF bulletin), the oil line grows (88.7 million
+            JD in 2003, 530.8 in 2005); refer to the registers.
+        todo:
+          - "(documentaliste) texte de la réforme de 1996 et paiements compensatoires du NAF (montants, bénéficiaires)"
+      - id: reform-2008
+        titre: "2005-2008: domestic fuel prices follow world prices"
+        etablit: >-
+          From 2005 stepped adjustments, from February 2008 an automatic pricing mechanism with
+          full pass-through for all fuels except LPG; suspended in January 2011 (IMF).
+        prose:
+          - >-
+            IMF CR 12/119 note 5 and CR 12/120 figure 2 (ministry of Energy data): three regimes,
+            dates as the IMF gives them; purpose « not recorded ». The MoF bulletin shows the oil
+            subsidy paid in August (85.0) and September (35.0) 2008 and nothing in October and
+            November: say it as a payment profile, not as proof of the mechanism.
+          - >-
+            « Between 2011 and 2012 »: prices frozen at about 100 dollars a barrel from January
+            2011; cost of energy subsidies from 1⅓ % of GDP (2010) to about 6¼ % (2011) (IMF,
+            family external report); the combined budget heading rises from 192.7 million JD
+            (2010) to 778.2 (2011). Two families, two sentences, no link between them.
+        todo:
+          - "(documentaliste) décision de février 2008 (mécanisme automatique) et de janvier 2011 (gel) : non vues"
+      - id: reform-2012
+        titre: "November 2012: the fuel subsidy removed and a cash transfer to households"
+        etablit: >-
+          On 14 November 2012 all fuels except LPG return to cost recovery; a cash transfer
+          compensates families with an annual income below 10,000 JD; the monthly adjustment
+          resumes on 1 January 2013; the compensation line of the budget ends in 2015.
+        prose:
+          - >-
+            What the text seeks: the budget speech for 2013, p. 11, quoted in Arabic with our
+            translation (support « to those entitled among citizens instead of support to goods »),
+            presented as the government's priority in the budget speech, not as the decision.
+            Context: Stand-By Arrangement approved on 3 August 2012 (IMF press release 12/288);
+            failed attempt to raise prices in September 2012; IMF recommendation of 2012 (CR
+            12/119 ¶ 21), quoted as words of the time.
+          - >-
+            Before → after: retail price changes of 14 November 2012 (gasoline 90 +14 %, LPG +54 %,
+            diesel and kerosene +33 %, IMF Box 2); expected gross saving (IMF, MEFP ¶ 8). The cash
+            transfer is born here: two or three sentences and a link to @sec-sub-cash-compensation.
+          - >-
+            « Between 2013 and 2018 », one sentence: the staple foodstuffs heading falls from
+            260.2 million JD (2013) to 119.2 (2017); the fuel compensation line is paid until
+            2014 (176.6 million JD) and is zero from 2015.
+        todo:
+          - "(documentaliste) décision du 14 novembre 2012 et instructions du transfert (texte, JO) : non vues"
+      - id: reform-2018
+        titre: "2018: the goods article cut and a cash support line created"
+        etablit: >-
+          The budget law for 2018 cuts article 253 and creates article 255 (safety net / cash
+          support); the National Aid Fund pays the third phase of the bread programme in 2020.
+        prose:
+          - >-
+            What the text seeks: rubric of article 255 of the budget law 2018 (Arabic, our
+            translation). Before → after: article 253, 177.5 million JD (2017 budget) → 20 million
+            JD (2018 estimate); article 255, 171 million JD. The decision on bread prices, the
+            price of bread before and after, and the amount per person of the first phases are not
+            seen: say so in one sentence (decision not seen, reference forthcoming), no month.
+          - >-
+            Two readings, both stated: the budget entries of 2018 and the bread programme the Fund
+            describes in 2020 are the same policy (reading of the notes; no text links them).
+            Dates of the programme: launched in 2019 on the Fund's platform (Ministry of Planning,
+            2021) / third phase through the Fund from the start of 2020 (Fund, 2020); both given.
+            Birth of the compensation: link to @sec-sub-cash-compensation.
+          - >-
+            « Between 2021 and 2026 », one sentence: article 253 headed « wheat and fodder »
+            (2021-2023), « strategic food » (2024), « goods » (2025-2026); actual 55.0 (2021),
+            60.0 (2022), 157.0 (2023), 217.6 million JD (2024); what the line pays is not
+            recorded. Refer to the food register.
+        todo:
+          - "(documentaliste) décision de 2018 sur le pain (texte, date, prix, montant par personne, critères des phases 1 et 2) : fiche JO-SUBV-001 proposée"
+          - "(documentaliste) sort du programme du pain après 2020 (lois de budget, rapports du NAF 2021-2024)"
+
+  - id: in-force
+    type: etat_du_droit
+    titre: Subsidies in force on 1 January 2026
+    recherche:
+      - '"دعم السلع" AND 2026'
+    etablit: >-
+      What the budget law for 2026 appropriates (article 253, 251 million JD estimated) and what
+      is known of fuel and bread pricing at that date.
+    prose:
+      - >-
+        State at 1 January 2026: article 253 « دعم السلع », 251 million JD estimated for 2026
+        (budget law 2026); monthly payments are irregular (MoF bulletin, January-September 2026:
+        99.9 million JD). Fuel: the monthly adjustment of 2013 is the last
+        documented regime (IMF, 2013); its continuation to 2026 is not verified: say « last
+        documented ». Bread: no document after 2020.
+      - >-
+        Population covered: no current figure. The last measured is the bread programme of 2020
+        (1,096,821 households, 4,369,469 persons); give it with its date, without per-person
+        quotient.
+    todo:
+      - "(socle) bloc etat_du_droit (date 2026-01-01, groupes food/fuel/electricity) à ajouter quand dispositifs/subsidies.yml existe"
+      - "(documentaliste) mécanisme de prix des carburants en vigueur en 2026 et prix de la bouteille de GPL"
+
+  - id: cash-compensation
+    type: secondaire
+    titre: Cash compensation for the removal of subsidies
+    recherche:
+      - '"تعويض دعم المحروقات"'
+      - '"دعم الخبز"'
+      - '"الدعم النقدي لمستحقيه"'
+    etablit: >-
+      The two compensations born of the reforms: the fuel cash transfer (2012-2014) and the bread
+      support programme (2018-2020, third phase through the National Aid Fund), who received
+      them and what the budget paid.
+    prose:
+      - >-
+        Born of the reforms of 2012 and 2018 (links). Frontier, one sentence at the head: the
+        Fund's own programmes (Takaful, Unified Cash Transfer, recurrent aid) are in the volume on
+        cash transfers; the compensations are told here because they replace a price subsidy.
+    sous_sections:
+      - id: fuel-transfer
+        titre: "The fuel cash transfer, 2012-2014"
+        etablit: >-
+          Threshold, amount, cap, instalments and planned beneficiaries (IMF and MEFP, 2013); the
+          budget line actually paid (106.5, 193.4 and 176.6 million JD, 2012-2014).
+        prose:
+          - >-
+            Mechanism (IMF CR 13/130, Box 2; MEFP ¶ 9; family external report): families with an
+            annual income below 10,000 JD, if the oil price is above 100 dollars a barrel; 70 JD
+            per person a year (MEFP; « about $100 » in the IMF box: give both); at most six
+            members; three instalments, the first at the end of 2012; about 862,000 families or
+            4.6 million persons planned; 300 million JD planned for 2013.
+          - >-
+            The budget line « تعويض دعم المحروقات »: actual 106.5 (2012), 193.4 (2013), 176.6
+            million JD (2014), zero from 2015; the gap with the 300 million planned is stated, not
+            explained. Whether the 2012 line is inside the combined heading of 2012 is not
+            established: do not add them. Targeting: transfer « more broad-based than expected »,
+            unified registry planned (IMF ¶ 14, 17), quoted as the IMF's words.
+        todo:
+          - "(documentaliste) instructions du transfert, bénéficiaires réalisés (2012-2014), texte de fin du transfert"
+      - id: bread-programme
+        titre: "The bread support programme, 2018-2020"
+        etablit: >-
+          The cash support line of 2018-2020 in the budget, and the third phase of the bread
+          programme paid by the National Aid Fund in 2020 (households, persons, amount).
+        prose:
+          - >-
+            Budget: article 255 (2018, 171 million JD estimated; actual 161.1 million JD), then
+            article 256 « شبكة الأمان الاجتماعي ودعم السلع » (actual 160.0 in 2019, 113.1 million
+            JD in 2020); table 6 prints the 2019-2020 heading as « الدعم بما فيه الدعم النقدي ودعم
+            الاعلاف »: give the heading of the table used, not both mixed.
+          - >-
+            Fund, annual report 2020 (family administrative): registration from the start of
+            2020, families of the armed forces paid by their institutions, Fund beneficiaries
+            eligible without application, more than 1.5 million applications, targeting with 57
+            indicators; totals 1,096,821 households, 4,369,469 persons, 102,213,072 JD, period of
+            payment not stated. Do not compare with the 113.1 million JD of the budget and do not
+            divide into an amount per person.
+          - >-
+            Table of the seven groups (households, persons, JD) only after re-reading the page
+            image (row matching a_verifier); until then totals only.
+        todo:
+          - "(documentaliste) relire à l'image NAF 2020, p. 40-41 (appariement des lignes, graphiques sexe et mode de paiement) ; période couverte par les 102,2 M JD"
+          - "(documentaliste) discordance 2019 (MOP) / début 2020 (NAF) ; phases 1 et 2"
+
+  - id: electricity-water
+    type: secondaire
+    titre: "Electricity and water: subsidies outside the general budget"
+    recherche:
+      - '"شركة الكهرباء الوطنية"'
+      - '"سلطة المياه"'
+      - '"هيئة تنظيم قطاع الطاقة والمعادن"'
+      - '"تعرفة الكهرباء"'
+    etablit: >-
+      The electricity subsidy is not in the central government budget: the IMF measures it as the
+      gap between NEPCO's cost-recovery price and the wholesale price; NEPCO's debt and losses;
+      the regulator; water in one paragraph.
+    prose:
+      - >-
+        Definition and figures (IMF CR 12/120, note 2; family external report): 161 million JD
+        in 2010, about 1.1 billion JD in 2011 (3.8 % of GDP, IMF figure); NEPCO debt 453 million
+        JD (end 2010) to 1.3 billion (end 2011, estimate); cause given by the IMF: interruptions
+        of Egyptian gas.
+      - >-
+        Regulator: Electricity Sector Regulatory Commission (chapter 8132, budgets 2009-2014),
+        Energy and Minerals Regulatory Commission (chapter 8180, from 2015); the text creating it
+        is not seen. 2016: tariff adjustment mechanism (IMF end-of-mission statement, 14 November
+        2016), decision not seen. No tariff, no kWh threshold, no law number.
+      - >-
+        Accounts: the 2023 medium-term fiscal framework publishes a primary deficit « including
+        NEPCO and water ». Combined NEPCO and Water Authority debt: about 6.7 billion JD mid-2017
+        (MoF half-year report 2017, p. 14); the mid-2018 figure is not given (OCR altered, the two
+        notes disagree). NEPCO « total revenues » negative in table 54 of the MoF bulletin 2026:
+        only after the reading as net result is confirmed.
+      - >-
+        Water: one sentence: the budget finances projects of the Water Authority (capital
+        expenditure); no tariff or implicit subsidy documented.
+    blocs:
+      - type: registre
+        titre: "Electricity outside the budget, 2015-2016: regulator and tariff mechanism, date by date"
+        regime: electricity
+        ancres: true
+    todo:
+      - "(documentaliste) tarifs, décisions de l'EMRC, réforme tarifaire, subvention de l'électricité après 2013 ; tableaux 53-58 du bulletin MoF 2026"
+      - "(donnees) dette NEPCO + WAJ mi-2018 : 7,3 Md JD (note documentaire) contre ~3 Md JD (note juridique), même source p. 12 : relire à l'image"
+      - "(documentaliste) eau : tarifs et subvention implicite"
+
+  - id: cost
+    type: rendement
+    titre: What the subsidies cost, 2003-2026
+    recherche:
+      - '"Goods Subsidies"'
+      - '"دعم السلع الغذائية الاستراتيجية"'
+      - '"Fuel subsidies"'
+    etablit: >-
+      The budget headings of subsidies on goods and of cash compensation (actual, current JD),
+      the MoF split of foodstuffs and oil (2003-2008), article 253 across headings (2016-2026),
+      the monthly payments of 2025-2026, then the IMF tables, each family in its own subsection.
+    prose:
+      - >-
+        One sentence: budget figures first; headings are never linked or summed; IMF figures in
+        their own subsection; constant dinars only from 2008 (deflator 2008-2025, calculated
+        values).
+    sous_sections:
+      - id: cost-budget-headings
+        titre: "Subsidies on goods and cash compensation in the budget laws, 2007-2024"
+        etablit: >-
+          Actual of each table 6 heading, one column per heading: goods (foodstuffs, foodstuffs
+          and fuels, wheat and fodder, goods) and compensation (fuel compensation, safety net,
+          cash support).
+        prose:
+          - >-
+            What the tables show: combined heading 778.2 (2011) and 889.3 million JD (2012);
+            foodstuffs 218.4 (2014) to 119.2 (2017), no heading in 2018; goods 157.0 (2023) and
+            217.6 (2024). Then the share of general expenditure and of GDP (base 2023) for
+            2008-2024 once computed (TODO), and the amounts in JD of 2025.
+        blocs:
+          - type: tableau_series
+            label: tbl-sub-goods
+            legende: Subsidies on goods, table 6 of the budget laws, actual
+            unite: million JD
+            series:
+              - {serie: jo-budget-subv-denrees, libelle: Staple foodstuffs}
+              - {serie: jo-budget-subv-denrees-carburants, libelle: Foodstuffs and fuels}
+              - {serie: jo-budget-subv-fourrage, libelle: Fodder}
+              - {serie: jo-budget-subv-ble-fourrage, libelle: Wheat and fodder}
+              - {serie: jo-budget-subv-produits, libelle: Goods}
+            note: >-
+              Each column is one heading of table 6, as printed; headings are not linked or
+              summed. Wheat and fodder (2021-2022) and Goods (2023-2024) are the same article
+              253 of the economic classification under successive headings. An empty cell means
+              that the heading is not printed, or printed as zero, in the law for that year.
+          - type: tableau_series
+            label: tbl-sub-compensation
+            legende: Cash compensation and safety net lines, table 6 of the budget laws, actual
+            unite: million JD
+            series:
+              - {serie: jo-budget-compensation-carburants, libelle: Fuel compensation}
+              - {serie: jo-budget-filet-social, libelle: Social safety net}
+              - {serie: jo-budget-filet-social-nominatif, libelle: "Safety net, cash support"}
+              - {serie: jo-budget-filet-social-global, libelle: Support incl. cash and fodder}
+            note: >-
+              Each column is one heading of table 6, as printed; headings are not linked or
+              summed. The fuel compensation of 2012 is printed apart from the combined heading
+              of foodstuffs and fuels; whether they overlap is not established. From 2019 the
+              general budget includes 29 public units that the actual of 2018 leaves out.
+        todo:
+          - "(donnees) montants en JD de 2025 et parts (dépenses générales, PIB base 2023) des intitulés, 2008-2024 : tableau ou figure à faire (module scripts/constant_dinars.py) ; figure multi-séries sans raccord non prise en charge par le bloc serie"
+      - id: cost-mof-2003-2008
+        titre: "Foodstuffs and oil in the Ministry of Finance bulletin, 2003-2008"
+        etablit: >-
+          The only split of foodstuffs and oil before the combined heading: Goods Subsidies 88.7
+          (2003) to 600.1 million JD (2005), of which oil 530.8; 506.4 in 2007.
+        prose:
+          - >-
+            Table from the bulletin of December 2008, table 4 (cash basis of the bulletin, said),
+            2003-2007 actual and 2008 budget; the 2007 food figure matches the budget-law series
+            (200.4 / 200.357). Column headers carry unexplained asterisks: TODO until re-read.
+        todo:
+          - "(donnees) nouvelle série relevée jo-mof-subv-denrees-2003-2008 / jo-mof-subv-petrole-2003-2008 (catalog.yml, data/releves/) ; relire les en-têtes de colonnes à l'image"
+      - id: cost-article-253
+        titre: "Article 253 in the economic classification of the budget laws, 2016-2026"
+        etablit: >-
+          One article under successive headings: actual 131.3 (2016), 55.7 (2018), 55.0 (2021),
+          60.0 (2022), 157.0 (2023), 217.6 million JD (2024); estimates 2025-2026.
+        prose:
+          - >-
+            The identity of the article across headings (verifie) and the 2022 proof (law 2024,
+            table 6: « wheat and fodder » 60 million, « strategic food » 0). Actual and
+            estimate columns never in the same sentence without saying which.
+        todo:
+          - "(donnees) nouvelle série jo-budget-art-253 (réalisé de la classification économique, colonne N−2) ; numéro du tableau à confirmer ; mettre à jour la caveat de jo-budget-subv-produits dans catalog.yml"
+      - id: cost-monthly-2026
+        titre: "Monthly payments in the Ministry of Finance bulletin, 2025-2026"
+        etablit: >-
+          Goods subsidies, of which strategic food: 99.9 million JD in January-September 2026,
+          79.0 in the same months of 2025; payments by lumps.
+        prose:
+          - >-
+            Totals only until the monthly row is re-read (the months printed do not add up to
+            the January-September total in the note); the payee is not named.
+        todo:
+          - "(donnees) nouvelle série mensuelle mof-subv-produits-mensuel (bulletin, tableau 29) ; relire la ligne mensuelle : 10,0 + 50,0 + 29,9 ≠ 99,9, et colonnes nov.-déc. 2025 à situer"
+      - id: cost-imf
+        titre: "The IMF fiscal tables, 2011-2016"
+        etablit: >-
+          Fuel and food subsidies of the IMF programme tables (2011 actual, 2012 preliminary,
+          programme years), external family.
+        prose:
+          - >-
+            Table of CR 13/130, table 2a (fuel 567, 674, then 0 from 2013 revised; food 217, 210,
+            225-203), statuses of columns (actual, preliminary, programme). One sentence placing
+            the two IMF lines beside the budget heading (784 / 778.2 in 2011; 884 / 889.3 in
+            2012) without asserting the perimeters are the same.
+        todo:
+          - "(donnees) nouvelles séries imf-subv-carburants-2011-2016 et imf-subv-denrees-2011-2016 (famille rapport extérieur, prévisions marquées)"
+
+  - id: who-gains
+    type: autre
+    titre: "Who gains from fuel subsidies: the IMF assessment of 2012"
+    recherche:
+      - '"pro-rich"'
+      - '"الاستهداف"'
+    etablit: >-
+      The IMF's incidence study (household survey 2008): energy about 10 % of household
+      consumption; fuel subsidies benefit the richest quintile more than the poorest.
+    prose:
+      - >-
+        IMF CR 12/120, chapter I (family external report, its method said: incidence on the 2008
+        household survey): richest quintile receives more than 25 % more than the poorest; about
+        6½ times for gasoline, 2½ times for diesel; about 5 JD of budget cost per dinar reaching
+        the bottom two quintiles through gasoline. The 18 % of GDP for 2014 is a projection:
+        said as such or left out.
+    todo:
+      - "(documentaliste) étude d'incidence pour le pain ou l'électricité (Banque mondiale, HEIS 2010-2017) : non consultée"
+
+  - id: accounts
+    type: comptes
+    titre: In the national accounts
+    etablit: >-
+      Subsidies on products (D.31) paid by government to producers or importers, as distinct from
+      the cash compensations paid to households; the net taxes on products of the accounts as
+      the only published comparator.
+    prose:
+      - >-
+        The operation in words (subsidies on products, code D.31 as a discrete label); the cash
+        compensations are payments to households, not subsidies on products; NEPCO's losses are
+        not a government subsidy unless government pays them. Comparator: net taxes on products
+        (jo-impots-nets-produits), taxes less subsidies, not a subsidy series.
+    todo:
+      - "(donnees) subventions sur les produits des comptes nationaux du DoS : série à trouver"
+      - "(donnees) rattachement plan-macro.yml « subsidies » (D.31, catégorie dépense, sans serie_rendement : intitulés successifs) ; classement des compensations en espèces (D.62 ?) à trancher par l'humain"
+base_legislative: false

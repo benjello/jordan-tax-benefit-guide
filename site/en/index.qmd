@@ -16,13 +16,21 @@ These benchmarks document Jordan's taxes, social contributions and benefits, one
 
 ### I. The framework {#partie-1}
 
+[The framework]{.etiquette-compte}
+
 The aggregates against which the other volumes are read: population, national accounts, prices and public revenue.
 
 - [Framework](./framework/)
 
-  Population, gross domestic product at current and constant prices, consumer prices and tax revenue, with the deflator used to express amounts in dinars of 2025.
+  Population, gross domestic product at current and constant prices, consumer prices and tax revenue, with the deflator used to express dinars at constant 2023 prices.
+
+### Production account {.compte-vide}
+
+[forthcoming]{.a-venir}
 
 ### III. Generation and allocation of primary income {#partie-2}
+
+[Generation and allocation of primary income accounts]{.etiquette-compte}
 
 Taxes on products and production: what is levied on sales and imports of goods and services.
 
@@ -30,7 +38,13 @@ Taxes on products and production: what is levied on sales and imports of goods a
 
   The general sales tax: its general rate, the special tax, zero-rated and exempt goods, the reduced rates, and its lineage since the law of 1994.
 
+- [Price subsidies](./subsidies/)
+
+  Subsidies on goods paid by the general budget (foodstuffs, wheat and fodder, petroleum products), the cash compensations that replaced them in 2012 and 2018, and the electricity subsidy carried outside the budget.
+
 ### IV. Secondary distribution of income {#partie-3}
+
+[Secondary distribution of income account]{.etiquette-compte}
 
 Current taxes on income and social contributions: what households and firms pay, and the cash benefits they receive.
 
@@ -45,5 +59,25 @@ Current taxes on income and social contributions: what households and firms pay,
 - [Cash transfers](./cash-transfers/)
 
   The cash transfers of the National Aid Fund: the law of 1986, the emergency transfers of 2020-2021, the Unified Cash Transfer, the households covered and the budget of the Fund.
+
+### Redistribution of income in kind account {.compte-vide}
+
+[forthcoming]{.a-venir}
+
+### Use of income account {.compte-vide}
+
+[forthcoming]{.a-venir}
+
+### Accumulation accounts (capital and financial) {.compte-vide}
+
+[forthcoming]{.a-venir}
+
+### Rest of the world account {.compte-vide}
+
+[forthcoming]{.a-venir}
+
+### Overview {.compte-vide}
+
+[forthcoming]{.a-venir}
 
 :::

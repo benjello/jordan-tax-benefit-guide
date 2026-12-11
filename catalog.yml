@@ -135,12 +135,14 @@
   caveats:
     - "Réalisés 2021 (loi 2023) et 2022 (loi 2024). Les lois 2021 et 2022 portent la ligne en estimation seulement (réalisés 2019 et 2020 imprimés à 0)."
     - "Rupture d'intitulé : le réalisé 2023 (loi 2025) est imprimé sous « دعم السلع » (jo-budget-subv-produits), sans la ligne blé/aliments du bétail ; ne pas raccorder."
+    - "Même article économique que jo-budget-subv-produits : article 253 « إعانات لدعم السلع » (groupe 25) de la classification économique, lois 2021-2026 (docs/notes/subsidies-research-note.md § 2.3) ; rupture d'intitulé, périmètre (produits couverts) non vérifié : séries laissées séparées."
 - id: jo-budget-subv-produits
   titre: Subsidy on goods, دعم السلع (actual)
   unite: millions de JD courants
   sources: *lois
   caveats:
-    - "Réalisés 2023 (loi 2025, 157 M JD) et 2024 (loi 2026, 217.6 M JD) ; intitulé nouveau, probablement le successeur de « دعم السلع الغذائية الاستراتيجية » (estimations 2024-2026 des lois 2023-2024, réalisé imprimé à 0) : rapprochement non confirmé par la publication, donc pas de raccord avec jo-budget-subv-ble-fourrage."
+    - "Réalisés 2023 (loi 2025, 157 M JD) et 2024 (loi 2026, 217.6 M JD) ; intitulé nouveau, successeur de « دعم السلع الغذائية الاستراتيجية » (estimations 2024-2026 des lois 2023-2024, réalisé imprimé à 0)."
+    - "Même article économique que jo-budget-subv-ble-fourrage et « دعم السلع الغذائية الاستراتيجية » : article 253 « إعانات لدعم السلع » (groupe 25) de la classification économique, lois 2021-2026 (docs/notes/subsidies-research-note.md § 2.3 ; tableau tbl-sub-article-253 du volume subsidies). Rupture d'intitulé, périmètre (produits couverts) non vérifié : pas de raccord tant que la série jo-budget-art-253 n'est pas extraite."
 - id: jo-budget-soutien-institutions
   titre: Support to government institutions, دعم المؤسسات الحكومية (actual)
   unite: millions de JD courants
