@@ -252,9 +252,9 @@ Source: Ministry of Finance, *General Government Finance Bulletin*, December 200
 
 : Article 253, subsidies in support of goods, in the economic classification of the budget laws for 2018 to 2026 (million JD) {#tbl-sub-article-253}
 
-Source: general budget laws for 2018 to 2026, economic classification of current expenditure, group 25, article 253 « إعانات لدعم السلع », at the pages given; values transcribed from the laws for this table. For 2019 the law for 2021 prints an actual of zero for article 253; the cash support of that year is paid under article 256 (@sec-sub-bread-programme). In the law for 2018, the budget for 2017 is 177.5 million JD and its re-estimate 135.0 million JD. The actual of 2018, 55.7 million JD, equals the fodder heading of table 6 for that year. The estimates for 2018 to 2020 do not include the cash support of articles 255 and 256 (@sec-sub-bread-programme).
+Source: general budget laws for 2018 to 2026, economic classification of current expenditure, group 25, article 253 « إعانات لدعم السلع », at the pages of the PDF files given (the printed page is 27 for the law for 2023); values transcribed from the laws for this table. For 2019 the law for 2021 prints an actual of zero for article 253; the cash support of that year is paid under article 256 (@sec-sub-bread-programme). In the law for 2018, the budget for 2017 is 177.5 million JD and its re-estimate 135.0 million JD. The actual of 2018, 55.7 million JD, equals the fodder heading of table 6 for that year. The estimates for 2018 to 2020 do not include the cash support of articles 255 and 256 (@sec-sub-bread-programme).
 
-<!-- TODO (donnees) nouvelle série jo-budget-art-253 (réalisé de la classification économique, colonne N−2) ; numéro du tableau à confirmer ; mettre à jour la caveat de jo-budget-subv-produits dans catalog.yml -->
+<!-- TODO (donnees) série jo-budget-art-253 créée (tableau 15, réalisés N−2 seuls) ; remplacer ce tableau par un bloc tableau_series quand l'humain aura tranché le sort de la colonne des estimations (backlog) -->
 
 ### Monthly payments in the Ministry of Finance bulletin, 2025-2026 {#sec-sub-cost-monthly-2026}
 
@@ -287,10 +287,10 @@ On that basis the IMF finds that energy accounts for about 10 % of household con
 
 ## In the national accounts {#sec-sub-accounts}
 
-In the national accounts, the subsidy on goods is a subsidy on products (code D.31): a payment by government to a producer or an importer, per unit of a good sold, that lowers its price to the buyer. The cash compensations of 2012 and 2018 are of another nature: they are paid to households, not to producers, and do not depend on the quantity of a product bought, so that they are not subsidies on products. The losses of NEPCO, likewise, are not a subsidy of government in the accounts unless government pays them; while the company borrows to cover them, they stay in its own accounts.
+In the national accounts, the subsidy on goods is a subsidy on products: a payment by government to a producer or an importer, per unit of a good sold, that lowers its price to the buyer. The cash compensations of 2012 and 2018 are of another nature: they are paid to households, not to producers, and do not depend on the quantity of a product bought, so that they are not subsidies on products. The losses of NEPCO, likewise, are not a subsidy of government in the accounts unless government pays them; while the company borrows to cover them, they stay in its own accounts.
 
 No series of subsidies on products published by the Department of Statistics is identified here. The only published comparator is the aggregate of net taxes on products, which the national accounts compute as taxes on products less subsidies on products (see the [Framework volume](../framework/_framework.html#sec-fw-national-accounts)): it includes the subsidies, but cannot be read as a measure of them.
 
 <!-- TODO (donnees) subventions sur les produits des comptes nationaux du DoS : série à trouver -->
 
-<!-- TODO (donnees) rattachement plan-macro.yml « subsidies » (D.31, catégorie dépense, sans serie_rendement : intitulés successifs) ; classement des compensations en espèces (D.62 ?) à trancher par l'humain -->
+<!-- TODO (donnees) rattachement plan-macro.yml « subsidies » → D.31 fait (sans série) ; classement des compensations en espèces (D.62 pour 2012-2014 et l'art. 255 ; art. 256 hors plan) proposé par docs/notes/subsidies-d62-avis-2026-12-11.md, à trancher par l'humain -->
