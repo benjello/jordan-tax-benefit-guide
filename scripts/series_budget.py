@@ -44,13 +44,15 @@ actuals only, never linked across a change of label (breaks in catalog.yml).
 
 Article 253 « إعانات لدعم السلع » (subsidies in support of goods, group 25 « الإعانات »): read in the
 table « خلاصة التصنيف الاقتصادي للنفقات الجارية » (summary of the economic classification of current
-expenditure, table 15 or so; found by its title, never by its number or page) of the laws 2018-2026,
+expenditure, table 15 or so; found by its title, never by its number or page) of the laws 2017-2026,
 column « فعلي » (actual, year N-2), printed zeros kept (2019-2020: the support was paid under
 article 256). Controls, all six columns: each group total « المجموع » = sum of its articles; grand
 total = sum of the group totals; actual of article 253 = the table-6 line of the same law that
 carries it (``CONTROLE_253``). The law of 2019 does not print the line 253 (nor 255) although its
 group-25 total includes them: no value for 2017; the residual is checked, column by column,
 against the table-6 lines listed in ``EXCEPTION_GROUPE_25``.
+Before the law of 2017 the table « ... للنفقات العامة المقدرة » prints the estimate of the year only
+(current, capital, total), no actual: the series starts in 2015.
 
 Break: the actual of 2018 (law of 2020) excludes the 29 public units moved into the general
 budget in 2019 (note of the law of 2020): the series are not linked across 2018-2019.
@@ -108,11 +110,11 @@ SUBVENTIONS = {
     "jo-budget-soutien-unites": "دعم الوحدات الحكومية",
     "jo-budget-naf-aide-recurrente": "المعونة النقدية المتكررة",
 }
-# Article 253 of the economic classification of current expenditure (laws 2018-2026).
+# Article 253 of the economic classification of current expenditure (laws 2017-2026).
 ARTICLE_253 = "إعانات لدعم السلع"
-LOIS_253 = range(2018, 2027)
+LOIS_253 = range(2017, 2027)
 # Cross-control: actual of article 253 (year) = this table-6 line of the same law.
-CONTROLE_253 = {2016: "دعم المواد التموينية", 2018: "دعم الأعلاف",
+CONTROLE_253 = {2015: "دعم المواد التموينية", 2016: "دعم المواد التموينية", 2018: "دعم الأعلاف",
                 2021: "دعم القمح والأعلاف", 2022: "دعم القمح والأعلاف",
                 2023: "دعم السلع", 2024: "دعم السلع"}
 # Laws whose economic classification omits articles of group 25 while the group total includes
@@ -274,6 +276,8 @@ class ClassificationEconomique:
         for i, ln in enumerate(lignes):
             m = _ARTICLE.search(ln)    # codes (article, group) follow the numbers in the line
             ns = nombres(ln[:m.start()] if m else ln)
+            if m and len(ns) != 6:    # a total line whose last amount (e.g. 292, law 2017) looks
+                m, ns = None, nombres(ln)    # like an article code: read the whole line
             if len(ns) != 6:
                 continue
             lib = cle(etiquette(ln))
