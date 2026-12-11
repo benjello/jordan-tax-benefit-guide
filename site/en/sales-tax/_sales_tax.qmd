@@ -1,6 +1,6 @@
 # General sales tax {#sec-sales-tax}
 
-This chapter covers the general sales tax, the tax on the supply and import of goods and services. General Sales Tax Law No. 6 of 1994 creates it in place of the consumption tax of Law No. 34 of 1988 [@jo-gst-law-6-1994, art. 76], with a general rate (art. 6 a), a special tax on the goods of Schedule 1 (art. 6 b), a zero rate and exemptions defined by schedule (art. 7).
+This chapter covers the [general sales tax](#g-general-sales-tax), the tax on the supply and import of goods and services. General Sales Tax Law No. 6 of 1994 creates it in place of the consumption tax of Law No. 34 of 1988 [@jo-gst-law-6-1994, art. 76], with a general rate (art. 6 a), a [special tax](#g-special-tax) on the goods of Schedule 1 (art. 6 b), a [zero rate](#g-zero-rate) and [exemptions](#g-gst-exemption) defined by schedule (art. 7).
 
 ## Overview {#sec-gst-overview}
 

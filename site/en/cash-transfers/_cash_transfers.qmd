@@ -1,10 +1,10 @@
 # Cash transfers {#sec-cash-transfers}
 
-This chapter covers the cash transfers that the National Aid Fund pays to poor households. The National Aid Fund Law No. 36 of 1986 creates the Fund, financed mainly by appropriations of the budget law [@jo-naf-law-36-1986, art. 6], and leaves its board of directors to set by instructions the categories entitled to aid, their conditions and the amount or nature of the aid [@jo-naf-law-36-1986, art. 8].
+This chapter covers the cash transfers that the [National Aid Fund](#g-national-aid-fund) pays to poor households. The National Aid Fund Law No. 36 of 1986 creates the Fund, financed mainly by appropriations of the budget law [@jo-naf-law-36-1986, art. 6], and leaves its board of directors to set by instructions the categories entitled to aid, their conditions and the amount or nature of the aid [@jo-naf-law-36-1986, art. 8].
 
 ## Overview {#sec-ct-overview}
 
-The Fund pays monthly transfers to households without sufficient income: its monthly financial aid, for households whose head cannot work (elderly persons, persons with a permanent disability, orphans, women without a provider), and the Unified Cash Transfer, for poor households selected by an income model. The State finances both through the budget of the Fund. The law of 1986 is the one break of the chapter; the instructions of the board, which carry the amounts, are its steps (@tbl-ct-breaks).
+The Fund pays monthly transfers to households without sufficient income: its [monthly financial aid](#g-monthly-financial-aid), for households whose head cannot work (elderly persons, persons with a permanent disability, orphans, women without a provider), and the [Unified Cash Transfer](#g-unified-cash-transfer), for poor households selected by an income model. The State finances both through the budget of the Fund. The law of 1986 is the one break of the chapter; the instructions of the board, which carry the amounts, are its steps (@tbl-ct-breaks).
 
 | Date and text | What the text seeks, in its own words | Before → after | What it creates |
 |---|---|---|---|

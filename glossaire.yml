@@ -1,8 +1,10 @@
 # Glossaire (socle.glossaire) : une entrée par notion, avec un bloc `en:` (édition anglaise).
 # Le terme arabe (bloc `ar:`, terme seul) est celui imprimé par les sources du corpus ; vide = non
-# attesté dans le corpus (ne pas inventer). `source_definition` : une clé de
-# site/en/subsidies/references.json (bibliographie versée), avec localisation ; `source_traduction` :
-# terme anglais officiel (bulletin bilingue du ministère des Finances). Passe « définitions » faite.
+# attesté dans le corpus (ne pas inventer). `source_definition` : une clé d'un
+# site/en/*/references.json (bibliographie versée), avec localisation ; `source_traduction` :
+# source du terme anglais (bulletin bilingue du ministère des Finances, traductions de l'ISTD et de
+# la SSC). Passe « définitions » faite. Lois : l'arabe fait foi ; les traductions anglaises sont
+# non officielles.
 entries:
   - id: subsidy-on-goods
     acronyme: null
@@ -10,7 +12,7 @@ entries:
     source_definition: {ref: jo-budget-law-2009, locator: "economic classification, art. 253"}
     source_traduction: {ref: mof-ggf-bulletin-2008-12, locator: "table 4, p. 16 of the printed bulletin"}
     references: []
-    voir_aussi: [staple-foodstuffs-subsidy, social-safety-net, fuel-compensation]
+    voir_aussi: [staple-foodstuffs-subsidy, social-safety-net, fuel-compensation, subsidies, economic-classification]
     en:
       terme: Subsidy on goods
       definition: >-
@@ -58,7 +60,7 @@ entries:
     source_definition: {ref: jo-budget-law-2009, locator: "art. 12"}
     source_traduction: {ref: mof-ggf-bulletin-2008-12, locator: "table 4, p. 16 of the printed bulletin"}
     references: []
-    voir_aussi: [subsidy-on-goods, unified-national-registry, targeting]
+    voir_aussi: [subsidy-on-goods, unified-national-registry, targeting, national-aid-fund]
     en:
       terme: Social safety net
       definition: >-
@@ -118,7 +120,7 @@ entries:
     statut: valide
     source_definition: {ref: mop-ect-rsa-2021, locator: "p. 28"}
     references: [imf-cr-13-130-2013]
-    voir_aussi: [targeting, social-safety-net]
+    voir_aussi: [targeting, social-safety-net, national-aid-fund, unified-cash-transfer]
     en:
       terme: Unified national registry
       definition: >-
@@ -158,3 +160,275 @@ entries:
       synonymes: []
     ar:
       terme: null   # « التسرب » du corpus = abandon scolaire, pas ce sens : non attesté
+
+  # --- Volume cash-transfers ---------------------------------------------------------------------
+
+  - id: national-aid-fund
+    acronyme: NAF
+    statut: valide
+    source_definition: {ref: jo-naf-law-36-1986, locator: "art. 3 and 7"}
+    source_traduction: {ref: naf-instructions-uct-2022, locator: "letterhead, p. 1"}
+    references: []
+    voir_aussi: [unified-cash-transfer, monthly-financial-aid, unified-national-registry, social-safety-net]
+    en:
+      terme: National Aid Fund
+      definition: >-
+        The public body with legal personality, attached to the Minister of Social Development,
+        that protects needy individuals and families by paying them recurring or emergency
+        financial aid.
+      synonymes: [The Fund]
+    ar:
+      terme: صندوق المعونة الوطنية
+
+  - id: unified-cash-transfer
+    acronyme: UCT
+    statut: valide
+    source_definition: {ref: naf-instructions-uct-2022, locator: "art. 2"}
+    source_traduction: {ref: wb-aide-memoire-p173974-2025, locator: "p. 3"}
+    references: [naf-annual-report-2022]
+    voir_aussi: [national-aid-fund, monthly-financial-aid, targeting, unified-national-registry]
+    en:
+      terme: Unified Cash Transfer
+      definition: >-
+        The programme of the National Aid Fund that pays a monthly cash amount to the poorest
+        needy households, ranked by their degree of poverty; it took this name in 2022, when
+        Takaful-1 became monthly.
+      synonymes: [Takaful-1, Takaful]
+    ar:
+      terme: برنامج الدعم النقدي الموحد
+
+  - id: monthly-financial-aid
+    acronyme: null
+    statut: provisoire   # terme anglais non attesté dans le corpus (traduction du chapitre)
+    source_definition: {ref: naf-instructions-financial-aid-2023, locator: "art. 13-15"}
+    references: [jo-naf-law-36-1986]
+    voir_aussi: [national-aid-fund, unified-cash-transfer, social-benefits]
+    en:
+      terme: Monthly financial aid
+      definition: >-
+        The monthly cash aid that the National Aid Fund pays to needy households, recurring for
+        lasting situations (orphans, permanent total disability, elderly persons, women without a
+        provider) or temporary for others.
+      synonymes: [Recurring aid, Recurrent cash aid]
+    ar:
+      terme: المعونات المالية الشهرية
+
+  # --- Volume framework (et subsidies) -----------------------------------------------------------
+
+  - id: economic-classification
+    acronyme: null
+    statut: valide
+    source_definition: {ref: jo-budget-law-2009, locator: "table 13"}
+    source_traduction: {ref: mof-ggf-bulletin-2026-10, locator: "table 32, p. 39 of the printed bulletin"}
+    references: []
+    voir_aussi: [subsidies, social-benefits, subsidy-on-goods]
+    en:
+      terme: Economic classification
+      definition: >-
+        The breakdown of public expenditure by the nature of the payment (compensation of
+        employees, use of goods and services, interest, subsidies, grants, social benefits, other
+        expenditure, non-financial assets), in numbered groups and articles.
+      synonymes: []
+    ar:
+      terme: التصنيف الاقتصادي
+
+  - id: subsidies
+    acronyme: null
+    statut: valide
+    source_definition: {ref: mof-ggf-bulletin-2026-10, locator: "glossary, p. 2 of the printed bulletin"}
+    source_traduction: {ref: mof-ggf-bulletin-2026-10, locator: "table 29, p. 36 of the printed bulletin"}
+    references: [jo-budget-law-2009]
+    voir_aussi: [economic-classification, social-benefits, subsidy-on-goods]
+    en:
+      terme: Subsidies
+      definition: >-
+        Current unrequited payments by government units to enterprises, based on the level of
+        their production or on the quantity or value of the goods or services they produce,
+        sell, export or import.
+      synonymes: []
+    ar:
+      terme: الإعانات
+
+  - id: social-benefits
+    acronyme: null
+    statut: valide
+    source_definition: {ref: mof-ggf-bulletin-2026-10, locator: "glossary, p. 2 of the printed bulletin"}
+    source_traduction: {ref: mof-ggf-bulletin-2026-10, locator: "table 29, p. 36 of the printed bulletin"}
+    references: [jo-budget-law-2009]
+    voir_aussi: [economic-classification, subsidies, monthly-financial-aid]
+    en:
+      terme: Social benefits
+      definition: >-
+        Cash transfers that protect the whole community, or particular groups, against social
+        risks that would reduce household income or add to household burdens.
+      synonymes: []
+    ar:
+      terme: المنافع الاجتماعية
+
+  # --- Volume income-tax -------------------------------------------------------------------------
+
+  - id: taxable-income
+    acronyme: null
+    statut: valide
+    source_definition: {ref: jo-income-tax-law-38-2018, locator: "art. 2 (definitions of art. 2 of Law No. 34 of 2014), Official Gazette p. 7285"}
+    source_traduction: {ref: istd-income-tax-law-34-2014-consolidated-en, locator: "art. 2, p. 2"}
+    references: [jo-income-tax-law-34-2014]
+    voir_aussi: [personal-exemption, national-solidarity-contribution, tax-expenditure]
+    en:
+      terme: Taxable income
+      definition: >-
+        Net income, or total net income, after deduction in turn of losses carried forward from
+        earlier tax periods, personal exemptions and donations; the tax schedule applies to it.
+      synonymes: []
+    ar:
+      terme: الدخل الخاضع للضريبة
+
+  - id: personal-exemption
+    acronyme: null
+    statut: valide
+    source_definition: {ref: jo-income-tax-law-38-2018, locator: "art. 7 (art. 9 a), Official Gazette p. 7290"}
+    source_traduction: {ref: istd-income-tax-law-34-2014-consolidated-en, locator: "art. 9 A.1, p. 11"}
+    references: [jo-income-tax-law-34-2014]
+    voir_aussi: [taxable-income, tax-expenditure]
+    en:
+      terme: Personal exemption
+      definition: >-
+        The amount that a resident natural person deducts to reach taxable income: 10,000 JD in
+        2019 and 9,000 JD from 2020, with the same amount for dependants whatever their number.
+      synonymes: [Personal and family exemption, Exemption for dependants]
+    ar:
+      terme: الإعفاءات الشخصية
+
+  - id: national-solidarity-contribution
+    acronyme: null
+    statut: valide
+    source_definition: {ref: jo-income-tax-law-38-2018, locator: "art. 8 (art. 11 f.1), Official Gazette p. 7293"}
+    source_traduction: {ref: istd-income-tax-law-34-2014-consolidated-en, locator: "art. 11 F.1, p. 14"}
+    references: [jo-income-tax-law-34-2014]
+    voir_aussi: [taxable-income]
+    en:
+      terme: National solidarity contribution
+      definition: >-
+        The levy on taxable income that feeds an account of the Income and Sales Tax Department
+        assigned to paying the public debt: 1 % of the taxable income of natural persons above
+        200,000 JD, and 1 to 7 % for companies by sector.
+      synonymes: [National solidarity account contribution, National contribution account]
+    ar:
+      terme: حساب المساهمة الوطنية   # nom du compte tel qu'imprimé (art. 11 F.1) ; l'ISTD traduit « National Solidarity Account »
+
+  # --- Volume sales-tax --------------------------------------------------------------------------
+
+  - id: general-sales-tax
+    acronyme: GST
+    statut: valide
+    source_definition: {ref: istd-gst-law-6-1994-consolidated-2022-ar, locator: "art. 2 and 6 a"}
+    source_traduction: {ref: istd-gst-law-6-1994-consolidated-2023-en, locator: "art. 2"}
+    references: [jo-gst-law-6-1994]
+    voir_aussi: [special-tax, zero-rate, gst-exemption, tax-expenditure]
+    en:
+      terme: General sales tax
+      definition: >-
+        The tax on the supply or import of any good or service, charged at the general rate of
+        16 % of their value.
+      synonymes: [General tax]
+    ar:
+      terme: الضريبة العامة على المبيعات
+
+  - id: special-tax
+    acronyme: null
+    statut: valide
+    source_definition: {ref: istd-gst-law-6-1994-consolidated-2022-ar, locator: "art. 2 and 6 b"}
+    source_traduction: {ref: istd-gst-law-6-1994-consolidated-2023-en, locator: "art. 2"}
+    references: [jo-gst-law-6-1994]
+    voir_aussi: [general-sales-tax]
+    en:
+      terme: Special tax
+      definition: >-
+        The sales tax charged at special rates or specific amounts, set by regulation, on the
+        supply or import of the goods and services of Schedule 1.
+      synonymes: [Special sales tax]
+    ar:
+      terme: الضريبة الخاصة
+
+  - id: zero-rate
+    acronyme: null
+    statut: valide
+    source_definition: {ref: istd-gst-law-6-1994-consolidated-2022-ar, locator: "art. 7 a"}
+    source_traduction: {ref: istd-gst-law-6-1994-consolidated-2023-en, locator: "art. 7 a"}
+    references: [jo-gst-law-6-1994]
+    voir_aussi: [gst-exemption, general-sales-tax, tax-expenditure]
+    en:
+      terme: Zero rate
+      definition: >-
+        The rate of nil at which the general or special tax is charged on the goods of Schedule 2,
+        on sales to free zones and exports, and on sales to exempted bodies.
+      synonymes: [Zero-rated]
+    ar:
+      terme: null   # la loi dit « بنسبة أو بمقدار (صفر) » (art. 7 a) : pas de substantif imprimé
+
+  - id: gst-exemption
+    acronyme: null
+    statut: valide
+    source_definition: {ref: istd-gst-law-6-1994-consolidated-2022-ar, locator: "art. 2 and 7 b"}
+    source_traduction: {ref: istd-gst-law-6-1994-consolidated-2023-en, locator: "art. 2 and 7 b"}
+    references: [jo-gst-law-6-1994]
+    voir_aussi: [zero-rate, general-sales-tax, tax-expenditure]
+    en:
+      terme: Exemption
+      definition: >-
+        The treatment of the goods and services of Schedule 3, or of those exempted under the law,
+        on which no sales tax is charged.
+      synonymes: [Exempted goods, Tax-exempt goods]
+    ar:
+      terme: السلع المعفاة
+
+  - id: tax-expenditure
+    acronyme: null
+    statut: provisoire   # terme anglais non attesté dans le corpus ; aucune occurrence dans le texte
+    source_definition: {ref: mof-tax-expenditures-2022, locator: "p. 2"}
+    references: []
+    voir_aussi: [gst-exemption, zero-rate, personal-exemption]
+    en:
+      terme: Tax expenditure
+      definition: >-
+        The revenue forgone through exceptions to the tax system (full or partial exemptions,
+        reductions, deductions from the base, preferential rates), which weigh on the budget as
+        public spending does.
+      synonymes: []
+    ar:
+      terme: النفقات الضريبية
+
+  # --- Volume social-security --------------------------------------------------------------------
+
+  - id: wage-ceiling
+    acronyme: null
+    statut: valide
+    source_definition: {ref: jo-ss-law-1-2014, locator: "art. 20 (a) and (b)"}
+    source_traduction: {ref: ssc-ss-law-1-2014-consolidated-2025-en, locator: "art. 20 (a)"}
+    references: []
+    voir_aussi: [early-pension]
+    en:
+      terme: Wage ceiling
+      definition: >-
+        The maximum wage on which social security contributions are calculated, 3,000 JD,
+        adjusted to inflation each January.
+      synonymes: [Maximum wage, Insurable wage ceiling]
+    ar:
+      terme: الحد الأعلى للأجر
+
+  - id: early-pension
+    acronyme: null
+    statut: valide
+    source_definition: {ref: jo-ss-law-1-2014, locator: "art. 64 (a)"}
+    source_traduction: {ref: ssc-ss-law-1-2014-consolidated-2025-en, locator: "art. 64 (a)"}
+    references: []
+    voir_aussi: [wage-ceiling]
+    en:
+      terme: Early pension
+      definition: >-
+        The pension that the Social Security Corporation grants, on request and reduced according
+        to age, to an insured person whose service ends before the old-age pension age, from 50
+        with 252 actual contributions for men and 228 for women, or from 45 with 300.
+      synonymes: [Early retirement pension, Early retirement]
+    ar:
+      terme: راتب التقاعد المبكر

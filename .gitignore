@@ -52,6 +52,7 @@ donnees/
 *.tif
 *.tiff
 .claude/settings.local.json
+/.claude/
 
 # Rendu assemblé et sorties de livres
 local_site/

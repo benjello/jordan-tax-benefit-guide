@@ -66,6 +66,8 @@ parties:
     chapitres:
     - index.qmd
     - _sales_tax.qmd
+    annexes:
+    - _glossaire.qmd
   - slug: subsidies
     titre: Price subsidies
     resume: 'Subsidies on goods paid by the general budget (foodstuffs, wheat and fodder, petroleum
@@ -89,6 +91,8 @@ parties:
     chapitres:
     - index.qmd
     - _income_tax.qmd
+    annexes:
+    - _glossaire.qmd
   - slug: social-security
     titre: Social security
     resume: 'Contributions to the Social Security Corporation and the pensions they finance: rates
@@ -96,6 +100,8 @@ parties:
     chapitres:
     - index.qmd
     - _social_security.qmd
+    annexes:
+    - _glossaire.qmd
   - slug: cash-transfers
     titre: Cash transfers
     resume: 'The cash transfers of the National Aid Fund: the law of 1986, the emergency transfers
@@ -103,3 +109,5 @@ parties:
     chapitres:
     - index.qmd
     - _cash_transfers.qmd
+    annexes:
+    - _glossaire.qmd

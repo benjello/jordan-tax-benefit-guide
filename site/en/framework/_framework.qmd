@@ -1,3 +1,9 @@
+---
+# Lois de budget 2010-2025 : citées en forme abrégée dans le texte, gardées dans la bibliographie.
+nocite: |
+  @jo-budget-law-2010, @jo-budget-law-2011, @jo-budget-law-2012, @jo-budget-law-2013, @jo-budget-law-2014, @jo-budget-law-2015, @jo-budget-law-2016, @jo-budget-law-2017, @jo-budget-law-2018, @jo-budget-law-2019, @jo-budget-law-2020, @jo-budget-law-2021, @jo-budget-law-2022, @jo-budget-law-2023, @jo-budget-law-2024, @jo-budget-law-2025
+---
+
 # Framework {#sec-framework}
 
 ## Overview {#sec-fw-overview}
@@ -64,7 +70,7 @@ The consumer price index and the GDP deflator measure different prices. Their ba
 
 : Tax revenue, January-September 2025 and 2026, millions of JD {#tbl-fw-revenue}
 
-@tbl-fw-budget-revenue gives annual revenue of the general budget for 2007-2024, from the actual column of the budget laws, tables 6 and 7 [@jo-budget-law-2009; @jo-budget-law-2010; @jo-budget-law-2011; @jo-budget-law-2012; @jo-budget-law-2013; @jo-budget-law-2014; @jo-budget-law-2015; @jo-budget-law-2016; @jo-budget-law-2017; @jo-budget-law-2018; @jo-budget-law-2019; @jo-budget-law-2020; @jo-budget-law-2021; @jo-budget-law-2022; @jo-budget-law-2023; @jo-budget-law-2024; @jo-budget-law-2025; @jo-budget-law-2026], in millions of JD. Tax revenue rises from 2,472 million JD in 2007 to 6,405 million JD in 2024. Taxes on goods and services bring in between 59 % and 72 % of it; taxes on income and profits rise from a fifth of it in 2007 to 28 % in 2024. Grants vary widely from year to year: 1,215 million JD in 2011, 333 million JD in 2009. From 2019 the general budget includes 29 public units that the actual of 2018 leaves out.
+@tbl-fw-budget-revenue gives annual revenue of the general budget for 2007-2024, from the actual column of the budget laws, tables 6 and 7 [@jo-budget-law-2009; @jo-budget-law-2026, and the intervening laws], in millions of JD. Tax revenue rises from 2,472 million JD in 2007 to 6,405 million JD in 2024. Taxes on goods and services bring in between 59 % and 72 % of it; taxes on income and profits rise from a fifth of it in 2007 to 28 % in 2024. Grants vary widely from year to year: 1,215 million JD in 2011, 333 million JD in 2009. From 2019 the general budget includes 29 public units that the actual of 2018 leaves out.
 
 {{< include _gen/fw-budget-revenue.md >}}
 
@@ -82,7 +88,7 @@ For earlier years, the annual statistical bulletin of the Central Bank of Jordan
 
 ## Subsidies and transfers in the budget {#sec-fw-subsidies}
 
-Table 6 of the budget laws gives subsidies and transfers under headings that change from one law to the next [@jo-budget-law-2009; @jo-budget-law-2010; @jo-budget-law-2011; @jo-budget-law-2012; @jo-budget-law-2013; @jo-budget-law-2014; @jo-budget-law-2015; @jo-budget-law-2016; @jo-budget-law-2017; @jo-budget-law-2018; @jo-budget-law-2019; @jo-budget-law-2020; @jo-budget-law-2021; @jo-budget-law-2022; @jo-budget-law-2023; @jo-budget-law-2024; @jo-budget-law-2025; @jo-budget-law-2026]. @tbl-fw-subsidies-support gives the safety net and support lines: each heading is a column of its own, as printed in the actual column of the law; the columns are not summed or linked. The subsidies on goods (staple foodstuffs, fuels, fodder, wheat, goods) and the fuel compensation are presented in the volume on [price subsidies](../subsidies/_subsidies.html#sec-sub-cost-budget-headings).
+Table 6 of the budget laws gives subsidies and transfers under headings that change from one law to the next [@jo-budget-law-2009; @jo-budget-law-2026, and the intervening laws]. @tbl-fw-subsidies-support gives the safety net and support lines: each heading is a column of its own, as printed in the actual column of the law; the columns are not summed or linked. The subsidies on goods (staple foodstuffs, fuels, fodder, wheat, goods) and the fuel compensation are presented in the volume on [price subsidies](../subsidies/_subsidies.html#sec-sub-cost-budget-headings).
 
 {{< include _gen/fw-subsidies-tableau-series.md >}}
 

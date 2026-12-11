@@ -11,6 +11,8 @@ book:
   chapters:
   - index.qmd
   - _income_tax.qmd
+  appendices:
+  - _glossaire.qmd
 bibliography:
 - references.json
 csl: precis-en.csl
