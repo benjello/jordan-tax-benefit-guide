@@ -34,7 +34,7 @@
     "archiviste-backlog": {
       "description": "Générique (socle : tous pays). Tient à jour le backlog d'un dépôt « repères » après un chantier ou un lot de commits : retire ou marque « fait » les points traités après les avoir vérifiés dans les chapitres, les registres et les references.json, applique les reports consignés par les chantiers (relais, comptes rendus), renvoie à sa destination un report qui n'est pas à lui, signale les contradictions. Seul rôle qui écrit dans le backlog quand plusieurs chantiers tournent en parallèle. N'invente aucune date, ne supprime aucun point non vérifié. Surchargeable par le pays.",
       "mode": "subagent",
-      "model": "anthropic/claude-sonnet-4-5",
+      "model": "anthropic/claude-sonnet-5-5",
       "tools": {
         "read": true,
         "edit": true,
@@ -60,7 +60,7 @@
     "chercheur-sources": {
       "description": "Générique (socle : tous pays, tous projets). Recherche documentaire sur des sources statistiques, budgétaires ou juridiques — trouver, télécharger ponctuellement, lire et chiffrer, avec statut de vérification de chaque affirmation. Aucun savoir propre à un pays : pour un pays, préférer l'agent spécifique du dépôt (ex. sources-mali), qui applique cette méthode. Surchargeable : un dépôt peut fournir sa propre version dans son .pi/agents/.",
       "mode": "subagent",
-      "model": "anthropic/claude-sonnet-4-5",
+      "model": "anthropic/claude-sonnet-5-5",
       "tools": {
         "read": true,
         "grep": true,
@@ -102,7 +102,7 @@
     "developpeur-socle": {
       "description": "Développe et maintient le cœur `socle-socio-fiscal`. Principe directeur : SCRIPTER AU MAXIMUM — tout geste répété devient une commande/fonction du socle, jamais une suite d'opérations ad hoc. Objectif : économiser les tokens et rendre les dépôts-pays reproductibles. Code générique, robuste, testé, surchargeable par le pays.",
       "mode": "subagent",
-      "model": "anthropic/claude-sonnet-4-5",
+      "model": "anthropic/claude-sonnet-5-5",
       "tools": {
         "read": true,
         "write": true,
@@ -116,7 +116,7 @@
     "documentaliste": {
       "description": "Générique (socle : tous pays). Rassemble la matière sourcée d'UNE section d'un dépôt-pays « repères » (textes de loi, sources académiques, presse) et rend une note documentaire : premier de la chaîne éditoriale, il exige une consigne cadrée ; ses références candidates alimentent la bibliographie, ses notions le glossaire. Ne rédige pas le contenu, ne modifie aucun fichier du site. Surchargeable par le dépôt-pays.",
       "mode": "subagent",
-      "model": "anthropic/claude-sonnet-4-5",
+      "model": "anthropic/claude-sonnet-5-5",
       "tools": {
         "read": true,
         "grep": true,
@@ -131,7 +131,7 @@
     "extracteur-tableaux": {
       "description": "Générique (socle : tous pays, toutes sources). Lit un tableau imprimé dans un PDF (comptes nationaux, finances publiques, rapports de caisses, annuaires) et en fait une série sûre : pages repérées par leur titre, défauts de la couche texte corrigés et marqués, libellés normalisés par une table, contrôles arithmétiques à l'arrondi de la publication, sondage contre les pages, tests figés. Valeurs lues, jamais calculées. Écrit le script d'extraction ; les agents cartographe-libelles et controleur-tableaux prennent ensuite la table et les anomalies. Surchargeable : le dépôt donne ses sources, ses dossiers et ses outils dans son héritage.",
       "mode": "subagent",
-      "model": "anthropic/claude-sonnet-4-5",
+      "model": "anthropic/claude-sonnet-5-5",
       "tools": {
         "read": true,
         "write": true,
@@ -145,7 +145,7 @@
     "juriste": {
       "description": "Juriste fiscal/social générique d'un dépôt-pays « repères ». Trouve et identifie les textes de loi (code des impôts, lois de finances, décrets) et leurs références de Journal officiel (numéro, date, article), reconstitue la lignée d'un dispositif (continuités/ruptures) et fournit les liens vers la législation. Appuie le modèle « dispositif → textes » (socle.dispositif). Tranche aussi un écart de calcul par le droit (mode arbitrage). Lecture seule + web ; surchargeable par le dépôt-pays.",
       "mode": "subagent",
-      "model": "anthropic/claude-sonnet-4-5",
+      "model": "anthropic/claude-sonnet-5-5",
       "tools": {
         "read": true,
         "grep": true,
@@ -174,7 +174,7 @@
     "terminologue": {
       "description": "Générique (socle : tous pays). Tient le glossaire d'un dépôt « repères » (glossaire.yml, rendu par socle.glossaire) : toute notion fondamentale employée dans le texte y a une entrée sourcée, dans chaque langue du site. Deux passes : « termes » avant le rédacteur (les ancres #g-<id> existent), « définitions » après lui (les notions sont ancrées). N'invente ni terme d'une autre langue ni clé de référence. Surchargeable par le pays (langues, source des termes officiels).",
       "mode": "subagent",
-      "model": "anthropic/claude-sonnet-4-5",
+      "model": "anthropic/claude-sonnet-5-5",
       "tools": {
         "read": true,
         "edit": true,
