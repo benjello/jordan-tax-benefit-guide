@@ -8,7 +8,7 @@ nocite: |
 
 ## Overview {#sec-fw-overview}
 
-Jordan had a population of 11,937,000 at the end of 2025. Gross domestic product (GDP) in 2025 was 43,743 million JD in current prices (provisional), a growth of 5.1 % in value and 2.8 % in volume over 2024.
+Jordan had a population of 11,937,000 at the end of 2025 [@dos-statistical-yearbook-2025, table 2.1]. Gross domestic product (GDP) in 2025 was 43,743 million JD in current prices (provisional), a growth of 5.1 % in value and 2.8 % in volume over 2024 [@dos-statistical-yearbook-2025, tables 23.1 and 23.4].
 
 Three points frame the chapter.
 
@@ -58,7 +58,7 @@ The consumer price index and the GDP deflator measure different prices. Their ba
 
 ## Public revenue {#sec-fw-public-revenue}
 
-@tbl-fw-revenue gives tax revenue in the first nine months of 2025 and 2026, from the monthly bulletin of the Ministry of Finance of October 2026 [@mof-ggf-bulletin-2026-10, table 28, p. 40], in millions of JD. The period is partial, from January to September: the figures are not annual revenue and cannot be compared with annual series.
+@tbl-fw-revenue gives tax revenue in the first nine months of 2025 and 2026, from the monthly bulletin of the Ministry of Finance of October 2026 [@mof-ggf-bulletin-2026-10, table 28, pp. 34-35], in millions of JD. The period is partial, from January to September: the figures are not annual revenue and cannot be compared with annual series.
 
 | Category | January-September 2025 | January-September 2026 |
 |---|---|---|

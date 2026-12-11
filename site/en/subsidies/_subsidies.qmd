@@ -248,7 +248,7 @@ The actual of 2015 equals the staple foodstuffs heading of table 6 of the law fo
 
 ### Monthly payments in the Ministry of Finance bulletin, 2025-2026 {#sec-sub-cost-monthly-2026}
 
-**The subsidy on goods is paid in lumps.** The bulletin of the Ministry of Finance for October 2026 records, under “Goods Subsidies, of which: Strategic food Subsidies”, 99.9 million JD paid from January to September 2026, against 79.0 million JD in the same months of 2025 [@mof-ggf-bulletin-2026-10, table 29, p. 41]. The 2026 amount came in four payments: 10.0 million JD in April, 10.0 in May, 50.0 in June and 29.9 in September, with nothing in the other months (@tbl-sub-monthly-2026). In 2025 the last quarter added 70.0 million JD in November and 93.0 in December, for 242.0 million JD in the year; the budget for 2026 is 251.0 million JD. The bulletin does not name the body to which the subsidy is paid.
+**The subsidy on goods is paid in lumps.** The bulletin of the Ministry of Finance for October 2026 records, under “Goods Subsidies, of which: Strategic food Subsidies”, 99.9 million JD paid from January to September 2026, against 79.0 million JD in the same months of 2025 [@mof-ggf-bulletin-2026-10, table 29, pp. 36-37]. The 2026 amount came in four payments: 10.0 million JD in April, 10.0 in May, 50.0 in June and 29.9 in September, with nothing in the other months (@tbl-sub-monthly-2026). In 2025 the last quarter added 70.0 million JD in November and 93.0 in December, for 242.0 million JD in the year; the budget for 2026 is 251.0 million JD. The bulletin does not name the body to which the subsidy is paid.
 
 {{< include _gen/sub-cost-monthly-2026-tableau-series.md >}}
 
