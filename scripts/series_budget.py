@@ -309,8 +309,13 @@ class ClassificationEconomique:
 
 
 def article_253(lois: dict[int, Loi], corpus: Path, erreurs: list[str],
-                infos: list[str]) -> list[dict]:
-    lignes = []
+                infos: list[str]) -> tuple[list[dict], list[dict]]:
+    """Article 253 : réalisé (colonne N-2) et estimation de l'année de la loi (3e colonne).
+
+    Colonnes du tableau 15 : indicatif N+2, indicatif N+1, estimation N, réestimé N-1,
+    budget N-1, réalisé N-2.
+    """
+    lignes, estimes = [], []
     for annee in LOIS_253:
         loi = lois[annee]
         ce = ClassificationEconomique(annee, pdf_tableaux(corpus, annee))
@@ -336,6 +341,9 @@ def article_253(lois: dict[int, Loi], corpus: Path, erreurs: list[str],
             if annee not in EXCEPTION_GROUPE_25:
                 erreurs.append(f"{n} : article 253 introuvable")
             continue
+        if len(v) != 6:
+            erreurs.append(f"{n} : article 253 sur {len(v)} colonnes au lieu de 6")
+            continue
         reel = v[-1]
         if annee - 2 in CONTROLE_253:
             lib = CONTROLE_253[annee - 2]
@@ -348,7 +356,11 @@ def article_253(lois: dict[int, Loi], corpus: Path, erreurs: list[str],
                        "source": (f"Budget law {annee}, table {ce.tableau} « {ce.TITRE} », "
                                   f"{page}, article 253 "
                                   f"« {ARTICLE_253} », column “actual” ({annee - 2})")})
-    return lignes
+        estimes.append({"periode": annee, "valeur": round(loi.en_millions(v[2]), 6),
+                        "source": (f"Budget law {annee}, table {ce.tableau} « {ce.TITRE} », "
+                                   f"{page}, article 253 "
+                                   f"« {ARTICLE_253} », column “estimate” ({annee})")})
+    return lignes, estimes
 
 
 def source_loi(loi: Loi, tableau: str) -> str:
@@ -544,7 +556,8 @@ def main(argv: list[str] | None = None) -> int:
                     {"periode": annee - 2, "valeur": round(loi.en_millions(ch[code]), 6),
                      "source": source_loi(loi, f"table 7, chapter {code}")})
 
-    series["jo-budget-art-253"] = article_253(lois, a.corpus, erreurs, infos)
+    series["jo-budget-art-253"], series["jo-budget-art-253-estime"] = article_253(
+        lois, a.corpus, erreurs, infos)
     an = annuaire(a.corpus)
     px = pxweb(a.corpus)
     src = "Statistical Yearbook of Jordan 2025, table 23.1 (p. 284)"

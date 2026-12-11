@@ -235,27 +235,13 @@ Source: [@mof-ggf-bulletin-2008-12, table 4, “Budgetary central government exp
 
 <!-- TODO (donnees) nouvelle série relevée jo-mof-subv-denrees-2003-2008 / jo-mof-subv-petrole-2003-2008 (catalog.yml, data/releves/) ; relire les en-têtes de colonnes à l'image -->
 
-### Article 253 in the economic classification of the budget laws, 2016-2026 {#sec-sub-cost-article-253}
+### Article 253 in the economic classification of the budget laws, 2015-2026 {#sec-sub-cost-article-253}
 
-**Behind the changing headings of table 6 stands one article of the economic classification.** The headings « دعم القمح والأعلاف » (wheat and fodder, laws for 2021 to 2023), « دعم السلع الغذائية الاستراتيجية » (strategic food goods, law for 2024) and « دعم السلع » (goods, laws for 2025 and 2026) are all article 253, « إعانات لدعم السلع ». The budget law for 2024 shows that the change is one of name: its table 6 prints, for the actual of 2022, 60 million JD under « wheat and fodder » and zero under « strategic food goods » (p. 9). @tbl-sub-article-253 reads the article in each law, with the estimate for the year of the law and the actual of two years earlier. In actual expenditure, the article falls from 195.4 million JD in 2015 and 131.3 million JD in 2016 to 55.7 million JD in 2018 and 55.0 million JD in 2021, then rises to 157.0 million JD in 2023 and 217.6 million JD in 2024. In estimates, the law for 2023 appropriates 277 million JD for 2023, the law for 2024 288.5 million JD for 2024, and the laws for 2025 and 2026 242.5 and 251 million JD.
+**Behind the changing headings of table 6 stands one article of the economic classification.** The headings « دعم القمح والأعلاف » (wheat and fodder, laws for 2021 to 2023), « دعم السلع الغذائية الاستراتيجية » (strategic food goods, law for 2024) and « دعم السلع » (goods, laws for 2025 and 2026) are all article 253, « إعانات لدعم السلع ». The budget law for 2024 shows that the change is one of name: its table 6 prints, for the actual of 2022, 60 million JD under « wheat and fodder » and zero under « strategic food goods » (p. 9). @tbl-sub-article-253 sets, for each year, the estimate voted in the budget law of that year beside the actual, printed in the law of two years later. In actual expenditure, the article falls from 195.4 million JD in 2015 and 131.3 million JD in 2016 to 55.7 million JD in 2018 and 55.0 million JD in 2021, then rises to 157.0 million JD in 2023 and 217.6 million JD in 2024. In estimates, the law for 2023 appropriates 277 million JD for 2023, the law for 2024 288.5 million JD for 2024, and the laws for 2025 and 2026 242.5 and 251 million JD.
 
-| Budget law<br>(page) | Estimate for the year of the law<br>(million JD) | Actual two years earlier<br>(million JD) | Year of the actual |
-|---|---:|---:|---|
-| 2017 (p. 18) | 180.0 | 195.4 | 2015 |
-| 2018 (p. 18) | 20.0 | 131.3 | 2016 |
-| 2020 (p. 25) | 0.0 | 55.7 | 2018 |
-| 2021 (p. 27) | 55.0 | 0.0 | 2019 |
-| 2022 (p. 28) | 60.0 | 0.0 | 2020 |
-| 2023 (p. 28) | 277.0 | 55.0 | 2021 |
-| 2024 (p. 28) | 288.5 | 60.0 | 2022 |
-| 2025 (p. 28) | 242.5 | 157.0 | 2023 |
-| 2026 (p. 29) | 251.0 | 217.6 | 2024 |
+{{< include _gen/sub-cost-article-253-tableau-series.md >}}
 
-: Article 253, subsidies in support of goods, in the economic classification of the budget laws for 2017, 2018 and 2020 to 2026 (million JD) {#tbl-sub-article-253}
-
-Source: general budget laws for 2017, 2018 and 2020 to 2026, economic classification of current expenditure, group 25, article 253 « إعانات لدعم السلع », at the pages of the PDF files given (the printed page is 27 for the law for 2023); values transcribed from the laws for this table. The law for 2019 does not print article 253, so 2017 has no actual here; the laws before 2017 print only the estimate of their own year, without actuals. The actual of 2015 equals the staple foodstuffs heading of table 6 of the law for 2017. For 2019 the law for 2021 prints an actual of zero for article 253; the cash support of that year is paid under article 256 (@sec-sub-bread-programme). In the law for 2018, the budget for 2017 is 177.5 million JD and its re-estimate 135.0 million JD. The actual of 2018, 55.7 million JD, equals the fodder heading of table 6 for that year. The estimates for 2018 to 2020 do not include the cash support of articles 255 and 256 (@sec-sub-bread-programme).
-
-<!-- TODO (donnees) série jo-budget-art-253 créée (tableau 15, réalisés N−2 seuls) ; remplacer ce tableau par un bloc tableau_series quand l'humain aura tranché le sort de la colonne des estimations (backlog) -->
+The actual of 2015 equals the staple foodstuffs heading of table 6 of the law for 2017, and the actual of 2018, 55.7 million JD, the fodder heading of table 6 for that year. For 2019 the law for 2021 prints an actual of zero for article 253; the cash support of that year is paid under article 256 (@sec-sub-bread-programme). In the law for 2018, the budget for 2017 is 177.5 million JD and its re-estimate 135.0 million JD. The printed page of table 15 is 27 in the law for 2023 and 29 in the law for 2026; the other pages carry no printed number in the text layer.
 
 ### Monthly payments in the Ministry of Finance bulletin, 2025-2026 {#sec-sub-cost-monthly-2026}
 
@@ -290,8 +276,10 @@ On that basis the IMF finds that energy accounts for about 10 % of household con
 
 In the national accounts, the subsidy on goods is a subsidy on products: a payment by government to a producer or an importer, per unit of a good sold, that lowers its price to the buyer. The cash compensations of 2012 and 2018 are of another nature: they are paid to households, not to producers, and do not depend on the quantity of a product bought, so that they are not subsidies on products. The losses of NEPCO, likewise, are not a subsidy of government in the accounts unless government pays them; while the company borrows to cover them, they stay in its own accounts.
 
+**The cash compensations are social benefits, not subsidies.** The System of National Accounts 2008 (§ 7.99) and the IMF's Government Finance Statistics Manual 2014 (§ 6.85) both state that subsidies are payable to producers only, not to final consumers; a payment in cash to households under a rule of social assistance is a social benefit. In the national accounts, the fuel transfer of 2012-2014 and the cash support of 2018-2020 are therefore social assistance benefits in cash, and not subsidies. The budget law for 2014 already prints the fuel compensation apart from the article of subsidies on goods.
+
+**The budget laws classify the cash support of 2018-2020 among the subsidies.** Articles 255 and 256 belong to group 25, « الإعانات » (subsidies), of the economic classification (budget law for 2018, p. 18). The Ministry of Finance itself defines subsidies as payments to enterprises and social benefits as transfers to households [@mof-ggf-bulletin-2026-10, glossary, p. 2 of the printed bulletin], and in 2008 it counted the social safety net among social benefits [@mof-ggf-bulletin-2008-12, table 4]. For 2018-2020, the total of the subsidies group of the budget law is therefore not a measure of subsidies in the sense of the national accounts: it includes the cash support, 161.1 million JD in 2018. For 2019 and 2020, article 256 combines this support with the subsidy on fodder, and the law does not publish the split between them.
+
 No series of subsidies on products published by the Department of Statistics is identified here. The only published comparator is the aggregate of net taxes on products, which the national accounts compute as taxes on products less subsidies on products (see the [Framework volume](../framework/_framework.html#sec-fw-national-accounts)): it includes the subsidies, but cannot be read as a measure of them.
 
 <!-- TODO (donnees) subventions sur les produits des comptes nationaux du DoS : série à trouver -->
-
-<!-- TODO (donnees) rattachement plan-macro.yml « subsidies » → D.31 fait (sans série) ; classement des compensations en espèces (D.62 pour 2012-2014 et l'art. 255 ; art. 256 hors plan) proposé par docs/notes/subsidies-d62-avis-2026-12-11.md, à trancher par l'humain -->

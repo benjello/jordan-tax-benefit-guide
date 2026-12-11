@@ -67,15 +67,51 @@ rattachements:
     ancre: sec-ct-cost
 
   - ref: subsidies
-    libelle: Subsidies on goods (article 253 and earlier headings of table 6)
+    libelle: Subsidies on goods (article 253)
     operation: D.31
     libelle_operation: subsidies on products
     ligne_tofe: Current expenditure
-    # Pas de série continue : les intitulés du tableau 6 (denrées, denrées et carburants, blé et
-    # fourrage, biens alimentaires stratégiques, biens) ne sont pas raccordés (catalog.yml) ; la
-    # série jo-budget-art-253 (classification économique) reste à extraire. Compensations en
-    # espèces de 2012 et 2018 (articles 255-256) : rattachement D.62 non tranché (backlog).
-    serie_rendement:     # a_reconstituer : jo-budget-art-253
+    # Article 253 de la classification économique (tableau 15 des lois de budget, réalisé N-2,
+    # 2015-2024). Avant 2015, les intitulés du tableau 6 (denrées, denrées et carburants, blé et
+    # fourrage, biens alimentaires stratégiques, biens) ne sont pas raccordés (catalog.yml).
+    # Les compensations en espèces aux ménages n'en font pas partie (SCN 2008 § 7.99 ; MSFP 2014
+    # § 6.85) : rattachements D.62 séparés ci-dessous. L'article 256 (2019-2020) mêle soutien en
+    # espèces et aliments du bétail (tableau 6 de la loi 2021, p. 8) : ni ici ni en D.62 tant que
+    # la ventilation n'est pas publiée (décision humaine du 2026-12-11 ;
+    # docs/notes/subsidies-d62-avis-2026-12-11.md § 3).
+    serie_rendement: jo-budget-art-253
+    denominateurs: [depenses_publiques]
+    ruptures:            # catalog.yml : le réalisé 2018 (loi de 2020) exclut les 29 unités
+      2019: "from 2019 the general budget includes 29 public units that the actual of 2018 leaves out"
     volume: subsidies
     chapitre: _subsidies
     ancre: sec-sub-cost
+
+  - ref: jo-budget-compensation-carburants
+    libelle: Fuel cash compensation to households, 2012-2014 (table 6)
+    categorie: prestation
+    operation: D.62
+    libelle_operation: social benefits other than social transfers in kind
+    ligne_tofe: Current expenditure
+    # Ligne « تعويض دعم المحروقات » ; hors article 253 (loi 2014, tableaux 6 et 14) ; article 272
+    # probable, non lu (avis du 2026-12-11 § 1.4). Assistance sociale en espèces.
+    serie_rendement: jo-budget-compensation-carburants
+    denominateurs: [depenses_publiques]
+    volume: subsidies
+    chapitre: _subsidies
+    ancre: sec-sub-fuel-transfer
+
+  - ref: jo-budget-filet-social-nominatif
+    libelle: Cash support to eligible households, article 255 (2018)
+    categorie: prestation
+    operation: D.62
+    libelle_operation: social benefits other than social transfers in kind
+    ligne_tofe: Current expenditure
+    # La loi de budget classe l'article 255 dans le groupe 25 « الإعانات » (loi 2018, p. 18) ;
+    # reclassé ici en prestation sociale (SCN 2008 § 7.99 ; définitions du MoF, bulletin 2026,
+    # p. 10). Un seul point : réalisé 2018 = 161,13 M JD.
+    serie_rendement: jo-budget-filet-social-nominatif
+    denominateurs: [depenses_publiques]
+    volume: subsidies
+    chapitre: _subsidies
+    ancre: sec-sub-bread-programme

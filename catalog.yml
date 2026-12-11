@@ -155,7 +155,17 @@
     - "2017 manque : la loi 2019 (tableau 15, p. 24) n'imprime ni l'article 253 ni l'article 255, alors que le total du groupe 25 les inclut ; le résidu (réalisé 2017 : 119 199 milliers de JD) égale, colonne par colonne, les lignes « دعم المواد التموينية » + « شبكة الامان الاجتماعي/الدعم النقدي لمستحقيه » + « دعم الأعلاف » du tableau 6 (exception expliquée, scripts/series_budget.py). Aucune valeur imputée."
     - "Zéros imprimés conservés : 2019 et 2020 (lois 2021 et 2022) ; le soutien de ces années passe par l'article 256 « شبكة الامان الاجتماعي ودعم السلع » (jo-budget-filet-social-global)."
     - "Contrôles : totaux de groupe et total général de la classification (six colonnes) ; réalisé = ligne du tableau 6 de la même loi : « دعم المواد التموينية » (2015-2016), « دعم الأعلاف » (2018), « دعم القمح والأعلاف » (2021-2022), « دعم السلع » (2023-2024). Les intitulés du tableau 6 changent, l'article non : périmètre (produits couverts) non vérifié d'une année à l'autre."
-    - "Avant la loi 2017, le tableau « خلاصة التصنيف الاقتصادي للنفقات العامة المقدرة » n'imprime que l'estimation de l'année (courant, capital, total), sans réalisé : la série commence en 2015. Estimations des lois non retenues."
+    - "Avant la loi 2017, le tableau « خلاصة التصنيف الاقتصادي للنفقات العامة المقدرة » n'imprime que l'estimation de l'année (courant, capital, total), sans réalisé : la série commence en 2015. Estimations de l'année de chaque loi : jo-budget-art-253-estime."
+- id: jo-budget-art-253-estime
+  titre: Article 253, subsidies in support of goods, إعانات لدعم السلع, economic classification of current expenditure (estimate in the budget law of the year)
+  unite: millions de JD courants
+  sources:
+    - nom: General Budget Department, budget laws 2017-2018 and 2020-2026, table 15 « خلاصة التصنيف الاقتصادي للنفقات الجارية », group 25, article 253 (column « estimate » of the year of the law)
+      url: https://www.gbd.gov.jo
+  caveats:
+    - "Estimation de l'année de la loi (3e des six colonnes : indicatif N+2, indicatif N+1, estimation N, réestimé N-1, budget N-1, réalisé N-2), lois 2017-2018 et 2020-2026 ; période = année de la loi. Prévision votée, pas une dépense : à lire face au réalisé (jo-budget-art-253)."
+    - "2019 manque : la loi 2019 n'imprime pas l'article 253 (voir jo-budget-art-253). Les lois antérieures à 2017 impriment l'estimation de l'année dans un autre tableau (« خلاصة التصنيف الاقتصادي للنفقات العامة المقدرة ») : non relevée."
+    - "Estimation 2020 imprimée à 0 (loi 2020) ; les estimations 2018-2020 n'incluent pas le soutien en espèces des articles 255 et 256."
 - id: mof-subv-produits-mensuel
   titre: "Goods subsidies paid by month, Goods Subsidies (اعانات دعم السلع), Ministry of Finance bulletin"
   unite: millions de JD courants

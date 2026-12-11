@@ -400,7 +400,7 @@ sections:
       - '"Fuel subsidies"'
     etablit: >-
       The budget headings of subsidies on goods and of cash compensation (actual, current JD),
-      the MoF split of foodstuffs and oil (2003-2008), article 253 across headings (2016-2026),
+      the MoF split of foodstuffs and oil (2003-2008), article 253 across headings (2015-2026),
       the monthly payments of 2025-2026, then the IMF tables, each family in its own subsection.
     prose:
       - >-
@@ -465,7 +465,7 @@ sections:
         todo:
           - "(donnees) nouvelle série relevée jo-mof-subv-denrees-2003-2008 / jo-mof-subv-petrole-2003-2008 (catalog.yml, data/releves/) ; relire les en-têtes de colonnes à l'image"
       - id: cost-article-253
-        titre: "Article 253 in the economic classification of the budget laws, 2016-2026"
+        titre: "Article 253 in the economic classification of the budget laws, 2015-2026"
         etablit: >-
           One article under successive headings: actual 131.3 (2016), 55.7 (2018), 55.0 (2021),
           60.0 (2022), 157.0 (2023), 217.6 million JD (2024); estimates 2025-2026.
@@ -474,8 +474,23 @@ sections:
             The identity of the article across headings (verifie) and the 2022 proof (law 2024,
             table 6: « wheat and fodder » 60 million, « strategic food » 0). Actual and
             estimate columns never in the same sentence without saying which.
-        todo:
-          - "(donnees) nouvelle série jo-budget-art-253 (réalisé de la classification économique, colonne N−2) ; numéro du tableau à confirmer ; mettre à jour la caveat de jo-budget-subv-produits dans catalog.yml"
+        blocs:
+          - type: tableau_series
+            label: tbl-sub-article-253
+            legende: >-
+              Article 253, subsidies in support of goods, in the economic classification of the
+              budget laws: estimate in the law of the year and actual, 2015-2026
+            unite: million JD
+            series:
+              - {serie: jo-budget-art-253-estime, libelle: Estimate in the budget law of the year}
+              - {serie: jo-budget-art-253, libelle: Actual}
+            note: >-
+              Estimate: column of the year of the law (laws for 2017, 2018 and 2020 to 2026).
+              Actual: column printed two years later (laws for 2017, 2018 and 2020 to 2026, for
+              2015, 2016 and 2018 to 2024). The law for 2019 does not print article 253, so 2017
+              has neither an actual nor 2019 an estimate; the laws before 2017 print the estimate
+              of their year in another table, not read here. The estimates for 2018 to 2020 do
+              not include the cash support of articles 255 and 256.
       - id: cost-monthly-2026
         titre: "Monthly payments in the Ministry of Finance bulletin, 2025-2026"
         etablit: >-
@@ -533,7 +548,14 @@ sections:
         compensations are payments to households, not subsidies on products; NEPCO's losses are
         not a government subsidy unless government pays them. Comparator: net taxes on products
         (jo-impots-nets-produits), taxes less subsidies, not a subsidy series.
+      - >-
+        Decided 2026-12-11 (docs/notes/subsidies-d62-avis-2026-12-11.md): the cash compensations
+        of 2012-2014 and 2018-2020 are social assistance benefits in cash (SNA 2008 § 7.99, GFSM
+        2014 § 6.85), not subsidies; the budget law nevertheless files articles 255-256 in group
+        25 « الإعانات », against the MoF's own definitions (bulletin Oct. 2026, p. 2 printed;
+        bulletin Dec. 2008, table 4). Article 256 mixes cash support and fodder: not separable.
+        No operation code in the published page. plan-macro.yml: subsidies → D.31 with
+        jo-budget-art-253; fuel compensation and article 255 → D.62; article 256 left out.
     todo:
       - "(donnees) subventions sur les produits des comptes nationaux du DoS : série à trouver"
-      - "(donnees) rattachement plan-macro.yml « subsidies » (D.31, catégorie dépense, sans serie_rendement : intitulés successifs) ; classement des compensations en espèces (D.62 ?) à trancher par l'humain"
 base_legislative: false
