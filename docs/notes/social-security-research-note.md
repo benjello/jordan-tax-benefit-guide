@@ -96,3 +96,185 @@ Réductions :
   du chapitre (17 %) est désormais rattaché à l'art. 72 a.
 - Non trouvés : plafond indexé courant, taux santé ; règles militaires partielles (hors loi
   11/2023) ; prestations chômage, accidents, maternité non résumées.
+
+## Références candidates
+
+Dix entrées (aucune déjà présente dans `site/en/subsidies/references.json`). Règl. 56, 59 et 60 de 2024 : amendements incorporés aux textes consolidés des règl. 14, 16 et 15 ; pas d'entrée séparée (JO non vu). Lois 30/1978, 19/2001 et 7/2010 : citées par ricochet, non au corpus, sans entrée.
+
+```json
+[
+  {
+    "id": "jo-ss-law-1-2014",
+    "type": "legislation",
+    "title": "قانون الضمان الاجتماعي رقم (1) لسنة 2014 وتعديلاته",
+    "title-short": "Social Security Law 1/2014",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "URL": "https://www.ssc.gov.jo/",
+    "note": "signée le 13/1/2014 (art. 107-108 lus, p. 96) ; numéro, date et page du JO non lus (JO non vu) : statut annonce ; version SSC de 2021 (intègre la loi 24/2019, pas la loi 11/2023) : ssc-loi-1-2014-ar.pdf, sha256 8ea6891a8936d156a43c83e067ffc80bae77b9e9c2308ff1dc259226f3f6b49c ; 1 097 903 o ; page https://www.ssc.gov.jo/"
+  },
+  {
+    "id": "ssc-ss-law-1-2014-consolidated-2023-ar",
+    "type": "legislation",
+    "title": "قانون الضمان الاجتماعي رقم (1) لسنة 2014 وتعديلاته — نسخة موحدة حتى 16/4/2023 (مسحوب ضوئياً)",
+    "title-short": "Social Security Law 1/2014, consolidated text to 16/4/2023 (Arabic scan)",
+    "authority": "المؤسسة العامة للضمان الاجتماعي",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          4,
+          16
+        ]
+      ]
+    },
+    "container-title": "موقع المؤسسة العامة للضمان الاجتماعي",
+    "URL": "https://www.ssc.gov.jo/",
+    "note": "texte consolidé SSC, scanné sans couche texte ; art. 59 lu sur l'image ; sha256 7bd6415d26a15ed0ecb3b0005d655f93455622f83a52c2375ef0bb53b975e8a6 ; 45 898 964 o ; source de la loi 1/2014 modifiée, non un JO ; URL du fichier non consignée (page https://www.ssc.gov.jo/)"
+  },
+  {
+    "id": "ssc-ss-law-1-2014-consolidated-2025-en",
+    "type": "legislation",
+    "title": "Social Security Law, Law No. (1) for the year 2014 and its amendments, according to the latest amendments until April 16, 2023 (English)",
+    "title-short": "Social Security Law 1/2014, consolidated English text (2023 amendments)",
+    "authority": "Social Security Corporation",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "Social Security Corporation",
+    "URL": "https://www.ssc.gov.jo/",
+    "note": "traduction anglaise SSC, source non officielle pour la valeur juridique (l'arabe fait foi) ; sha256 6c163737e567fb21695c4103754441d6ab0d17f12047a20f9a8071e066a50c64 ; 579 480 o ; URL du fichier non consignée (page https://www.ssc.gov.jo/) ; cité pour l'art. 91 (plafond de la pension)"
+  },
+  {
+    "id": "jo-ss-law-24-2019",
+    "type": "legislation",
+    "title": "قانون رقم (24) لسنة 2019 — قانون معدل لقانون الضمان الاجتماعي",
+    "title-short": "Law 24/2019 amending the Social Security Law",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "note": "JO p. 5554-5557 lues sur le PDF (en-tête « الجريدة الرسمية », p. 5554) ; n° 5599 du 1/10/2019 tiré d'une note du texte SSC 2021 : statut annonce, non vu au JO ; art. 2 (art. 4 د) et art. 64 ح ; sha256 10047a9d72117005311184c1ea3e97b1dcaa5c13f5bd3f589d256a5cbe5bdc17 ; 544 635 o ; URL du fichier non consignée"
+  },
+  {
+    "id": "jo-ss-law-11-2023",
+    "type": "legislation",
+    "title": "قانون رقم (11) لسنة 2023 — قانون معدل لقانون الضمان الاجتماعي",
+    "title-short": "Law 11/2023 amending the Social Security Law",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          4,
+          16
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "URL": "https://www.adaleh.info/Art.aspx?Typ=2&Id=1382",
+    "note": "JO n° 5851, p. 1782, 16/4/2023 et entrée en vigueur au 1/1/2023 (art. 1), lus sur la reproduction du centre Adaleh (source secondaire) : adaleh-ssc-loi-11-2023-ar.html, sha256 4db097bd870ec9d8f260a3d7ff0dd3bc95ce06e2aaed68843fbe999fd533c654 ; 88 336 o ; JO lui-même non vu ; le PDF ssc.gov.jo (law-11.2023-compressed.pdf) renvoie 403"
+  },
+  {
+    "id": "ssc-reg-14-2015-coverage",
+    "type": "legislation",
+    "title": "نظام الشمول بتأمينات المؤسسة العامة للضمان الاجتماعي رقم (14) لسنة 2015 (بصيغته المعدلة بالنظام رقم (56) لسنة 2024)",
+    "title-short": "Coverage Regulation 14/2015 as amended by Regulation 56/2024",
+    "authority": "المؤسسة العامة للضمان الاجتماعي",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "موقع المؤسسة العامة للضمان الاجتماعي",
+    "URL": "https://www.ssc.gov.jo/",
+    "note": "taux des branches : art. 12 (p. 16-17) ; effet 1/9/2024 ; JO 5947 cité par la page de garde SSC, non vu au JO ; texte consolidé SSC, sha256 c026928606d79cbcb8757d420a88febc6ec12e92484118da59423347fe17fc49 ; 587 748 o ; URL du fichier non consignée (page https://www.ssc.gov.jo/)"
+  },
+  {
+    "id": "ssc-reg-15-2015-benefits",
+    "type": "legislation",
+    "title": "نظام المنافع التأمينية للمؤسسة العامة للضمان الاجتماعي رقم (15) لسنة 2015 (بصيغته المعدلة بالنظام رقم (60) لسنة 2024)",
+    "title-short": "Benefits Regulation 15/2015 as amended by Regulation 60/2024",
+    "authority": "المؤسسة العامة للضمان الاجتماعي",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "موقع المؤسسة العامة للضمان الاجتماعي",
+    "URL": "https://www.ssc.gov.jo/",
+    "note": "effet 12/9/2024 ; JO 5949 cité par la page de garde SSC, non vu au JO ; sha256 2f72bce9033e1959c910a0a46ed3d4a078eb2b482c4d6d97bbc1a043d016b8bb ; 730 074 o ; URL du fichier non consignée (page https://www.ssc.gov.jo/)"
+  },
+  {
+    "id": "ssc-reg-16-2015-committees",
+    "type": "legislation",
+    "title": "نظام اللجان التأمينية والطبية للمؤسسة العامة للضمان الاجتماعي رقم (16) لسنة 2015 (بصيغته المعدلة بالنظام رقم (59) لسنة 2024)",
+    "title-short": "Insurance and Medical Committees Regulation 16/2015 as amended by Regulation 59/2024",
+    "authority": "المؤسسة العامة للضمان الاجتماعي",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "موقع المؤسسة العامة للضمان الاجتماعي",
+    "URL": "https://www.ssc.gov.jo/",
+    "note": "effet 12/9/2024 ; JO 5949 cité par la page de garde SSC, non vu au JO ; sha256 2f3a41c4dd88c883ce68487d522246fd9b35706f0343f0eb2e9d71d7d9874064 ; 489 397 o ; URL du fichier non consignée (page https://www.ssc.gov.jo/)"
+  },
+  {
+    "id": "ssc-reg-45-2024-old-age-reduction",
+    "type": "legislation",
+    "title": "نظام تخفيض اشتراكات تأمين الشيخوخة والعجز والوفاة للعاملين في منشآت القطاع الخاص رقم (45) لسنة 2024",
+    "title-short": "Regulation 45/2024 reducing old-age, disability and death contributions (private-sector firms)",
+    "authority": "المؤسسة العامة للضمان الاجتماعي",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "موقع المؤسسة العامة للضمان الاجتماعي",
+    "URL": "https://www.ssc.gov.jo/",
+    "note": "art. 1 : à la publication ; page de garde : 1/8/2024 (conflit de date d'effet) ; art. 3 : réductions 40 % / 20 % ; JO non vu ; sha256 831193559aa4150c933608cee464945e8b919be71fe6754fd1ad093aae5dc1f6 ; 272 887 o ; URL du fichier non consignée (page https://www.ssc.gov.jo/)"
+  },
+  {
+    "id": "ssc-reg-74-2024-maternity",
+    "type": "legislation",
+    "title": "نظام الحماية الاجتماعية المرتبط بتأمين الأمومة رقم (74) لسنة 2024",
+    "title-short": "Regulation 74/2024 on social protection linked to maternity insurance",
+    "authority": "المؤسسة العامة للضمان الاجتماعي",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "موقع المؤسسة العامة للضمان الاجتماعي",
+    "URL": "https://www.ssc.gov.jo/",
+    "note": "adopté en Conseil des ministres le 15/10/2024 ; en vigueur à la publication ; JO non vu ; fichier SSC daté 2026 ; sha256 c78bc4d424e26b1592e8c79063cf6c30e5e2142beb6fae27003094b53479c299 ; 529 303 o ; URL du fichier non consignée (page https://www.ssc.gov.jo/)"
+  }
+]
+```

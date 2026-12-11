@@ -82,3 +82,532 @@ qui contredit les tranches à 50 % et 55 % du même article. Non tranché.
 - Lois de 1933, 1951, 1954 : texte brouillé, barèmes non extraits (barème 1933 en « tableau A »).
 - Loi 28/2009 : une seule source ; réduction annuelle éventuelle (art. 11 C) non vérifiée.
 - Compte de solidarité : taux et seuil lus dans la consolidée seulement.
+
+
+## Références candidates
+
+Entrées CSL-JSON pour `site/en/income-tax/references.json` (30 entrées). Clés **déjà présentes** dans `site/en/subsidies/references.json`, reprises à l'identique : `jo-budget-law-2009`, `-2014`, `-2017`, `-2018`, `-2020` à `-2026`. Autres lois de budget (2010-2013, 2015, 2016, 2019) : nouvelles. Numéros de JO et dates : non lus, notés « JO non vu » ; pages de JO seulement quand lues sur le texte (57/1985, 34/2014, 38/2018). Loi temporaire 34/1982 : aucun fichier, pas de référence.
+
+```json
+[
+  {
+    "id": "jo-income-tax-law-1933",
+    "type": "legislation",
+    "title": "قانون ضريبة الدخل لسنة 1933 وتعديلاته",
+    "title-short": "Income Tax Law of 1933",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          1933
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "URL": "https://www.istd.gov.jo/EBV4.0/Root_Storage/AR/EB_List_Page/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9_%D8%A7%D9%84%D8%AF%D8%AE%D9%84_%D9%84%D8%B3%D9%86%D8%A9_1933_%D9%88%D8%AA%D8%B9%D8%AF%D9%8A%D9%84%D8%A7%D8%AA%D9%87-0.pdf",
+    "note": "version modifiée (consolidée non officielle) de l'ISTD ; entrée en vigueur avril 1933 lue p. 1 (chiffres brouillés) ; numéro de la loi, numéro et date du JO non lus ; JO non vu ; statut annonce ; fichier istd-loi-ir-1933-modifiee-ar.pdf ; sha256 503fc448591d548feeccfd9bb481e9b74e815e20319f90a09d9a40699724a5e0 ; 539 759 o"
+  },
+  {
+    "id": "jo-income-tax-law-50-1951",
+    "type": "legislation",
+    "title": "قانون ضريبة الدخل رقم (50) لسنة 1951 وتعديلاته",
+    "title-short": "Income Tax Law 50/1951",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          1951
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "URL": "https://www.istd.gov.jo/EBV4.0/Root_Storage/AR/EB_List_Page/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9_%D8%A7%D9%84%D8%AF%D8%AE%D9%84_%D8%B1%D9%82%D9%85_50_%D9%84%D8%B3%D9%86%D8%A9_1951_%D9%88%D8%AA%D8%B9%D8%AF%D9%8A%D9%84%D8%A7%D8%AA%D9%87.pdf",
+    "note": "version modifiée (consolidée non officielle) de l'ISTD ; chiffres brouillés ; numéro et date du JO non lus : « JO non vu » ; statut annonce ; fichier istd-loi-50-1951-ir-modifiee-ar.pdf ; sha256 11098c0e1cce5a93fc771328659382b640cdfe639667df9d639657308add6f7a ; 600 881 o"
+  },
+  {
+    "id": "jo-income-tax-law-12-1954",
+    "type": "legislation",
+    "title": "قانون ضريبة الدخل رقم (12) لسنة 1954 وتعديلاته",
+    "title-short": "Income Tax Law 12/1954",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          1954
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "URL": "https://www.istd.gov.jo/EBV4.0/Root_Storage/AR/EB_List_Page/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9_%D8%A7%D9%84%D8%AF%D8%AE%D9%84_12_%D9%84%D8%B3%D9%86%D8%A9_1954_%D9%88%D8%AA%D8%B9%D8%AF%D9%8A%D9%84%D8%A7%D8%AA%D9%87.pdf",
+    "note": "version modifiée (consolidée non officielle) de l'ISTD ; chiffres brouillés ; numéro et date du JO non lus : « JO non vu » ; statut annonce ; fichier istd-loi-12-1954-ir-modifiee-ar.pdf ; sha256 7b0c9cfd49503f8a96c6321ff0290e2db922d0b4cbf05b4c4e4afd2b25d1ac6d ; 689 160 o"
+  },
+  {
+    "id": "jo-income-tax-law-25-1964",
+    "type": "legislation",
+    "title": "قانون ضريبة الدخل رقم (25) لسنة 1964",
+    "title-short": "Income Tax Law 25/1964",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          1964
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "URL": "https://www.istd.gov.jo/EBV4.0/Root_Storage/AR/EB_List_Page/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9_%D8%A7%D9%84%D8%AF%D8%AE%D9%84_25_%D9%84%D8%B3%D9%86%D8%A9_1964-1.pdf",
+    "note": "entrée en vigueur 1er avril 1964 (année brouillée) ; numéro 25 lu seulement dans la consolidée anglaise (istd-loi-34-2014-impot-revenu-en.pdf p. 43) ; numéro et date du JO non lus : « JO non vu » ; statut annonce ; fichier istd-loi-25-1964-ir-ar.pdf ; sha256 2d0dbc3978a284ef39c297ce2419d94ea5a86f7750be30d1057b0f9a402ce44f ; 696 131 o"
+  },
+  {
+    "id": "jo-income-tax-law-57-1985",
+    "type": "legislation",
+    "title": "قانون ضريبة الدخل رقم (57) لسنة 1985",
+    "title-short": "Income Tax Law 57/1985",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          1985
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "page": "1403-",
+    "URL": "https://www.istd.gov.jo/ebv4.0/root_storage/ar/eb_list_page/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9_%D8%A7%D9%84%D8%AF%D8%AE%D9%84_57_%D9%84%D8%B3%D9%86%D8%A9_1985_%D8%A7%D9%84%D8%A7%D8%B5%D9%84%D9%8A.pdf",
+    "note": "texte original scanné ; art. 13 (JO p. 1409) et art. 17 (JO p. 1411) lus en image ; JO p. 1403 (début) ; numéro et date du JO non lus : « JO non vu » ; consolidée non officielle : istd-loi-57-1985-consolidee-ar.pdf, sha256 7621388f9b95b9daae407c8c62e9c3ff4aab3be61c62ab06b4c008c80ee7c123 ; statut verifie (image) ; fichier istd-loi-57-1985-originale-ar.pdf ; sha256 1d43d65b1b1c23a5819ee671a9b2c0ad1ccc1ba8675d255569adc9c545d96f20 ; 594 455 o"
+  },
+  {
+    "id": "jo-income-tax-temp-law-28-2009",
+    "type": "legislation",
+    "title": "قانون مؤقت رقم (28) لسنة 2009 (الفترات 2010 لغاية 2014)",
+    "title-short": "Temporary Income Tax Law 28/2009",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "URL": "https://www.istd.gov.jo/EBV4.0/Root_Storage/AR/EB_List_Page/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D9%85%D8%A4%D9%82%D8%AA_%D8%B1%D9%82%D9%85_%2828%29_%D9%84%D8%B3%D9%86%D8%A9_2009_%28%D8%A7%D9%84%D9%81%D8%AA%D8%B1%D8%A7%D8%AA_2010_%D9%84%D8%BA%D8%A7%D9%8A%D8%A9_2014%29.pdf",
+    "note": "titre = intitulé du fichier ISTD ; entrée en vigueur 1er janvier 2010 (art. 1, couche texte) ; numéro 28 lu en image (OCR « ١١ ») ; numéro, date et page du JO non lus : « JO non vu » ; une seule source ; statut verifie (1 source) ; fichier istd-loi-temporaire-28-2009-ir-ar.pdf ; sha256 391e969f84b0de9e9a6cfa589178400206f36ad6d7272a831af91a6a6f920da3 ; 190 121 o"
+  },
+  {
+    "id": "jo-income-tax-law-34-2014",
+    "type": "legislation",
+    "title": "قانون ضريبة الدخل رقم (34) لسنة 2014",
+    "title-short": "Income Tax Law 34/2014",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "page": "7390",
+    "URL": "https://www.istd.gov.jo/ebv4.0/root_storage/ar/eb_list_page/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9_%D8%A7%D9%84%D8%AF%D8%AE%D9%84_%D8%A7%D9%84%D8%A7%D8%B5%D9%84%D9%8A_%D8%B1%D9%82%D9%85_34_%D9%84%D8%B3%D9%86%D8%A9_2014-0.pdf",
+    "note": "texte original scanné ; entrée en vigueur 1er janvier 2015 (art. 1) ; JO p. 7390 lu en image ; numéro et date du JO non lus : « JO non vu » ; chiffres arabes p. 13-14 à relire ; statut verifie ; fichier istd-loi-34-2014-originale-ar.pdf ; sha256 ba0e2ad4ea3d8ed0affd79b11cecbeb2c3e2b19d9219560772898b7858416a06 ; 4 592 688 o"
+  },
+  {
+    "id": "jo-income-tax-law-38-2018",
+    "type": "legislation",
+    "title": "قانون ضريبة الدخل المعدل رقم (38) لسنة 2018",
+    "title-short": "Law 38/2018 amending the Income Tax Law",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "page": "7285",
+    "URL": "https://www.istd.gov.jo/EBV4.0/Root_Storage/AR/EB_List_Page/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9_%D8%A7%D9%84%D8%AF%D8%AE%D9%84_%D8%A7%D9%84%D9%85%D8%B9%D8%AF%D9%84_%D8%B1%D9%82%D9%85_38_%D9%84%D8%B3%D9%86%D8%A9_2018.pdf",
+    "note": "entrée en vigueur 1er janvier 2019 (art. 1) ; JO p. 7285 lu en image ; numéro et date du JO non lus : « JO non vu » ; traduction anglaise non officielle de l'ISTD : istd-loi-38-2018-modificative-ir-en.pdf, sha256 117a1d86b3875c63cc4c6a69262c3e0052a04b66a0b4a76f3ad0aca9400dd567 ; statut verifie ; fichier istd-loi-38-2018-modificative-ir-ar.pdf ; sha256 c9032d204fc757aada0d5af05b3b338abed3186c54fcc6efcd569c4539733e53 ; 1 863 622 o"
+  },
+  {
+    "id": "istd-income-tax-law-34-2014-consolidated-ar",
+    "type": "legislation",
+    "title": "قانون ضريبة الدخل الأصلي لسنة 2014 وتعديلاته",
+    "title-short": "Income Tax Law 34/2014 as amended (Arabic consolidated text)",
+    "authority": "دائرة ضريبة الدخل والمبيعات",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "URL": "https://www.istd.gov.jo/ebv4.0/root_storage/ar/eb_list_page/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9_%D8%A7%D9%84%D8%AF%D8%AE%D9%84_%D8%A7%D9%84%D8%A7%D8%B5%D9%84%D9%8A_%D9%84%D8%B3%D9%86%D8%A9_2014_%D9%88%D8%AA%D8%B9%D8%AF%D9%8A%D9%84%D8%A7%D8%AA%D9%87.pdf",
+    "note": "consolidation arabe non officielle de l'ISTD, non datée (année 2018 : dernière modification intégrée, d'après l'intitulé du fichier de la version anglaise ; à confirmer) ; art. 9 p. 14-15, art. 11 p. 16-18 ; source de droit = JO (jo-income-tax-law-34-2014, jo-income-tax-law-38-2018) ; fichier istd-loi-34-2014-consolidee-ar.pdf ; sha256 e26a9e041bb01b4b38d72b372b22f03e6e8fdee603f47aac33bdba683be12f1c ; 752 058 o"
+  },
+  {
+    "id": "istd-income-tax-law-34-2014-consolidated-en",
+    "type": "legislation",
+    "title": "Income Tax Law No. 34 of 2014 amended by Law No. 38 of 2018 (unofficial English translation, ISTD)",
+    "title-short": "Income Tax Law 34/2014 as amended (English consolidated translation)",
+    "authority": "Income and Sales Tax Department, Jordan",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "URL": "https://www.istd.gov.jo/ebv4.0/root_storage/en/eb_list_page/income_tax_law_no_34_of_2014_amended_by_law_no_38_of_2018.pdf",
+    "note": "traduction anglaise non officielle de l'ISTD, non datée (2018 : d'après l'intitulé du fichier ; à confirmer) ; art. 2 p. 1-3, art. 9 p. 11-12, art. 11 p. 13-14 ; cite la loi temporaire 34/1982 p. 43 ; fichier istd-loi-34-2014-modifiee-38-2018-en.pdf ; sha256 01cb1687f4c920d29dcf398676845128e55e334edc2b6ea771b063714851c40c ; 717 915 o"
+  },
+  {
+    "id": "jo-budget-law-2009",
+    "type": "legislation",
+    "title": "قانون رقم (1) لسنة 2009 — قانون الموازنة العامة للسنة المالية 2009",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "page": "6530-",
+    "note": "numéro et date du JO non lus sur la page ; fichier gbd-loi-budget-2009-articles-ar.pdf ; statut annonce",
+    "title-short": "General Budget Law 2009"
+  },
+  {
+    "id": "jo-budget-law-2010",
+    "type": "legislation",
+    "title": "قانون مؤقت رقم (30) لسنة 2010 — قانون الموازنة العامة للسنة المالية 2010",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2010/ar/1.pdf",
+    "note": "numéro 30 (loi temporaire) lu en image, page 1 ; numéro, date et page du JO non lus (sauf indication) : statut annonce ; tableaux (art. 1111, tableau 8) : gbd-loi-budget-2010-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2010/ar/2.pdf ; articles : gbd-loi-budget-2010-articles-ar.pdf ; sha256 4d470ae915e165a32192b573737455be7ab50d060f88ee53f36120684bd8978b ; 232 190 o ; loi temporaire (art. 31 de la Constitution), conseil des ministres du 8/12/2009",
+    "title-short": "General Budget Law 2010"
+  },
+  {
+    "id": "jo-budget-law-2011",
+    "type": "legislation",
+    "title": "قانون الموازنة العامة للسنة المالية 2011",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2011/ar/1.pdf",
+    "note": "numéro de la loi non lu (cachet manuscrit illisible sur la page 1) ; numéro, date et page du JO non lus (sauf indication) : statut annonce ; tableaux (art. 1111, tableau 8) : gbd-loi-budget-2011-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2011/ar/2.pdf ; articles : gbd-loi-budget-2011-articles-ar.pdf ; sha256 c74aa9d4ea6667593c05ec28eefb02ffaa61f658ca75ef6f1b99a272b49fdd8f ; 2 893 716 o",
+    "title-short": "General Budget Law 2011"
+  },
+  {
+    "id": "jo-budget-law-2012",
+    "type": "legislation",
+    "title": "قانون رقم (8) لسنة 2012 — قانون الموازنة العامة للسنة المالية 2012",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2012/ar/1.pdf",
+    "note": "numéro 8 lu en image ; JO p. 1077 (en-tête de la page 1) ; numéro, date et page du JO non lus (sauf indication) : statut annonce ; tableaux (art. 1111, tableau 8) : gbd-loi-budget-2012-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2012/ar/2.pdf ; articles : gbd-loi-budget-2012-articles-ar.pdf ; sha256 694c2fc4476bb98f55c471297a83be47e7c71c1116894f3ecc554264cc004af1 ; 207 567 o",
+    "title-short": "General Budget Law 2012",
+    "page": "1077"
+  },
+  {
+    "id": "jo-budget-law-2013",
+    "type": "legislation",
+    "title": "قانون رقم (4) لسنة 2013 — قانون الموازنة العامة للسنة المالية 2013",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2013/ar/1.pdf",
+    "note": "numéro 4 lu en image (chiffre arabe peu net : à confirmer) ; numéro, date et page du JO non lus (sauf indication) : statut annonce ; tableaux (art. 1111, tableau 8) : gbd-loi-budget-2013-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2013/ar/2.pdf ; articles : gbd-loi-budget-2013-articles-ar.pdf ; sha256 a222c6dd6df34bd71cf03d687969544c7f03983f0b4ec0b8f8e11981ba6d12dc ; 4 429 867 o",
+    "title-short": "General Budget Law 2013"
+  },
+  {
+    "id": "jo-budget-law-2014",
+    "type": "legislation",
+    "title": "قانون رقم (5) لسنة 2014 — قانون الموازنة العامة للسنة المالية 2014",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2014/ar/1.pdf",
+    "note": "numéro de la loi lu sur la 1re page du fichier gbd-loi-budget-2014-articles-ar.pdf (image, 2026-12-11) ; numéro, date et page du JO non lus : statut annonce ; tableaux (pages citées) : gbd-loi-budget-2014-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2014/ar/2.pdf",
+    "title-short": "General Budget Law 2014"
+  },
+  {
+    "id": "jo-budget-law-2015",
+    "type": "legislation",
+    "title": "قانون رقم (8) لسنة 2015 — قانون الموازنة العامة للسنة المالية 2015",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2015/ar/1.pdf",
+    "note": "numéro 8 lu en image ; numéro, date et page du JO non lus (sauf indication) : statut annonce ; tableaux (art. 1111, tableau 8) : gbd-loi-budget-2015-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2015/ar/2.pdf ; articles : gbd-loi-budget-2015-articles-ar.pdf ; sha256 a4c52f942362869dfd10f37c03d6cbcd96d9f7f920cc21bf4bea1e791ab07429 ; 269 975 o",
+    "title-short": "General Budget Law 2015"
+  },
+  {
+    "id": "jo-budget-law-2016",
+    "type": "legislation",
+    "title": "قانون رقم (3) لسنة 2016 — قانون الموازنة العامة للسنة المالية 2016",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2016/ar/1.pdf",
+    "note": "numéro 3 lu en image ; numéro, date et page du JO non lus (sauf indication) : statut annonce ; tableaux (art. 1111, tableau 8) : gbd-loi-budget-2016-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2016/ar/2.pdf ; articles : gbd-loi-budget-2016-articles-ar.pdf ; sha256 a98fc1c9af63e41c8345cc090a2212f357e4bd6d92c71f911fcdd9fbf5a30518 ; 3 489 255 o",
+    "title-short": "General Budget Law 2016"
+  },
+  {
+    "id": "jo-budget-law-2017",
+    "type": "legislation",
+    "title": "قانون رقم (2) لسنة 2017 — قانون الموازنة العامة للسنة المالية 2017",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2017/ar/1.pdf",
+    "note": "numéro de la loi lu sur la 1re page du fichier gbd-loi-budget-2017-articles-ar.pdf (image, 2026-12-11) ; numéro, date et page du JO non lus : statut annonce ; tableaux (pages citées) : gbd-loi-budget-2017-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2017/ar/2.pdf",
+    "title-short": "General Budget Law 2017"
+  },
+  {
+    "id": "jo-budget-law-2018",
+    "type": "legislation",
+    "title": "قانون رقم (1) لسنة 2018 — قانون الموازنة العامة للسنة المالية 2018",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2018/ar/1.pdf",
+    "note": "numéro de la loi lu sur la 1re page du fichier gbd-loi-budget-2018-articles-ar.pdf (image, 2026-12-11) ; numéro, date et page du JO non lus : statut annonce ; tableaux (pages citées) : gbd-loi-budget-2018-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2018/ar/2.pdf",
+    "title-short": "General Budget Law 2018"
+  },
+  {
+    "id": "jo-budget-law-2019",
+    "type": "legislation",
+    "title": "قانون رقم (1) لسنة 2019 — قانون الموازنة العامة للسنة المالية 2019",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2019/ar/1.pdf",
+    "note": "numéro 1 lu en image ; numéro, date et page du JO non lus (sauf indication) : statut annonce ; tableaux (art. 1111, tableau 8) : gbd-loi-budget-2019-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2019/ar/2.pdf ; articles : gbd-loi-budget-2019-articles-ar.pdf ; sha256 3100395191a1ed11612ff7df8b6c8479d58127347638c1c9765719f0673a2321 ; 5 623 394 o",
+    "title-short": "General Budget Law 2019"
+  },
+  {
+    "id": "jo-budget-law-2020",
+    "type": "legislation",
+    "title": "قانون رقم (4) لسنة 2020 — قانون الموازنة العامة للسنة المالية 2020",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2020/ar/1.pdf",
+    "note": "numéro de la loi lu sur la 1re page du fichier gbd-loi-budget-2020-articles-ar.pdf (image, 2026-12-11) ; numéro, date et page du JO non lus : statut annonce ; tableaux (pages citées) : gbd-loi-budget-2020-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2020/ar/2.pdf",
+    "title-short": "General Budget Law 2020"
+  },
+  {
+    "id": "jo-budget-law-2021",
+    "type": "legislation",
+    "title": "قانون رقم (5) لسنة 2021 — قانون الموازنة العامة للسنة المالية 2021",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2021/ar/1.pdf",
+    "note": "numéro de la loi lu sur la 1re page du fichier gbd-loi-budget-2021-articles-ar.pdf (image, 2026-12-11) ; numéro, date et page du JO non lus : statut annonce ; tableaux (pages citées) : gbd-loi-budget-2021-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2021/ar/2.pdf",
+    "title-short": "General Budget Law 2021"
+  },
+  {
+    "id": "jo-budget-law-2022",
+    "type": "legislation",
+    "title": "قانون رقم (2) لسنة 2022 — قانون الموازنة العامة للسنة المالية 2022",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2022/ar/1.pdf",
+    "note": "numéro de la loi lu sur la 1re page du fichier gbd-loi-budget-2022-articles-ar.pdf (couche texte) ; numéro, date et page du JO non lus : statut annonce ; tableaux (pages citées) : gbd-loi-budget-2022-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2022/ar/2.pdf",
+    "title-short": "General Budget Law 2022"
+  },
+  {
+    "id": "jo-budget-law-2023",
+    "type": "legislation",
+    "title": "قانون رقم (3) لسنة 2023 — قانون الموازنة العامة للسنة المالية 2023",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2023/ar/1.pdf",
+    "note": "numéro de la loi lu sur la 1re page du fichier gbd-loi-budget-2023-articles-ar.pdf (image, 2026-12-11) ; numéro, date et page du JO non lus : statut annonce ; tableaux (pages citées) : gbd-loi-budget-2023-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2023/ar/2.pdf",
+    "title-short": "General Budget Law 2023"
+  },
+  {
+    "id": "jo-budget-law-2024",
+    "type": "legislation",
+    "title": "قانون رقم (1) لسنة 2024 — قانون الموازنة العامة للسنة المالية 2024",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2024/ar/1.pdf",
+    "note": "numéro de la loi lu sur la 1re page du fichier gbd-loi-budget-2024-articles-ar.pdf (image, 2026-12-11) ; numéro, date et page du JO non lus : statut annonce ; tableaux (pages citées) : gbd-loi-budget-2024-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2024/ar/2.pdf",
+    "title-short": "General Budget Law 2024"
+  },
+  {
+    "id": "jo-budget-law-2025",
+    "type": "legislation",
+    "title": "قانون رقم (1) لسنة 2025 — قانون الموازنة العامة للسنة المالية 2025",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2025/ar/1.pdf",
+    "note": "numéro de la loi lu sur la 1re page du fichier gbd-loi-budget-2025-articles-ar.pdf (image, 2026-12-11) ; numéro, date et page du JO non lus : statut annonce ; tableaux (pages citées) : gbd-loi-budget-2025-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2025/ar/2.pdf",
+    "title-short": "General Budget Law 2025"
+  },
+  {
+    "id": "jo-budget-law-2026",
+    "type": "legislation",
+    "title": "قانون رقم (16) لسنة 2025 — قانون الموازنة العامة للسنة المالية 2026",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2026/ar/1.pdf",
+    "note": "numéro de la loi lu sur la 1re page du fichier gbd-loi-budget-2026-articles-ar.pdf (couche texte) ; numéro, date et page du JO non lus : statut annonce ; tableaux (pages citées) : gbd-loi-budget-2026-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2026/ar/2.pdf",
+    "title-short": "General Budget Law 2026"
+  },
+  {
+    "id": "cbj-statistical-database-node-103",
+    "type": "dataset",
+    "title": "Statistical database, node 103: domestic revenue of the central government, monthly, January 2009 to August 2026",
+    "author": [
+      {
+        "literal": "Central Bank of Jordan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://statisticaldb.cbj.gov.jo/Browser/index",
+    "note": "cbj-statisticaldb-recettes-domestiques-mensuel-2009-2026-ar.json.gz ; sha256 b449ac029e6368e9f8a06f125be0e329a0c449d42321565eca20353bcc0675a7 ; 17 272 o ; API JSON ; capture 2026-12-08 ; sommes annuelles 2025 hors loi de budget (données de 2025 comprises dans la couverture)",
+    "title-short": "CBJ statistical database, node 103"
+  },
+  {
+    "id": "dos-national-accounts-databank-2024",
+    "type": "dataset",
+    "title": "National Accounts, annual series 2008-2024, base 2023 (PX-Web, tables 1-10 and 13: GDP at current and constant prices, deflator)",
+    "author": [
+      {
+        "literal": "Department of Statistics, Jordan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          12
+        ]
+      ]
+    },
+    "URL": "https://jorinfo.dos.gov.jo/Databank/api/v1/en/NationalAccount/Yearly",
+    "note": "dos-pxweb-cn-tableau-<n>-en.csv (n = 1 à 10 et 13) ; mis à jour 2025-12-18/23 selon le registre ; 2024 provisoire ; page : https://dosweb.dos.gov.jo/nationalaccount/annual-accounts/tables_accounts/ ; sha256 du tableau 1 : 887b3625c8b8fc0e488a0f26ea4e1de895c93f654825f8f09a23b1ca7ea89755 ; capture 2026-12-08",
+    "title-short": "DoS national accounts databank"
+  }
+]
+```

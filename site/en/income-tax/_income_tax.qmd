@@ -1,6 +1,6 @@
 # Personal income tax {#sec-income-tax}
 
-This chapter covers the personal income tax, the tax on the income of natural persons. Income Tax Law No. 34 of 2014, as amended by Law No. 38 of 2018, levies it on taxable income after personal and dependant exemptions (art. 9), at the rates of its schedule (art. 11).
+This chapter covers the personal income tax, the tax on the income of natural persons. Income Tax Law No. 34 of 2014 [@jo-income-tax-law-34-2014], as amended by Law No. 38 of 2018 [@jo-income-tax-law-38-2018], levies it on taxable income after personal and dependant exemptions, at the rates of its schedule [@istd-income-tax-law-34-2014-consolidated-ar, art. 9 and 11].
 
 ## Overview {#sec-it-overview}
 
@@ -8,10 +8,10 @@ The tax is due by individuals on their income from employment, from a business a
 
 | Date and text | What the law seeks, in its own words | Before → after | What it creates |
 |---|---|---|---|
-| 1985, Income Tax Law No. 57 of 1985 | Purpose not recorded | Earlier schedules not recorded → twelve brackets, from 5 % on the first 1,000 JD (art. 17) | Personal allowances: 400 JD for a single person, 600 JD for a married person, 200 JD per dependent child or parent (art. 13) |
-| 1 January 2010, temporary Income Tax Law No. 28 of 2009 | Purpose not recorded | Twelve brackets → two rates, 7 % up to 12,000 JD and 14 % above | An exemption of 12,000 JD for the taxpayer and 12,000 JD for dependants |
-| 1 January 2015, Income Tax Law No. 34 of 2014 | Purpose not recorded | Two rates → three rates, 7 %, 14 % and 20 % (art. 11) | A permanent law; expenses deductible up to 4,000 JD, total exemptions capped at 28,000 JD (art. 9) |
-| 1 January 2019, Law No. 38 of 2018 amending Law No. 34 of 2014 | Purpose not recorded | Three rates and exemptions of 12,000 JD → six brackets, 5 % to 30 %; exemptions of 10,000 JD, then 9,000 JD from 2020 (art. 9 and 11) | The national solidarity account, fed by 1 % of taxable income above 200,000 JD (art. 11 F.1.f); net income as a defined term (art. 2) |
+| 1985, Income Tax Law No. 57 of 1985 [@jo-income-tax-law-57-1985] | Purpose not recorded | Earlier schedules not recorded → twelve brackets, from 5 % on the first 1,000 JD [@jo-income-tax-law-57-1985, art. 17] | Personal allowances: 400 JD for a single person, 600 JD for a married person, 200 JD per dependent child or parent [@jo-income-tax-law-57-1985, art. 13] |
+| 1 January 2010, temporary Income Tax Law No. 28 of 2009 [@jo-income-tax-temp-law-28-2009] | Purpose not recorded | Twelve brackets → two rates, 7 % up to 12,000 JD and 14 % above | An exemption of 12,000 JD for the taxpayer and 12,000 JD for dependants [@jo-income-tax-temp-law-28-2009, pp. 16-17] |
+| 1 January 2015, Income Tax Law No. 34 of 2014 [@jo-income-tax-law-34-2014] | Purpose not recorded | Two rates → three rates, 7 %, 14 % and 20 % [@jo-income-tax-law-34-2014, art. 11] | A permanent law; expenses deductible up to 4,000 JD, total exemptions capped at 28,000 JD [@jo-income-tax-law-34-2014, art. 9] |
+| 1 January 2019, Law No. 38 of 2018 amending Law No. 34 of 2014 [@jo-income-tax-law-38-2018] | Purpose not recorded | Three rates and exemptions of 12,000 JD → six brackets, 5 % to 30 %; exemptions of 10,000 JD, then 9,000 JD from 2020 [@istd-income-tax-law-34-2014-consolidated-ar, art. 9 and 11] | The national solidarity account, fed by 1 % of taxable income above 200,000 JD [@istd-income-tax-law-34-2014-consolidated-en, art. 11 F.1.f]; net income as a defined term [@istd-income-tax-law-34-2014-consolidated-en, art. 2] |
 
 : The four breaks of the personal income tax, 1985-2019 {#tbl-it-breaks}
 
@@ -19,9 +19,9 @@ The tax is due by individuals on their income from employment, from a business a
 - **The exemptions have fallen since 2015.** The exemption for the taxpayer is 12,000 JD in 2015-2018, 10,000 JD in 2019 and 9,000 JD from 2020; so is the exemption for dependants.
 - **The top rate of 30 % applies above 1,000,000 JD of taxable income**, and a solidarity contribution of 1 % is added above 200,000 JD.
 
-Taxes on income and profits, which also include the tax on companies, brought in 1,470.0 million JD of the 5,122.0 million JD of tax revenue in January-September 2025, or 29 % (calculated; see the [Framework volume](../framework/_framework.html#sec-fw-public-revenue)).
+Taxes on income and profits, which also include the tax on companies, brought in 1,470.0 million JD of the 5,122.0 million JD of tax revenue in January-September 2025, or 29 % (calculated) [@mof-ggf-bulletin-2026-10, table 28, p. 40] (see the [Framework volume](../framework/_framework.html#sec-fw-public-revenue)).
 
-The tax on natural persons alone brought in 396 million JD in 2024, 6.2 % of tax revenue and 1.0 % of GDP (calculated; @tbl-it-yield).
+The tax on natural persons alone brought in 396 million JD in 2024, 6.2 % of tax revenue and 1.0 % of GDP (calculated; @tbl-it-yield) [@jo-budget-law-2026, tables 6 and 8; @dos-national-accounts-databank-2024, table 1].
 
 The chapter first traces the origins of the tax (@sec-it-origins) and how it is computed (@sec-it-calculation). It then presents the four reforms (@sec-it-reforms) and the law on 1 January 2020 (@sec-it-state-of-law), and ends with the national solidarity contribution (@sec-it-solidarity) and what the tax yields (@sec-it-yield).
 
@@ -31,11 +31,11 @@ The chapter first traces the origins of the tax (@sec-it-origins) and how it is 
 
 ## Origins of the tax {#sec-it-origins}
 
-The antecedent of the current tax is the income tax law of 1933, in force from April 1933 according to its text. Three later laws succeed it: Law No. 50 of 1951, Law No. 12 of 1954 and Law No. 25 of 1964, the last in force from 1 April 1964. Their schedules are not reproduced here; the first schedule presented is that of Law No. 57 of 1985.
+The antecedent of the current tax is the income tax law of 1933, in force from April 1933 according to its text [@jo-income-tax-law-1933, p. 1]. Three later laws succeed it: Law No. 50 of 1951 [@jo-income-tax-law-50-1951], Law No. 12 of 1954 [@jo-income-tax-law-12-1954] and Law No. 25 of 1964, the last in force from 1 April 1964 [@jo-income-tax-law-25-1964, p. 1; @istd-income-tax-law-34-2014-consolidated-en, p. 43]. Their schedules are not reproduced here; the first schedule presented is that of Law No. 57 of 1985.
 
 <!-- TODO (documentaliste) : barèmes et numéros du JO des lois de 1933, 1951, 1954 et 1964 (chiffres brouillés dans le corpus). -->
 
-A temporary income tax law, Law No. 34 of 1982, applied between 1982 and 1984. It is cited by the consolidated text of the current law.
+A temporary income tax law, Law No. 34 of 1982, applied between 1982 and 1984. It is cited by the consolidated text of the current law [@istd-income-tax-law-34-2014-consolidated-en, p. 43].
 
 <!-- TODO (documentaliste) : texte et date d'entrée en vigueur de la loi temporaire 34/1982. -->
 
@@ -53,15 +53,15 @@ A temporary income tax law, Law No. 34 of 1982, applied between 1982 and 1984. I
 
 ## How the tax is computed {#sec-it-calculation}
 
-The tax due by a resident individual results from the following steps, defined by Law No. 34 of 2014 as amended by Law No. 38 of 2018.
+The tax due by a resident individual results from the following steps, defined by Law No. 34 of 2014 as amended by Law No. 38 of 2018 [@istd-income-tax-law-34-2014-consolidated-en, art. 2, pp. 1-3].
 
 1. *Gross income* is the income from all taxable sources: employment income (salaries, wages, bonuses and benefits), income from a business activity (a commercial, industrial, agricultural, professional, service or craft activity carried on for profit) and investment income (income other than from employment or business activity). Exempt income is excluded from gross income.
-2. *Net income* is gross income after the permitted charges. The term is added to the definitions (art. 2) by Law No. 38 of 2018.
+2. *Net income* is gross income after the permitted charges. The term is added to the definitions by Law No. 38 of 2018 [@jo-income-tax-law-38-2018, art. 2].
 3. *Taxable income* is net income after carried-forward losses, personal exemptions and donations.
 4. The *brackets* of art. 11 are applied to taxable income, after the exemptions of art. 9 (personal exemption, dependants, expenses, ceilings), which the section on the law in 2020 sets out.
 5. The *national solidarity contribution* (art. 11 F.1.f) is added above 200,000 JD of taxable income.
 
-A *resident natural person* is a person present in Jordan for at least 183 days during the period. A *dependant* is a spouse, a child, an ascendant or a relative up to the second degree supported by the taxpayer.
+A *resident natural person* is a person present in Jordan for at least 183 days during the period. A *dependant* is a spouse, a child, an ascendant or a relative up to the second degree supported by the taxpayer [@istd-income-tax-law-34-2014-consolidated-en, pp. 2-3].
 
 Let $R$ be taxable income, $b_k$ the upper limit of bracket $k$ and $\tau_k$ its rate, with $b_0 = 0$. The tax is
 $$T(R) = \sum_k \tau_k \, \max\bigl(0,\ \min(R, b_k) - b_{k-1}\bigr),$$
@@ -79,7 +79,7 @@ The schedule applied to individuals was rewritten at four dates. Each reform cha
 
 <!-- TODO (documentaliste) : recenser les modifications de la loi 57/1985 entre 1985 et 2009. -->
 
-The temporary Law No. 28 of 2009 was followed in 2015 by a permanent law, Law No. 34 of 2014, which keeps two of the three rates of the temporary law (7 % and 14 %) and adds a third.
+The temporary Law No. 28 of 2009 [@jo-income-tax-temp-law-28-2009] was followed in 2015 by a permanent law, Law No. 34 of 2014 [@jo-income-tax-law-34-2014], which keeps two of the three rates of the temporary law (7 % and 14 %) and adds a third.
 
 <!-- TODO (documentaliste) contexte de chaque réforme : aucune source d'époque dans la note -->
 
@@ -87,7 +87,7 @@ The temporary Law No. 28 of 2009 was followed in 2015 by a permanent law, Law No
 
 ### Law 57/1985: twelve brackets {#sec-it-reform-1985}
 
-Law No. 57 of 1985 sets, in art. 17 (Official Gazette p. 1411), a schedule of twelve brackets. The rate is 5 % on the first 1,000 JD, then 10 % on 1,000 JD, 15 % and 20 % on 2,000 JD each, 25 % and 30 % on 3,000 JD each, 35 % and 38 % on 4,000 JD each, 40 % and 45 % on 5,000 JD each, 50 % on 6,000 JD, and 55 % above 36,000 JD. Art. 13 (Official Gazette p. 1409) grants personal allowances of 400 JD to a single person and 600 JD to a married person, 200 JD per dependent child or parent, and 100 JD per other dependent person, up to 300 JD.
+Law No. 57 of 1985 sets, in art. 17, a schedule of twelve brackets [@jo-income-tax-law-57-1985, art. 17, Official Gazette p. 1411]. The rate is 5 % on the first 1,000 JD, then 10 % on 1,000 JD, 15 % and 20 % on 2,000 JD each, 25 % and 30 % on 3,000 JD each, 35 % and 38 % on 4,000 JD each, 40 % and 45 % on 5,000 JD each, 50 % on 6,000 JD, and 55 % above 36,000 JD. Art. 13 grants personal allowances of 400 JD to a single person and 600 JD to a married person, 200 JD per dependent child or parent, and 100 JD per other dependent person, up to 300 JD [@jo-income-tax-law-57-1985, art. 13, Official Gazette p. 1409].
 
 <!-- TODO (juriste) : l'art. 17 B semble limiter la progressivité à 45 % pour les personnes physiques, ce qui contredit les tranches à 50 et 55 % ; relire et arbitrer avant de publier le taux maximal. -->
 
@@ -99,7 +99,7 @@ Law No. 57 of 1985 sets, in art. 17 (Official Gazette p. 1411), a schedule of tw
 
 ### Temporary law 28/2009: two rates {#sec-it-reform-2009}
 
-The temporary Law No. 28 of 2009 enters into force on 1 January 2010 (art. 1). It replaces the twelve brackets with two rates: 7 % up to 12,000 JD and 14 % above. The exemption is 12,000 JD for the taxpayer and 12,000 JD for dependants, with a joint ceiling of 24,000 JD for spouses. The law applies to the income of 2010 to 2014.
+The temporary Law No. 28 of 2009 enters into force on 1 January 2010 [@jo-income-tax-temp-law-28-2009, art. 1]. It replaces the twelve brackets with two rates: 7 % up to 12,000 JD and 14 % above. The exemption is 12,000 JD for the taxpayer and 12,000 JD for dependants, with a joint ceiling of 24,000 JD for spouses [@jo-income-tax-temp-law-28-2009, pp. 16-17]. The law applies to the income of 2010 to 2014 [@istd-income-tax-law-34-2014-consolidated-en, p. 43].
 
 <!-- TODO (documentaliste) : seconde source pour la loi 28/2009 ; portée de l'art. 11 C. -->
 
@@ -107,19 +107,19 @@ The temporary Law No. 28 of 2009 enters into force on 1 January 2010 (art. 1). I
 
 ### Law 34/2014: three rates {#sec-it-reform-2014}
 
-Law No. 34 of 2014 enters into force on 1 January 2015 (art. 1; Official Gazette p. 7390). Art. 11 sets three rates: 7 % up to 10,000 JD, 14 % from 10,000 to 20,000 JD, and 20 % above. Art. 9 grants 12,000 JD for the taxpayer, 12,000 JD for dependants and 4,000 JD of expenses, within a ceiling of 28,000 JD. <!-- TODO (documentaliste) : relire les chiffres du texte arabe (p. 13-14). -->
+Law No. 34 of 2014 enters into force on 1 January 2015 [@jo-income-tax-law-34-2014, art. 1, Official Gazette p. 7390]. Art. 11 sets three rates: 7 % up to 10,000 JD, 14 % from 10,000 to 20,000 JD, and 20 % above. Art. 9 grants 12,000 JD for the taxpayer, 12,000 JD for dependants and 4,000 JD of expenses, within a ceiling of 28,000 JD [@jo-income-tax-law-34-2014, art. 9 and 11]. <!-- TODO (documentaliste) : relire les chiffres du texte arabe (p. 13-14). -->
 
 <!-- TODO (documentaliste) relire sur l'image les chiffres arabes de 34/2014 p.13-14 -->
 
 ### Law 38/2018: six brackets and lower exemptions {#sec-it-reform-2018}
 
-Law No. 38 of 2018 enters into force on 1 January 2019 (art. 1; Official Gazette p. 7285). It replaces art. 9 (exemptions) and art. 11 (schedule), defines net income in art. 2, and creates the national solidarity account. The schedule becomes six brackets from 5 % to 30 %, and the exemption for the taxpayer and for dependants falls from 12,000 JD to 10,000 JD in 2019, then to 9,000 JD from 2020.
+Law No. 38 of 2018 enters into force on 1 January 2019 [@jo-income-tax-law-38-2018, art. 1, Official Gazette p. 7285]. It replaces art. 9 (exemptions) and art. 11 (schedule), defines net income in art. 2, and creates the national solidarity account. The schedule becomes six brackets from 5 % to 30 %, and the exemption for the taxpayer and for dependants falls from 12,000 JD to 10,000 JD in 2019, then to 9,000 JD from 2020 [@istd-income-tax-law-34-2014-consolidated-ar, art. 9 and 11].
 
 Although it amends Law No. 34 of 2014 rather than replacing it, the law changes the schedule, the exemptions and the financing at once.
 
 ## The law on 1 January 2020 {#sec-it-state-of-law}
 
-On 1 January 2020, the tax on the income of an individual follows the schedule of art. 11 A.1 of Law No. 34 of 2014 as replaced by Law No. 38 of 2018.
+On 1 January 2020, the tax on the income of an individual follows the schedule of art. 11 A.1 of Law No. 34 of 2014 as replaced by Law No. 38 of 2018 [@istd-income-tax-law-34-2014-consolidated-ar, art. 11 A.1, p. 16; @istd-income-tax-law-34-2014-consolidated-en, art. 11 A.1, p. 13].
 
 | Bracket of taxable income<br>(JD) | Rate<br>(%) |
 |---|---|
@@ -132,7 +132,7 @@ On 1 January 2020, the tax on the income of an individual follows the schedule o
 
 : Schedule of the personal income tax, 2019 onwards {#tbl-it-schedule-2020}
 
-Art. 9 sets the exemptions from 2020. The personal exemption is 9,000 JD, and so is the exemption for dependants, without limit on their number. Expenses (care, schooling, rent, housing interest, *murabaha*) are deductible up to 1,000 JD for the taxpayer, 1,000 JD for the spouse, and 1,000 JD per child within 3,000 JD. The total of exemptions is capped at 23,000 JD, whether spouses file jointly or separately (art. 9 B.1), and at 23,000 JD for each taxpayer or spouse (art. 9 C). A non-resident Jordanian may claim exemptions for dependants resident in Jordan whom they support (art. 9 D).
+Art. 9 sets the exemptions from 2020 [@istd-income-tax-law-34-2014-consolidated-ar, art. 9, pp. 14-15; @istd-income-tax-law-34-2014-consolidated-en, art. 9, pp. 11-12]. The personal exemption is 9,000 JD, and so is the exemption for dependants, without limit on their number. Expenses (care, schooling, rent, housing interest, *murabaha*) are deductible up to 1,000 JD for the taxpayer, 1,000 JD for the spouse, and 1,000 JD per child within 3,000 JD. The total of exemptions is capped at 23,000 JD, whether spouses file jointly or separately (art. 9 B.1), and at 23,000 JD for each taxpayer or spouse (art. 9 C). A non-resident Jordanian may claim exemptions for dependants resident in Jordan whom they support (art. 9 D).
 
 {{< include _gen/it-state-of-law-etat-du-droit.md >}}
 
@@ -144,7 +144,7 @@ The national solidarity contribution of 1 % above 200,000 JD, presented in the n
 
 ## National solidarity account contribution {#sec-it-solidarity}
 
-Law No. 38 of 2018 creates a national solidarity account. It is fed by a contribution of 1 % of the taxable income of individuals above 200,000 JD (art. 11 F.1.f). The same contribution also applies to companies (art. 11 F.1.a-e), which are outside the scope of this chapter.
+Law No. 38 of 2018 creates a national solidarity account. It is fed by a contribution of 1 % of the taxable income of individuals above 200,000 JD [@istd-income-tax-law-34-2014-consolidated-en, art. 11 F.1.f, p. 14]. The same contribution also applies to companies [@istd-income-tax-law-34-2014-consolidated-en, art. 11 F.1.a-e], which are outside the scope of this chapter.
 
 {{< include _gen/it-solidarity-registre.md >}}
 
@@ -152,9 +152,9 @@ Law No. 38 of 2018 creates a national solidarity account. It is fed by a contrib
 
 ## What the tax yields {#sec-it-yield}
 
-The budget laws record the income tax paid by natural persons under article 1111 of their revenue tables: individuals (sub-line 001) and employees (002); from 2007 to 2011 the article also holds the social services tax (003), between 4.7 million JD (2011) and 15.3 million JD (2009). The tax on companies (article 1112) and the national contribution account (1113) are left out. Only actual receipts are kept here: 99 million JD in 2007 and 396 million JD in 2024, in current dinars (@tbl-it-yield). Between 2018 and 2019 the series breaks: from 2019 the general budget includes 29 public units that the actual of 2018 leaves out.
+The budget laws record the income tax paid by natural persons under article 1111 of their revenue tables [table 8, column “actual”, in @jo-budget-law-2009; @jo-budget-law-2010; @jo-budget-law-2011; @jo-budget-law-2012; @jo-budget-law-2013; @jo-budget-law-2014; @jo-budget-law-2015; @jo-budget-law-2016; @jo-budget-law-2017; @jo-budget-law-2018; @jo-budget-law-2019; @jo-budget-law-2020; @jo-budget-law-2021; @jo-budget-law-2022; @jo-budget-law-2023; @jo-budget-law-2024; @jo-budget-law-2025; @jo-budget-law-2026]: individuals (sub-line 001) and employees (002); from 2007 to 2011 the article also holds the social services tax (003), between 4.7 million JD (2011) and 15.3 million JD (2009) [@jo-budget-law-2011, table 8; @jo-budget-law-2013, table 8]. The tax on companies (article 1112) and the national contribution account (1113) are left out. Only actual receipts are kept here: 99 million JD in 2007 and 396 million JD in 2024, in current dinars (@tbl-it-yield) [@jo-budget-law-2009, table 8; @jo-budget-law-2026, table 8]. Between 2018 and 2019 the series breaks: from 2019 the general budget includes 29 public units that the actual of 2018 leaves out [@jo-budget-law-2020].
 
-The Central Bank's statistical database, which gives tax revenue by tax from 2009 (monthly cash data, summed here by calendar year), shows what this series leaves out. In 2024 the tax on companies brought in 1,229.7 million JD, against 396.2 million JD for natural persons (the figure of the budget law) and 173.9 million JD for the national contribution; in 2025, 1,227.6, 408.7 and 148.5 million JD, figures of the database that no budget law yet reports as actual (Table 2.7 of the [Framework volume](../framework/_framework.html#tbl-fw-cbjdb-revenue)). Companies thus pay about three times as much income tax as natural persons (calculated).
+The Central Bank's statistical database [@cbj-statistical-database-node-103], which gives tax revenue by tax from 2009 (monthly cash data, summed here by calendar year), shows what this series leaves out. In 2024 the tax on companies brought in 1,229.7 million JD, against 396.2 million JD for natural persons (the figure of the budget law) and 173.9 million JD for the national contribution; in 2025, 1,227.6, 408.7 and 148.5 million JD, figures of the database that no budget law yet reports as actual (Table 2.7 of the [Framework volume](../framework/_framework.html#tbl-fw-cbjdb-revenue)). Companies thus pay about three times as much income tax as natural persons (calculated).
 
 {{< include _gen/it-yield-rendement.md >}}
 

@@ -203,7 +203,7 @@
  {
   "id": "mof-ggf-bulletin-2026-10",
   "type": "report",
-  "title": "نشرة مالية الحكومة العامة، المجلد 28، العدد 9 (تشرين الأول 2026), tables 29 et 54",
+  "title": "نشرة مالية الحكومة العامة، المجلد 28، العدد 9 (تشرين الأول 2026)",
   "author": [
    {
     "literal": "وزارة المالية، مديرية الدراسات والسياسات الاقتصادية"
@@ -217,7 +217,7 @@
     ]
    ]
   },
-  "note": "mof-bulletin-mensuel-2026-10-ar.pdf p. 41 et 70"
+  "note": "mof-bulletin-mensuel-2026-10-ar.pdf"
  },
  {
   "id": "naf-annual-report-2020",

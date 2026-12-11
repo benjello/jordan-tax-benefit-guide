@@ -1,1 +1,392 @@
-[]
+[
+  {
+    "id": "jo-gst-law-6-1994",
+    "type": "legislation",
+    "title": "قانون الضريبة العامة على المبيعات رقم (6) لسنة 1994",
+    "title-short": "General Sales Tax Law 6/1994",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          1994,
+          5,
+          31
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "number": "3970",
+    "page": "1037",
+    "note": "JO n° 3970, p. 1037, 31 mai 1994 (dispositifs/sales-tax.yml, étape loi-1994, statut verifie) ; traduction anglaise non officielle de l'ISTD : istd-gst-loi-6-1994-en.pdf ; tableaux modifiés : istd-gst-tableaux-modifies-ar.pdf"
+  },
+  {
+    "id": "imf-ieo-2005-annex9",
+    "type": "report",
+    "title": "Evaluation of the IMF's Support to Jordan, 1989-2004 — Annex 9: Review of Fiscal Outcomes",
+    "author": [
+      {
+        "literal": "IMF Independent Evaluation Office"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "URL": "https://ieo.imf.org/en/-/media/ieo/files/evaluations/completed/12-06-2005-evaluation-report-imf-support-to-jordan-19892004/jordan-annex-9.pdf",
+    "note": "déjà au registre ; fichier fmi-ieo-2005-jordanie-annexe-9-en.pdf"
+  },
+  {
+    "id": "jo-budget-law-2021",
+    "type": "legislation",
+    "title": "قانون رقم (5) لسنة 2021 — قانون الموازنة العامة للسنة المالية 2021",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2021/ar/1.pdf",
+    "note": "numéro de la loi lu sur la 1re page du fichier gbd-loi-budget-2021-articles-ar.pdf (image, 2026-12-11) ; numéro, date et page du JO non lus : statut annonce ; tableaux (pages citées) : gbd-loi-budget-2021-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2021/ar/2.pdf",
+    "title-short": "General Budget Law 2021"
+  },
+  {
+    "id": "jo-budget-law-2024",
+    "type": "legislation",
+    "title": "قانون رقم (1) لسنة 2024 — قانون الموازنة العامة للسنة المالية 2024",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2024/ar/1.pdf",
+    "note": "numéro de la loi lu sur la 1re page du fichier gbd-loi-budget-2024-articles-ar.pdf (image, 2026-12-11) ; numéro, date et page du JO non lus : statut annonce ; tableaux (pages citées) : gbd-loi-budget-2024-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2024/ar/2.pdf",
+    "title-short": "General Budget Law 2024"
+  },
+  {
+    "id": "jo-budget-law-2026",
+    "type": "legislation",
+    "title": "قانون رقم (16) لسنة 2025 — قانون الموازنة العامة للسنة المالية 2026",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2026/ar/1.pdf",
+    "note": "numéro de la loi lu sur la 1re page du fichier gbd-loi-budget-2026-articles-ar.pdf (couche texte) ; numéro, date et page du JO non lus : statut annonce ; tableaux (pages citées) : gbd-loi-budget-2026-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2026/ar/2.pdf",
+    "title-short": "General Budget Law 2026"
+  },
+  {
+    "id": "istd-gst-law-6-1994-consolidated-2022-ar",
+    "type": "legislation",
+    "title": "قانون رقم (6) لسنة 1994 قانون الضريبة العامة على المبيعات وتعديلاته (النص المعدل، شباط 2022)",
+    "title-short": "General Sales Tax Law 6/1994, consolidated text (Arabic, 2022)",
+    "authority": "دائرة ضريبة الدخل والمبيعات",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "URL": "https://www.istd.gov.jo/Ar/List/القوانين",
+    "note": "texte consolidé non officiel (ISTD) ; liste les modifications jusqu'à la loi 26/2012 ; fichier istd-gst-loi-6-1994-modifiee-2022-ar.pdf ; sha256 9b62971a74c90dbb63544e7700690aa4ed07d8705fc4a52fff7acd8578b8317a ; 1 199 142 o ; URL = page de liste, lien direct du PDF non relevé ; JO non applicable"
+  },
+  {
+    "id": "istd-gst-law-6-1994-consolidated-2023-en",
+    "type": "legislation",
+    "title": "The General Sales Tax Law No. (6) of 1994 and its Amendments (consolidated English text, 2023)",
+    "title-short": "General Sales Tax Law 6/1994, consolidated text (English, 2023)",
+    "author": [
+      {
+        "literal": "Income and Sales Tax Department"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "URL": "https://www.istd.gov.jo/En/List/Laws",
+    "note": "traduction anglaise non officielle (ISTD) ; fichier istd-gst-loi-6-1994-modifiee-2023-en.pdf ; sha256 ae0c18b5d28eaa0e091f2c91301621d60d8cd7d4f63f3799407b3c70335ec995 ; 210 137 o ; URL = page de liste, lien direct du PDF non relevé"
+  },
+  {
+    "id": "jo-gst-law-36-2000",
+    "type": "legislation",
+    "title": "قانون رقم (36) لسنة 2000 — قانون معدل لقانون الضريبة العامة على المبيعات",
+    "title-short": "Law 36/2000 amending the General Sales Tax Law",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2000,
+          10,
+          1
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "number": "36",
+    "page": "3942",
+    "note": "JO n° 4457, 1/10/2000, p. 3942 (sommaire du fascicule lu sur l'image) ; art. 6 a, 13 % en vigueur le 1/1/2001 (lu p. 3945 selon la note de recherche) ; scan ISTD istd-gst-loi-modificative-ar.pdf ; sha256 2ca72cd31d0180faac6153e7253ad623fcf6ec117efb9c59f8f13a6d4757dead ; 11 202 977 o ; copie retapée : moleg-gst-loi-36-2000-ar-retape.docx (sha256 d96ff72fd8d274e5c31f75ee95b363070e5a8e609d24fbfacc2bd6dcebde0980) ; statut verifie"
+  },
+  {
+    "id": "jo-gst-law-29-2009",
+    "type": "legislation",
+    "title": "قانون مؤقت رقم (29) لسنة 2009 — قانون معدل لقانون الضريبة العامة على المبيعات",
+    "title-short": "Temporary Law 29/2009 amending the General Sales Tax Law",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2009,
+          12,
+          30
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "number": "5005",
+    "page": "7187",
+    "note": "première page lue sur l'image (JO p. 7187 ; décision du Conseil des ministres du 27/12/2009 ; en vigueur le 1/1/2010, art. 1) ; JO n° 5005 du 30/12/2009 selon la note de recherche (numéro non relu sur le scan) ; scan ISTD istd-gst-loi-29-2009-modificative-ar.pdf ; sha256 d8b45aa763285c5a9dd366bc654bf319b84cd9ba8888658f2400c08d900c1fa0 ; 1 586 501 o"
+  },
+  {
+    "id": "jo-gst-law-5-2004",
+    "type": "legislation",
+    "title": "قانون رقم (5) لسنة 2004 — قانون معدل لقانون الضريبة العامة على المبيعات",
+    "title-short": "Law 5/2004 amending the General Sales Tax Law",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2004,
+          4,
+          1
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "number": "5",
+    "note": "art. 2 : « 13 % » remplacé par « 16 % » à l'art. 6 a ; JO n° 4651 du 1/4/2004 selon la consolidation arabe 2022 et la base LOB : JO non vu ; copie retapée du MOLEG (Corée), sans image du JO : statut annonce ; moleg-gst-loi-5-2004-ar-retape.docx ; sha256 e936c10d0b68a1e1eaf2b5371ee087e8ce87df44ac714edb025677da5faca2ae ; base du Bureau de législation (copie Wayback de mai 2007) : lob-wayback-2007-gst-6-1994-lois-modificatives-ar.html"
+  },
+  {
+    "id": "jo-gst-law-24-1999",
+    "type": "legislation",
+    "title": "قانون رقم (24) لسنة 1999 — قانون معدل لقانون الضريبة العامة على المبيعات",
+    "title-short": "Law 24/1999 amending the General Sales Tax Law",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "number": "24",
+    "note": "art. 2 : taux général 13 % selon la base LOB (JO n° 4364, 20/7/1999 selon la consolidation arabe : JO non vu) ; copie retapée du MOLEG sans image du JO : statut annonce ; moleg-gst-loi-24-1999-ar-retape.docx ; sha256 5bebd8cba259843b149a5f2cff87a05c112f60e0d1d184c52cbc586aa4d6d231"
+  },
+  {
+    "id": "jo-gst-law-15-1995",
+    "type": "legislation",
+    "title": "قانون رقم (15) لسنة 1995 — قانون معدل لقانون الضريبة العامة على المبيعات",
+    "title-short": "Law 15/1995 amending the General Sales Tax Law",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "number": "15",
+    "note": "taux général 10 % selon la base LOB (JO n° 4072, 1/10/1995 selon la consolidation arabe : JO non vu) ; copie retapée du MOLEG : statut annonce ; moleg-gst-loi-15-1995-ar-retape.docx ; sha256 c22043d315a8499d4f55aad6e45a0d4f3c9b5cd6aaf05b23ac336884aee447ed"
+  },
+  {
+    "id": "jo-gst-law-25-2009",
+    "type": "legislation",
+    "title": "قانون رقم (25) لسنة 2009 — قانون معدل لقانون الضريبة العامة على المبيعات",
+    "title-short": "Law 25/2009 amending the General Sales Tax Law",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "number": "25",
+    "note": "JO n° 4990 du 15/10/2009 selon la consolidation arabe : JO non vu ; copie retapée du MOLEG : statut annonce ; moleg-gst-loi-25-2009-ar-retape.docx ; sha256 52158d26850b4c499eb7f64fef6a86ce8c1e958284473ac6da88e3115cb6ede1"
+  },
+  {
+    "id": "lob-gst-law-6-1994-amendments-2007",
+    "type": "webpage",
+    "title": "قانون الضريبة العامة على المبيعات رقم (6) لسنة 1994 — القوانين المعدلة (base de la législation, Bureau de législation et d'avis)",
+    "title-short": "LOB legislation database, GST law amendments (copy of May 2007)",
+    "author": [
+      {
+        "literal": "ديوان التشريع والرأي"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2007,
+          5
+        ]
+      ]
+    },
+    "URL": "https://www.lob.gov.jo/",
+    "note": "instantanés Wayback de mai 2007, texte saisi, sans image du JO ; adresse exacte de la capture non consignée au registre (lob.gov.jo = accueil actuel, application JavaScript non lisible) ; fichiers lob-wayback-2007-gst-6-1994-*.html, ex. lois-modificatives sha256 f595e5773ec753d5f896cda9123e9171a5178184acbda670654ae538b640e93b ; capturés le 2026-12-10 ; statut annonce ; couvre les lois 15/1995, 24/1999, 18/2000, 36/2000, 25/2002, 23/2003, 32/2004, 5/2004"
+  },
+  {
+    "id": "jo-gst-regulation-120-2015",
+    "type": "legislation",
+    "title": "نظام رقم (120) لسنة 2015 — نظام ضريبة المبيعات في المناطق التنموية والمناطق الحرة",
+    "title-short": "Regulation 120/2015 on the general sales tax in development and free zones",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "number": "120",
+    "page": "9428-9429",
+    "URL": "https://www.istd.gov.jo/Ar/List/القوانين",
+    "note": "pris en vertu des art. 12 et 46 de la loi 30/2014 ; décision du Conseil des ministres du 11/11/2015 (lue p. 9428) ; art. 4 : 7 % sur les services consommés en zone de développement ; JO p. 9428-9429 ; numéro et date du JO non lus ; fichier istd-reglement-gst-zones-developpement-franches-ar.pdf ; sha256 98cb406c56b61ebdbd17547fd656a4cc08ee949a06f6c5bd1bae61f904e8baab ; 513 842 o"
+  },
+  {
+    "id": "jo-investment-law-30-2014",
+    "type": "legislation",
+    "title": "قانون رقم (30) لسنة 2014 — قانون الاستثمار",
+    "title-short": "Investment Law 30/2014",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "number": "30",
+    "page": "6023",
+    "URL": "https://www.istd.gov.jo/Ar/List/القوانين",
+    "note": "JO p. 6023 (première page lue sur l'image) ; numéro et date du JO non lus ; fichier istd-loi-investissement-30-2014-ar.pdf ; sha256 3f265cfeb6c95d52aaf0161942d16eb01fef107989cf48f304812bce4b776199 ; 2 474 478 o"
+  },
+  {
+    "id": "mof-tax-expenditures-2022",
+    "type": "report",
+    "title": "النفقات الضريبية (منهجية إعداد النفقات الضريبية)",
+    "title-short": "Tax expenditures (MoF)",
+    "author": [
+      {
+        "literal": "وزارة المالية — مديرية الدراسات والسياسات الاقتصادية"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "URL": "https://www.mof.gov.jo/AR/List/النفقات_الضريبية",
+    "note": "5 p. ; date 2022 = métadonnées du PDF (créé le 20/6/2022), non lue dans le texte ; URL = page de liste du MoF ; fichier mof-depenses-fiscales-ar.pdf ; sha256 bb7aaeac14d2778adc240f0155aaeae91ea33a1a30b96d573023197d6bea4ea8 ; 1 314 853 o ; chiffres GST 2019-2020 : unité non écrite (TODO du chapitre)"
+  },
+  {
+    "id": "cbj-statistical-database-node-103",
+    "type": "dataset",
+    "title": "Statistical database, node 103: domestic revenue of the central government, monthly, January 2009 to August 2026",
+    "author": [
+      {
+        "literal": "Central Bank of Jordan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://statisticaldb.cbj.gov.jo/Browser/index",
+    "note": "cbj-statisticaldb-recettes-domestiques-mensuel-2009-2026-ar.json.gz ; sha256 b449ac029e6368e9f8a06f125be0e329a0c449d42321565eca20353bcc0675a7 ; 17 272 o ; API JSON ; capture 2026-12-08 ; sommes annuelles 2025 hors loi de budget (données de 2025 comprises dans la couverture)",
+    "title-short": "CBJ statistical database, node 103"
+  },
+  {
+    "id": "dos-national-accounts-databank-2024",
+    "type": "dataset",
+    "title": "National Accounts, annual series 2008-2024, base 2023 (PX-Web, tables 1-10 and 13: GDP at current and constant prices, deflator)",
+    "author": [
+      {
+        "literal": "Department of Statistics, Jordan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          12
+        ]
+      ]
+    },
+    "URL": "https://jorinfo.dos.gov.jo/Databank/api/v1/en/NationalAccount/Yearly",
+    "note": "dos-pxweb-cn-tableau-<n>-en.csv (n = 1 à 10 et 13) ; mis à jour 2025-12-18/23 selon le registre ; 2024 provisoire ; page : https://dosweb.dos.gov.jo/nationalaccount/annual-accounts/tables_accounts/ ; sha256 du tableau 1 : 887b3625c8b8fc0e488a0f26ea4e1de895c93f654825f8f09a23b1ca7ea89755 ; capture 2026-12-08",
+    "title-short": "DoS national accounts databank"
+  },
+  {
+    "id": "jo-budget-law-2009",
+    "type": "legislation",
+    "title": "قانون رقم (1) لسنة 2009 — قانون الموازنة العامة للسنة المالية 2009",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "page": "6530-",
+    "note": "numéro et date du JO non lus sur la page ; fichier gbd-loi-budget-2009-articles-ar.pdf ; statut annonce",
+    "title-short": "General Budget Law 2009"
+  },
+  {
+    "id": "jo-budget-law-2020",
+    "type": "legislation",
+    "title": "قانون رقم (4) لسنة 2020 — قانون الموازنة العامة للسنة المالية 2020",
+    "authority": "المملكة الأردنية الهاشمية",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "الجريدة الرسمية",
+    "URL": "https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2020/ar/1.pdf",
+    "note": "numéro de la loi lu sur la 1re page du fichier gbd-loi-budget-2020-articles-ar.pdf (image, 2026-12-11) ; numéro, date et page du JO non lus : statut annonce ; tableaux (pages citées) : gbd-loi-budget-2020-tableaux-ar.pdf, https://www.gbd.gov.jo/Uploads/Files/gbd/law-min/2020/ar/2.pdf",
+    "title-short": "General Budget Law 2020"
+  }
+]
