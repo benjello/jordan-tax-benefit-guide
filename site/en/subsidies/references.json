@@ -1,1 +1,257 @@
-[]
+[
+ {
+  "id": "imf-cr-12-119-2012",
+  "type": "report",
+  "title": "Jordan: 2012 Article IV Consultation — Staff Report; Staff Statement; Public Information Notice",
+  "author": [
+   {
+    "literal": "International Monetary Fund"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012,
+     5
+    ]
+   ]
+  },
+  "number": "12/119",
+  "collection-title": "IMF Country Report",
+  "URL": "https://www.imf.org/external/pubs/ft/scr/2012/cr12119.pdf",
+  "note": "source non nationale ; sha256 f55fe4d1309744ff2c932f415e36f388d39081e855385fb5a31363ceb186457d ; 1 540 386 o"
+ },
+ {
+  "id": "imf-cr-12-120-2012",
+  "type": "report",
+  "title": "Jordan: Selected Issues (chap. I, Energy Subsidies: Fiscally Burdensome and Inequitable, M. El-Said)",
+  "author": [
+   {
+    "literal": "International Monetary Fund"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012,
+     5
+    ]
+   ]
+  },
+  "number": "12/120",
+  "collection-title": "IMF Country Report",
+  "URL": "https://www.imf.org/external/pubs/ft/scr/2012/cr12120.pdf",
+  "note": "sha256 324324fa67a1b1c0e38b6fad711f0d29b0f01c659ae8e0c01592c3003883996c ; 1 144 509 o"
+ },
+ {
+  "id": "imf-cr-13-130-2013",
+  "type": "report",
+  "title": "Jordan: First Review Under the Stand-By Arrangement, Request for Waivers of Nonobservance of Performance Criteria, Modification of Performance Criteria, and Rephasing of Access — Staff Report",
+  "author": [
+   {
+    "literal": "International Monetary Fund"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2013,
+     4
+    ]
+   ]
+  },
+  "number": "13/130",
+  "collection-title": "IMF Country Report",
+  "URL": "https://www.imf.org/external/pubs/ft/scr/2013/cr13130.pdf",
+  "note": "sha256 fa561539def3de09836da28d119274a2e08cad41258fa66217344046843f230b ; 1 503 184 o ; rapport complété le 27 mars 2013"
+ },
+ {
+  "id": "imf-pr-12-288-2012",
+  "type": "webpage",
+  "title": "IMF Executive Board Approves US$2.06 Billion Stand-By Arrangement for Jordan (Press Release No. 12/288)",
+  "author": [
+   {
+    "literal": "International Monetary Fund"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012,
+     8,
+     3
+    ]
+   ]
+  },
+  "URL": "https://web.archive.org/web/2012/http://www.imf.org/external/np/sec/pr/2012/pr12288.htm"
+ },
+ {
+  "id": "imf-pr-13-113-2013",
+  "type": "webpage",
+  "title": "IMF Executive Board Completes First Review Under the Stand-By Arrangement with Jordan (Press Release No. 13/113)",
+  "author": [
+   {
+    "literal": "International Monetary Fund"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2013,
+     4,
+     11
+    ]
+   ]
+  },
+  "URL": "https://web.archive.org/web/2013/http://www.imf.org/external/np/sec/pr/2013/pr1370.htm",
+  "note": "URL de la page 13/113 : .../pr/2013/pr13113.htm ; à confirmer"
+ },
+ {
+  "id": "imf-pr-16-381-2016",
+  "type": "webpage",
+  "title": "IMF Executive Board Approves US$723 million Extended Arrangement Under the Extended Fund Facility for Jordan (Press Release No. 16/381)",
+  "author": [
+   {
+    "literal": "International Monetary Fund"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016,
+     8,
+     25
+    ]
+   ]
+  },
+  "URL": "http://www.imf.org/en/News/Articles/2016/08/25/PR16381-Jordan-IMF-Executive-Board-Approves-US-723-million-Extended-Arrangement",
+  "note": "lu via Wayback 2017-02-10"
+ },
+ {
+  "id": "imf-ieo-2005-annex9",
+  "type": "report",
+  "title": "Evaluation of the IMF's Support to Jordan, 1989-2004 — Annex 9: Review of Fiscal Outcomes",
+  "author": [
+   {
+    "literal": "IMF Independent Evaluation Office"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2005
+    ]
+   ]
+  },
+  "URL": "https://ieo.imf.org/en/-/media/ieo/files/evaluations/completed/12-06-2005-evaluation-report-imf-support-to-jordan-19892004/jordan-annex-9.pdf",
+  "note": "déjà au registre ; fichier fmi-ieo-2005-jordanie-annexe-9-en.pdf"
+ },
+ {
+  "id": "jo-budget-law-2009",
+  "type": "legislation",
+  "title": "قانون رقم (1) لسنة 2009 — قانون الموازنة العامة للسنة المالية 2009",
+  "authority": "المملكة الأردنية الهاشمية",
+  "issued": {
+   "date-parts": [
+    [
+     2009
+    ]
+   ]
+  },
+  "container-title": "الجريدة الرسمية",
+  "page": "6530-",
+  "note": "numéro et date du JO non lus sur la page ; fichier gbd-loi-budget-2009-articles-ar.pdf ; statut annonce"
+ },
+ {
+  "id": "jo-budget-speech-2013",
+  "type": "speech",
+  "title": "خطاب الموازنة العامة 2013 (exposé des motifs), p. 11 du discours",
+  "author": [
+   {
+    "literal": "وزارة المالية"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "note": "gbd-loi-budget-2013-tableaux-ar.pdf, PDF p. 2"
+ },
+ {
+  "id": "mof-ggf-bulletin-2008-12",
+  "type": "report",
+  "title": "General Government Finance Bulletin, December 2008 (Table 4)",
+  "author": [
+   {
+    "literal": "Ministry of Finance, Jordan"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2008,
+     12
+    ]
+   ]
+  },
+  "note": "mof-bulletin-mensuel-2008-12-en.pdf p. 18"
+ },
+ {
+  "id": "mof-ggf-bulletin-2026-10",
+  "type": "report",
+  "title": "نشرة مالية الحكومة العامة، المجلد 28، العدد 9 (تشرين الأول 2026), tables 29 et 54",
+  "author": [
+   {
+    "literal": "وزارة المالية، مديرية الدراسات والسياسات الاقتصادية"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     10
+    ]
+   ]
+  },
+  "note": "mof-bulletin-mensuel-2026-10-ar.pdf p. 41 et 70"
+ },
+ {
+  "id": "naf-annual-report-2020",
+  "type": "report",
+  "title": "التقرير السنوي 2020 — صندوق المعونة الوطنية",
+  "author": [
+   {
+    "literal": "صندوق المعونة الوطنية"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "note": "naf-rapport-annuel-2020-ar.pdf p. 40-41 (imprimé 38-39) ; année de publication à vérifier"
+ },
+ {
+  "id": "mop-ect-rsa-2021",
+  "type": "report",
+  "title": "Emergency Cash Transfer / RSA Additional Financing (version arabe)",
+  "author": [
+   {
+    "literal": "Ministry of Planning and International Cooperation, Jordan"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "note": "mop-ect-rsa-additional-financing-ar-2021.pdf p. 28"
+ }
+]
