@@ -82,17 +82,13 @@ For earlier years, the annual statistical bulletin of the Central Bank of Jordan
 
 ## Subsidies and transfers in the budget {#sec-fw-subsidies}
 
-Table 6 of the budget laws gives subsidies and transfers under headings that change from one law to the next. Each heading below is a column of its own, as printed in the actual column of the law; the columns are not summed or linked (@tbl-fw-subsidies-goods, @tbl-fw-subsidies-support).
+Table 6 of the budget laws gives subsidies and transfers under headings that change from one law to the next. @tbl-fw-subsidies-support gives the safety net and support lines: each heading is a column of its own, as printed in the actual column of the law; the columns are not summed or linked. The subsidies on goods (staple foodstuffs, fuels, fodder, wheat, goods) and the fuel compensation are presented in the volume on [price subsidies](../subsidies/_subsidies.html#sec-sub-cost-budget-headings).
 
 {{< include _gen/fw-subsidies-tableau-series.md >}}
 
-{{< include _gen/fw-subsidies-tableau-series-2.md >}}
-
-From 2009 to 2012 the laws print one heading for foodstuffs and fuels together: 186.1 million JD in 2009, 778.2 million JD in 2011 and 889.3 million JD in 2012. In 2013 the staple foodstuffs heading returns (260.2 million JD), and fuel compensation has its own line in 2012-2014. **The subsidy on staple foodstuffs falls from 218.4 million JD in 2014 to 119.2 million JD in 2017, and is no longer a heading in 2018**, the year when a safety net line for cash support appears (161.1 million JD). A subsidy on goods appears again in 2023 (157.0 million JD) and 2024 (217.6 million JD). Support to government units falls from 122.5 million JD in 2018 to 21.1 million JD in 2019, when 29 public units moved into the general budget. In 2014 the recurrent cash aid of the National Aid Fund is counted with the support to government units; from 2015 it has its own line, discussed in the volume on cash transfers.
+A safety net line for cash support appears in 2018 (161.1 million JD), the year when staple foodstuffs are no longer a heading. Support to government units falls from 122.5 million JD in 2018 to 21.1 million JD in 2019, when 29 public units moved into the general budget. In 2014 the recurrent cash aid of the National Aid Fund is counted with the support to government units; from 2015 it has its own line, discussed in the volume on cash transfers.
 
 <!-- TODO (donnees) relire à l'image : denrées 2007, 2014, 2016, 2017 ; soutien aux unités 2012 ; valeurs 2018-2021 -->
-
-<!-- TODO (donnees) « دعم السلع » (2023) et « دعم السلع الغذائية الاستراتيجية » (imprimé 0) : rapprochement non confirmé ; tableau 8 à explorer -->
 
 ## How to read the other volumes {#sec-fw-reading-other-volumes}
 

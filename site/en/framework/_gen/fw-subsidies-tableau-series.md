@@ -2,35 +2,37 @@
 Engendré par socle-engendrer depuis le cache des séries : ne pas éditer.
 ```
 
-| Year | Staple foodstuffs | Foodstuffs and fuels | Fuel compensation | Fodder | Wheat and fodder | Goods |
+| Year | Social safety net | Safety net, cash support | Support incl. cash and fodder | National Aid Fund recurrent aid | Government institutions | Government units |
 |---|---:|---:|---:|---:|---:|---:|
-| 2007 | 200.4 |  |  |  |  |  |
-| 2008 | 221.0 |  |  |  |  |  |
-| 2009 |  | 186.1 |  |  |  |  |
-| 2010 |  | 192.7 |  |  |  |  |
-| 2011 |  | 778.2 |  |  |  |  |
-| 2012 |  | 889.3 | 106.5 |  |  |  |
-| 2013 | 260.2 |  | 193.4 |  |  |  |
-| 2014 | 218.4 |  | 176.6 |  |  |  |
-| 2015 | 195.4 |  |  |  |  |  |
-| 2016 | 131.3 |  |  |  |  |  |
-| 2017 | 119.2 |  |  |  |  |  |
-| 2018 |  |  |  | 55.7 |  |  |
-| 2021 |  |  |  |  | 55.0 |  |
-| 2022 |  |  |  |  | 60.0 |  |
-| 2023 |  |  |  |  |  | 157.0 |
-| 2024 |  |  |  |  |  | 217.6 |
+| 2007 | 71.1 |  |  |  | 434.9 |  |
+| 2008 | 95.8 |  |  |  |  | 133.2 |
+| 2009 |  |  |  |  |  | 157.4 |
+| 2010 |  |  |  |  |  | 171.5 |
+| 2011 |  |  |  |  |  | 181.5 |
+| 2012 |  |  |  |  |  | 183.4 |
+| 2013 |  |  |  |  |  | 192.7 |
+| 2014 |  |  |  |  |  | 205.8 |
+| 2015 |  |  |  | 89.5 |  | 117.2 |
+| 2016 |  |  |  | 89.7 |  | 123.5 |
+| 2017 |  |  |  | 91.2 |  | 110.0 |
+| 2018 |  | 161.1 |  | 101.0 |  | 122.5 |
+| 2019 |  |  | 160.0 | 123.6 |  | 21.1 |
+| 2020 |  |  | 113.1 | 145.5 |  | 18.9 |
+| 2021 |  |  |  | 184.4 |  | 20.2 |
+| 2022 |  |  |  | 241.0 |  | 20.1 |
+| 2023 |  |  |  | 242.2 |  | 25.9 |
+| 2024 |  |  |  | 255.6 |  | 28.0 |
 
-: Subsidies on goods, table 6 of the budget laws, actual (million JD) {#tbl-fw-subsidies-goods}
+: Safety net and support lines, table 6 of the budget laws, actual (million JD) {#tbl-fw-subsidies-support}
 
-Each column is one heading of table 6, as printed; headings are not linked or summed. An empty cell means that the heading is not printed, or printed as zero, in the law for that year.
+Each column is one heading of table 6, as printed; headings are not linked or summed. In 2014 the recurrent aid of the National Aid Fund is counted in the support to government units (note of the 2016 budget law). From 2019 the general budget includes 29 public units that the actual of 2018 leaves out.
 
 Sources:
 
-- Budget law …, table 6, line « دعم المواد التموينية », column “actual” (…) (years 2007-2008, 2013-2017)
-- Budget law …, table 6, line « دعم المواد التموينية والمحروقات », column “actual” (…) (years 2009-2012)
-- Budget law …, table 6, line « تعويض دعم المحروقات », column “actual” (…) (years 2012-2014)
-- Budget law 2020, table 6, line « دعم الأعلاف », column “actual” (2018) (years 2018)
-- Budget law …, table 6, line « دعم القمح والأعلاف », column “actual” (…) (years 2021-2022)
-- Budget law …, table 6, line « دعم السلع », column “actual” (…) (years 2023-2024)
+- Budget law …, table 6, line « شبكة الأمان الاجتماعي », column “actual” (…) (years 2007-2008)
+- Budget law 2020, table 6, line « شبكة الأمان الاجتماعي/الدعم النقدي لمستحقيه », column “actual” (2018) (years 2018)
+- Budget law …, table 6, line « الدعم بما فيه الدعم النقدي ودعم الاعلاف », column “actual” (…) (years 2019-2020)
+- Budget law …, table 6, line « المعونة النقدية المتكررة », column “actual” (…) (years 2015-2024)
+- Budget law 2009, table 6, line « دعم المؤسسات الحكومية », column “actual” (2007) (years 2007)
+- Budget law …, table 6, line « دعم الوحدات الحكومية », column “actual” (…) (years 2008-2024)
 

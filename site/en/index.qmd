@@ -22,7 +22,7 @@ The aggregates against which the other volumes are read: population, national ac
 
 - [Framework](./framework/)
 
-  Population, gross domestic product at current and constant prices, consumer prices and tax revenue, with the deflator used to express dinars at constant 2023 prices.
+  Population, gross domestic product at current and constant prices, consumer prices and tax revenue, with the deflator used to express amounts in dinars of 2025.
 
 ### Production account {.compte-vide}
 

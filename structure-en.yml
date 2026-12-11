@@ -50,7 +50,7 @@ parties:
   - slug: framework
     titre: Framework
     resume: 'Population, gross domestic product at current and constant prices, consumer prices and
-      tax revenue, with the deflator used to express dinars at constant 2023 prices.'
+      tax revenue, with the deflator used to express amounts in dinars of 2025.'
     chapitres:
     - index.qmd
     - _framework.qmd
