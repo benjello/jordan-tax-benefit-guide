@@ -1,13 +1,14 @@
 # Glossaire (socle.glossaire) : une entrée par notion, avec un bloc `en:` (édition anglaise).
 # Le terme arabe (bloc `ar:`, terme seul) est celui imprimé par les sources du corpus ; vide = non
-# attesté dans le corpus (ne pas inventer). `source_definition` : vide tant que la clé n'existe pas
-# dans un references.json (bibliographie du volume subsidies pas encore versée) ; clé pressentie
-# en commentaire. Passe « termes » : définitions provisoires, à reprendre après la rédaction.
+# attesté dans le corpus (ne pas inventer). `source_definition` : une clé de
+# site/en/subsidies/references.json (bibliographie versée), avec localisation ; `source_traduction` :
+# terme anglais officiel (bulletin bilingue du ministère des Finances). Passe « définitions » faite.
 entries:
   - id: subsidy-on-goods
     acronyme: null
-    statut: provisoire
-    source_definition: null   # pressentie : jo-budget-law-2009 (+ lois 2018-2026, tableaux)
+    statut: valide
+    source_definition: {ref: jo-budget-law-2009, locator: "economic classification, art. 253"}
+    source_traduction: {ref: mof-ggf-bulletin-2008-12, locator: "table 4, p. 16 of the printed bulletin"}
     references: []
     voir_aussi: [staple-foodstuffs-subsidy, social-safety-net, fuel-compensation]
     en:
@@ -21,38 +22,41 @@ entries:
 
   - id: staple-foodstuffs-subsidy
     acronyme: null
-    statut: provisoire
-    source_definition: null   # pressentie : jo-budget-law-2009, mof-ggf-bulletin-2008-12
+    statut: valide
+    source_definition: {ref: jo-budget-law-2017, locator: "table 6"}
+    source_traduction: {ref: mof-ggf-bulletin-2008-12, locator: "table 4, p. 16 of the printed bulletin"}
     references: []
     voir_aussi: [subsidy-on-goods]
     en:
       terme: Staple foodstuffs subsidy
       definition: >-
-        The heading of table 6 of the budget laws that pays for the subsidy on basic food
-        products, used for the expenditure of the years up to 2008 and of 2013 to 2017.
-      synonymes: [Foodstuffs subsidy]
+        The heading under which table 6 of the budget laws prints the subsidy on basic food
+        products for the years up to 2008 and from 2013 to 2017; from 2009 to 2012 the heading
+        also covers fuels.
+      synonymes: [Foodstuffs subsidy, Foods subsidies]
     ar:
       terme: دعم المواد التموينية
 
   - id: fuel-compensation
     acronyme: null
-    statut: provisoire
-    source_definition: null   # pressentie : jo-budget-law-2014 (tableau 6), jo-budget-speech-2013
-    references: []
+    statut: valide
+    source_definition: {ref: jo-budget-law-2014, locator: "table 6"}
+    references: [imf-cr-13-130-2013]
     voir_aussi: [subsidy-on-goods, automatic-fuel-pricing-mechanism]
     en:
       terme: Fuel compensation
       definition: >-
-        The cash payment to households that replaced the subsidy on petroleum products after the
-        fuel price increase of November 2012.
+        The cash transfer to families with an annual income below 10,000 JD that replaced the
+        subsidy on petroleum products after the fuel price increase of November 2012.
       synonymes: [Cash compensation for the fuel subsidy]
     ar:
       terme: تعويض دعم المحروقات
 
   - id: social-safety-net
     acronyme: null
-    statut: provisoire
-    source_definition: null   # pressentie : jo-budget-law-2009 (art. 12), lois 2018-2022
+    statut: valide
+    source_definition: {ref: jo-budget-law-2009, locator: "art. 12"}
+    source_traduction: {ref: mof-ggf-bulletin-2008-12, locator: "table 4, p. 16 of the printed bulletin"}
     references: []
     voir_aussi: [subsidy-on-goods, unified-national-registry, targeting]
     en:
@@ -66,23 +70,24 @@ entries:
 
   - id: automatic-fuel-pricing-mechanism
     acronyme: null
-    statut: provisoire
-    source_definition: null   # pressentie : imf-cr-12-119-2012
+    statut: valide
+    source_definition: {ref: imf-cr-12-119-2012, locator: "note 5, p. 11"}
     references: []
     voir_aussi: [cost-recovery-price, fuel-compensation]
     en:
       terme: Automatic fuel pricing mechanism
       definition: >-
-        The rule by which domestic fuel prices follow international prices, as described by the
-        IMF.
+        The rule by which domestic fuel prices, except that of liquefied petroleum gas, are
+        adjusted each month to pass changes in international prices fully on; applied from
+        February 2008 to December 2010, and again from January 2013.
       synonymes: []
     ar:
       terme: null   # non attesté dans le corpus (0 occurrence) : à sourcer (comité de tarification)
 
   - id: cost-recovery-price
     acronyme: null
-    statut: provisoire
-    source_definition: null   # pressentie : imf-cr-12-120-2012
+    statut: valide
+    source_definition: {ref: imf-cr-12-120-2012, locator: "chap. I, note 2, p. 3"}
     references: []
     voir_aussi: [automatic-fuel-pricing-mechanism]
     en:
@@ -96,8 +101,8 @@ entries:
 
   - id: liquefied-petroleum-gas
     acronyme: LPG
-    statut: provisoire
-    source_definition: null   # pressentie : imf-cr-13-130-2013
+    statut: valide
+    source_definition: {ref: imf-cr-12-120-2012, locator: "chap. I, ¶ 1, p. 3"}
     references: []
     voir_aussi: [cost-recovery-price]
     en:
@@ -110,38 +115,39 @@ entries:
 
   - id: unified-national-registry
     acronyme: NUR
-    statut: provisoire
-    source_definition: null   # pressentie : naf-annual-report-2020, mop-ect-rsa-2021
-    references: []
+    statut: valide
+    source_definition: {ref: mop-ect-rsa-2021, locator: "p. 28"}
+    references: [imf-cr-13-130-2013]
     voir_aussi: [targeting, social-safety-net]
     en:
       terme: Unified national registry
       definition: >-
-        The database of households and their socio-economic data, kept up to date automatically,
-        on which the National Aid Fund relies to select beneficiaries.
+        The national database, updated in real time and linked to the government bodies that
+        hold data on Jordanian households, against which the National Aid Fund checks the
+        socio-economic situation of applicants.
       synonymes: [National Unified Registry]
     ar:
       terme: السجل الوطني الموحد
 
   - id: targeting
     acronyme: null
-    statut: provisoire
-    source_definition: null   # pressentie : naf-annual-report-2020, mop-ect-rsa-2021
-    references: []
+    statut: valide
+    source_definition: {ref: mop-ect-rsa-2021, locator: "p. 27"}
+    references: [imf-cr-13-130-2013]
     voir_aussi: [unified-national-registry, leakage]
     en:
       terme: Targeting
       definition: >-
-        The selection of beneficiary households by a formula applied to their data, so that aid
-        reaches those it is meant for.
+        The selection of beneficiary households by a rule or formula applied to their data, so
+        that aid reaches those it is meant for.
       synonymes: [Targeting formula]
     ar:
       terme: الاستهداف
 
   - id: leakage
     acronyme: null
-    statut: provisoire
-    source_definition: null   # pressentie : imf-cr-12-120-2012
+    statut: valide
+    source_definition: {ref: imf-cr-12-120-2012, locator: "chap. I, ¶ 4-5, p. 5"}
     references: []
     voir_aussi: [targeting]
     en:
